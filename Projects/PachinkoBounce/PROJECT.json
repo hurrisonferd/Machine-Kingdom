@@ -18,10 +18,12 @@
     "rule": "Projects/AGENTS.md#publication",
     "approved_text": {
       "README.md": {
-        "sha256": "06d1311101425f9ade19007f3dfc429b54ab6a6617e5a023a55aa6c25de382d9",
+        "sha256": "68ae243cb1e4a1f7c4fd5cf6e636634853486482b097f5a6a54dabc328e33d4c",
         "approved_by": "Raven",
         "date": "2026-12-15",
-        "instruction": "Approved, use CC BY-NC, push and open the PR"
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "5d4d61da4e2cb1579f08ed00dc783af7e661eb78"
       },
       "HISTORY.md": {
         "sha256": "125e97c4f5e8fadb78c6197c7a379b6dfd6b228a36443c8d556e917fd76d8e98",
@@ -93,102 +95,6 @@
         "kind": "artwork",
         "git_blob": "9c325f0d0d037ef1f1c920e287d321a086897dae"
       },
-      "Assets/UI/00_5866.webp": {
-        "sha256": "aff5d372eb058b9ffc52b26b0eab776e865597179d71bbbe6645fabc61d70ed0",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "2415a8176228c276fa3a9d626144ae1f086d4f80"
-      },
-      "Assets/Materials/I_5867.webp": {
-        "sha256": "eca1d39130f2e16525288186e0d0f441a04ed6215937fffbfcf306189b3ad331",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "5b62a39d0944050d18098652ba55b97bc35d0005"
-      },
-      "Assets/Marbles/III-B_5874.webp": {
-        "sha256": "4ed32aa5a0dd35bacabf3509f89102138028fd98f71c15ac45c7c76b6737589d",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "f210feeb2561c8ba8b0f371283037a14b3d0fa64"
-      },
-      "Assets/Marbles/III-C_5875.webp": {
-        "sha256": "54a3f61dd86824e4e9760ad108ee7702afdcd7d769ad083c5f33ed359f3a4538",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "4a84c1d68aa63711e538e624c9a60257a6d17ea3"
-      },
-      "Assets/Marbles/III-D_5876.webp": {
-        "sha256": "f897f6dab3a61dac0e969248e07653427ec23789da96e5e269027551582b8c2f",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "d3e15505e21aa79807c28c7a87d9ba0d9ab7198f"
-      },
-      "Assets/FX/V-A_5879.webp": {
-        "sha256": "5e8e2c800063a96955b6a63090c8f741f7afa0c472405e89eefb3d4c53a2b89b",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "b44909a48dc68fd46403f27c4df0f0807e2b09b7"
-      },
-      "Assets/FX/V-B_5880.webp": {
-        "sha256": "c7f61d3878958d56bfd593903f82efda37bd093948fc4600ef52fda48dd54f20",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "f5ba99e5e8454c68546b9e29581d0087322811ca"
-      },
-      "Assets/FX/V-C_5881.webp": {
-        "sha256": "b8a638f8a2670734ec7f6f4a9a9dad0301291b60c6c88bac51cf05bb9442329a",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "dd7e3c7230050a7e95c0c1e5def6fea7043b771c"
-      },
-      "Assets/FX/V-D_5882.webp": {
-        "sha256": "561878ba0b709c6a2cb4f27a4d798e580cb7687c3bfa35b98350bf2238f1cc43",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "23876be6f2f8f110b853bb333fd98cd8599facaf"
-      },
-      "Assets/FX/V-E_5883.webp": {
-        "sha256": "e9f4b9df50315eb3a1acb9f1a7bb192ff23c51d96c93d6225c7b6d79b904b8fe",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "7d764530877b86d13072895a5d81202e32175b40"
-      },
-      "Assets/UI/VI-E_5890.webp": {
-        "sha256": "6a3030ce6d5ac00d97eacc73e78b90385cf7301842e299dfc8039fc47be196ae",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "284d0e7b1ab8b0396bd9a213a0766696047868c0"
-      },
-      "Assets/Branding/VII-B_5892.webp": {
-        "sha256": "bd6589ca4801ea65172718866bd391c8112559d41f6b8bca9ba6ea0e11578261",
-        "approved_by": "Raven",
-        "date": "2026-12-15",
-        "instruction": "I want the assets in public",
-        "kind": "artwork",
-        "git_blob": "635d9f5428438ba4fb7ab8b848cf31b833c6dc22"
-      },
       "Assets/Arenas/arena-themes_5893.webp": {
         "sha256": "8a87a172635724ddd50038b43b8682a2b34240f60d3f8a018171498f7802f482",
         "approved_by": "Raven",
@@ -197,31 +103,182 @@
         "kind": "artwork",
         "git_blob": "3b6740f57c07a8bc74f08f97c617def514b235a8"
       },
-      "Assets/Branding/promo-scenes_5900.webp": {
-        "sha256": "2698f7429fa352b1cc2201b8f0bf5b60adcad5a35341a0d593a08f7c7970db51",
+      "Assets/UI/00_5866.png": {
+        "sha256": "dae3ebd7a04b126ca204b0a0de36c2969ead6761e93ad46fc8dfbb93130707c1",
         "approved_by": "Raven",
         "date": "2026-12-15",
-        "instruction": "I want the assets in public",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
         "kind": "artwork",
-        "git_blob": "2884c8663019a2bd2133a4bdd007679391d824ad"
+        "git_blob": "819bb1fca1da4955a8612c58eba68ebdab0a5bf8",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
       },
-      "Assets/Marbles/III-A_5869-replacement.png": {
+      "Assets/Materials/I_5867.png": {
+        "sha256": "c15615d70b9f2eceac510abd2f8c5c82fe830acf799a5f64b9d0997705a6d6cc",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "d11868b9465ffd018f9a44962e369515ae1e78ba",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Variants/III-A_5869-replacement.png": {
         "sha256": "4928966e5be227c4cc234bb1dfdbd36152d4872b1776f53827901f12aa8ddbac",
         "approved_by": "Raven",
         "date": "2026-12-15",
         "instruction": "Recover Pachinko Bounce asset 5869 from the original project history. Identify its exact atlas specification and recover the original image if available. Otherwise regenerate a matching replacement.",
         "kind": "artwork",
         "git_blob": "22f5f8a40b05ebbf9067866b2a88e273d6124cb9",
-        "provenance": "New generated replacement, not original 5869. Atlas III-A specification and eight material maps inspected at PachinkoBounce@97369710fe582685b68d7126c210ad50d560da2a. Original full sheet unavailable."
+        "provenance": "New generated replacement, not original 5869. Atlas III-A specification and eight material maps inspected at PachinkoBounce@97369710fe582685b68d7126c210ad50d560da2a. Original full sheet unavailable. Retained as a generated variant after GOLD original recovery."
       },
-      "Assets/UI/VI-A-alt_replacement.png": {
+      "Assets/Marbles/III-A_5869.png": {
+        "sha256": "3f59613b2fafcbae968f09c5a7e0b28dc5bf4181ed2e07bb804b015aef78737e",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "65b8abd9d25ece506914b1d32b1f61392b8bc50c",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Marbles/III-B_5874.png": {
+        "sha256": "62c57e3b751730657fb646668742182bde8b8d6425c4e3144ceb757689c647ef",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "113b78a50f33874ef6c8241531f58c46d93d1c35",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Marbles/III-C_5875.png": {
+        "sha256": "ada57f1dd0c2e8cfafd3c56186b64431dbbb1ae832b570d0aa0ea59ff272337d",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "0f6869be241ffd7149a499d133b085f3dba9deda",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Marbles/III-D_5876.png": {
+        "sha256": "9ae76235e53925efb2d96543bef5d95eac377ba1cda316e66b49196b4836f6b0",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "265d9e899eb9421607d39bc370b54f33b77e80b4",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/FX/V-A_5879.png": {
+        "sha256": "f50c5d3a8f8ae195cc0a08764d2ecf000184fa276c30d047d99ddc28db71d20d",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "aeea0817a695097083d707f4885c9410706922e6",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/FX/V-B_5880.png": {
+        "sha256": "3482461835d82733c057fedf7f10fee6002f49af18b8d2db17fa6808e3d422ea",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "3b05ffb50f0aa11b54ceaf0f4f66e46547d60fa2",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/FX/V-C_5881.png": {
+        "sha256": "e5ad4ffd8afe8bb2b88191f188d5f2b0d4280bda4dab1d786c17143741e82e65",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "020fca5803b3086b7903892a3d444d7ac1ce3439",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/FX/V-D_5882.png": {
+        "sha256": "c15fc3169ec43e6b1f69fd701d2d5aa6eeb0147fb8b81495d71d29efeebcc3db",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "6aee4f1f3e87379426a8f569d08a8f618e649914",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/FX/V-E_5883.png": {
+        "sha256": "34517ca51c4c25016ddbaf925f0d37b383df59d32bfd738613e5808a06f148f8",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "b0b2f4bcd488bbf441deaa3c6a5254ca13921623",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Variants/VI-A-alt_replacement.png": {
         "sha256": "7a551c9cea69530d85e41a70f7193efb794f0d15de0f1ec55379b22dcacf5bf6",
         "approved_by": "Raven",
         "date": "2026-12-15",
         "instruction": "Save and archive in the machine kingdom assets folder",
         "kind": "artwork",
         "git_blob": "960a7c13afe2848e6ebaad770da896bdd665a444",
-        "provenance": "New explicitly requested VI-A-alt replacement, not original missing alternate atlas. PNG RGBA 1254x1254; nine interface components."
+        "provenance": "New explicitly requested VI-A-alt replacement, not original missing alternate atlas. PNG RGBA 1254x1254; nine interface components. Retained as a generated variant after GOLD original recovery."
+      },
+      "Assets/UI/VI-A-alt.png": {
+        "sha256": "13c71aeb6a7fc6002d7ff1c6bcc796af2321254596a71ea13efeea6b5f784339",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "44136951697634d272e75cf2b35c2ed41dc5cbc0",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/UI/VI-E_5890.png": {
+        "sha256": "f8a9d71e4e5538e9825691509b9630b32fd3cdd9cc2a3eae88c88c1aa2f906a2",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "e5452375feb4d722572cce1f8cf8c5cfc69efce6",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Branding/VII-B_5892.png": {
+        "sha256": "1ea0bb6b9ea4488527cfc953b464b3ed2df43b90ffd6ef25e1500b8e34f96329",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "a90f355df23a90d74f520505e35855aa2d13c778",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/Branding/VII-D_5900.png": {
+        "sha256": "b3917ce3d8f0f31600795fab91b11f20f162890e0003cd90ded5c39c62d11d89",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence.",
+        "kind": "artwork",
+        "git_blob": "e86bf6d951be28e8787bde07462f7a343b961ee5",
+        "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/MANIFEST.json": {
+        "sha256": "3a3e54d7dc87a89374a5b15415bc5d89883d91cbd79415f52a52e8141787c3c4",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "2991efe23ac8714b02b8db254b9f473c5232b61b"
+      },
+      "Archives/REGISTRY.json": {
+        "sha256": "54dad92c439e36937e551d4cffea6be3b8d41f02ca1b66c9aadf1d1393f4b3ea",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "c9fd63b58b14d7543dcac5870fc1bc40c2657e2a"
+      },
+      "Archives/README.md": {
+        "sha256": "17fe79fea4f6600c0b60a697a69df7b953c527f5d339f169b1e649722f51eec7",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "47db12edc1902d815879f43cfdad5313c26a62d8"
       }
     },
     "asset_archive": {
@@ -231,7 +288,13 @@
       "committed_sheets": 24,
       "pending_sheets": 0,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "complete 24/24 atlas slots on publication branch; III-A and VI-A-alt are regenerated replacements, not recovered originals. Fourteen received WebP files are archived without re-encoding."
+      "status": "24 atlas slots covered: 23 exact GOLD original PNGs and one retained chat WebP; two generated variants preserved; private game source and artwork license unchanged.",
+      "original_sheets": 23,
+      "generated_variants": 2,
+      "original_upgrade_pending": [
+        "VII-C arena worlds: exact PNG verified locally; public Git transfer blocked; approved WebP retained"
+      ],
+      "original_zip_sha256": "b011a9621de096fe4b3f13cd49b632f2fd4fbd92a4fccf2768a421795754a4ad"
     }
   }
 }
