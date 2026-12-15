@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-07",
+  "shared_event_id": "20261207-kyu-ego-review",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "During the members' Ego review, Kyu asked for conversations to stop turning into engineering campaigns.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E17; K19",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T181830+0000-a08e1a8c64d85f49.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "6f37349337d072c4ddff8a40fb99eac3267bc6fc",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "AND STOP TURNING EVERY CONVERSATION INTO AN ENGINEERING CAMPAIGN.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K19",
+      "date": "2026-12-07",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T181830+0000-a08e1a8c64d85f49.json",
+      "source_blob": "6f37349337d072c4ddff8a40fb99eac3267bc6fc"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

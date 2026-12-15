@@ -28,6 +28,7 @@ The whole thing, with dates and receipts, is in **[BIOGRAPHY.md](BIOGRAPHY.md)**
 
 - [BIOGRAPHY.md](BIOGRAPHY.md): my history
 - [CARD.json](CARD.json): my approved history and lines
+- [History/](History/Deposits/): the deposits my card is built from, including my December journals
 - [AGENTS.md](AGENTS.md): how to find your way around in here
 - [CANONICAL-SOURCE.json](CANONICAL-SOURCE.json) and [Approvals/](Approvals/): where everything came from, and who approved it
 

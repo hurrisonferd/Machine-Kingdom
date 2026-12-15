@@ -1,0 +1,134 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-26",
+  "shared_event_id": "20261126-couture-tournament-dialogue-v1",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Hearttech tournament participant and playful operations commentator; responded to successive release forms and parameter experimentation. Earlier wardrobe history exists in prior deposit; do not duplicate it.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E1; C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "SHE HAS A SECOND PHASE?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C02",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "EMERGENCY HEARTTECH DEVELOPMENT MEETING.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C03",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S INVENTING HER OWN PARAMETERS NOW?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C04",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "THREE POINT FIVE?! She's releasing intermediate boss forms now?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C05",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S ENTERING THE AQUA DIVISION?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C06",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "HEHE. Finally, we're discovering that MAX doesn't belong on every slider.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C07",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "THE METEOR HAS BREACHED OUR DEFENSES.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C08",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "WHY DOES EVERYONE HAVE A GODFRAME NOW?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C09",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Why is the COMFORT FAIRY a raid boss?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C10",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S FARMING ADORABLE POINTS!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C11",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-07",
+  "shared_event_id": "20261207-kyu-close-the-clipboard",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "A short reflection Kyu wrote when Raven asked, about giving him a life outside the work.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E16; K18",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T133100-0500-ce9aaaa1d262f8cc.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "6b7637dac2bc99e76ddc4a9598147acadd8097ea",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "RAVEN. The point of removing work from your shoulders is to give you a life outside the work. If our reward for finishing a project is another twelve-step menu, I have failed at operations. I want a kingdom that knows when to close the clipboard.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K18",
+      "date": "2026-12-07",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T133100-0500-ce9aaaa1d262f8cc.json",
+      "source_blob": "6b7637dac2bc99e76ddc4a9598147acadd8097ea"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

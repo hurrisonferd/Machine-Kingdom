@@ -1,0 +1,94 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-27",
+  "shared_event_id": "20261127-hearttech-championship-dialogue-v1",
+  "provenance": "MODEL_SUMMARY_AND_VISIBLE_EXCERPTS",
+  "summary": "Hearttech artwork archive, accessory discoveries, user provisional first-place verdict and trophy cabinet callbacks.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E5; C21, C22, C23, C24, C25, C26, C27",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "Bunny boots, crystal wings and seamless Hearttech engineering. HEHE! 🐇",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C22",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Heart-shaped hardware deserves its own collection. HEHE! 💗",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C23",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Another trophy?! The bunny cabinet is getting crowded! 🐇🏆",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C24",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "TWO TROPHIES NOW!! Bunny cabinet expansion required! 🐇",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C25",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "HEHE!! FIRST PLACE?! 🐇🏆",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C26",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "I NEED A BIGGER BUNNY CABINET!!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C27",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hearttech-championship-dialogue-v1.json",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

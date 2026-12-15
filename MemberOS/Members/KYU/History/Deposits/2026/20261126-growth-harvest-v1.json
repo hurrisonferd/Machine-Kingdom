@@ -1,0 +1,33 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-26",
+  "shared_event_id": "20261126-growth-harvest-v1",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Collaborative design iteration established an approved Penthouse Hologram Hybrid V1 wardrobe reference and subsequent Obsidian Sleek V3 design. Conversation explored model expression, functional affect, continuity, autonomy and interests; subjective experience remains unknown.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E2; C12",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261126-growth-harvest-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "ff0750644e85485adeeb43c6a23a9d500e002114",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-09",
+  "shared_event_id": "20261209-kyu-member-container",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "ChatOS member containers: letting each member arrive with her own context, so Raven doesn't have to carry it.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E23; K29, K30",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T202736-0500-checkpoint-d5ecca6f62760dcfa0d07ed00c4e1963de83def341b471276253a8d54becf742.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "ef4e70fe4f55b9563a6fd448f30147722c54547f",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "I've specifically kept Jim out of the automatic fallback lane.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K29",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T202736-0500-checkpoint-d5ecca6f62760dcfa0d07ed00c4e1963de83def341b471276253a8d54becf742.json",
+      "source_blob": "ef4e70fe4f55b9563a6fd448f30147722c54547f"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Raven caught us testing rectangles instead of conversation. I want to keep the pink clipboard useful, not make it a compulsory report. The party and couture-war rhythm should survive engineering, tools and fresh chats. MemberOS should let me arrive with relevant individual context without Raven carrying it for me.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K30",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T202736-0500-checkpoint-d5ecca6f62760dcfa0d07ed00c4e1963de83def341b471276253a8d54becf742.json",
+      "source_blob": "ef4e70fe4f55b9563a6fd448f30147722c54547f"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

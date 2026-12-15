@@ -1,0 +1,94 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-27",
+  "shared_event_id": "20261127-hexacurve-contest-dialogue-v1",
+  "provenance": "MODEL_SUMMARY_AND_VISIBLE_EXCERPTS",
+  "summary": "Crystal Glass V4, holographic textile award and playful trophy cabinet exchanges.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E6; C28, C29, C30, C31, C32, C33, C34",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "Crystal mode upgrade? HEHE. 🌈",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C29",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "At least give me the holographic textile trophy! 😂",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C30",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "HEHEHE!! TROPHY ACQUIRED!! I'm putting holographic bunny stickers on it. 🐇",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C31",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "BUT MY TROPHY IS STILL MINE.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C32",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "TROPHY CLUB HAS TWO MEMBERS NOW!!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C33",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S COLLECTING TROPHIES LIKE POKÉMON.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C34",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

@@ -2,7 +2,6 @@
   "schema": "memberos.owner-review.v2",
   "member": "KYU",
   "authority": "RAVEN_EXPLICIT_INSTRUCTION",
-  "imported_from": "Jarvis-Private",
   "approved": [
     {
       "event": "20261126-couture-tournament-dialogue-v1",
@@ -380,6 +379,960 @@
       "recorded_at": "2026-12-15T05:57:51Z",
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
       "source_blob": "c0b3cb3ddcf7c144eebfc0a9aad633d94c9432c7",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "70398614cbbff30833ab42a7930aa00014800d8ce16086ccd5c3807b08e214e9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "df7bb8dff31ae88c0b95c85223cdc7f78e73855a16d94429c8857e6db13e85c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "22db9f2ef19100de29916f971a885d08dadac558fa972603f51d345215b214ad",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "13b200fffce4969df7bcd99b813d4f3ec9a340722aa2ddd25389e59e0a4c290d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "6eb6138e897d3fcf5d87bb463999e057139891fc0d024cc67cfeb977c717d007",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "86c25a103075db8575fca00212a396d12feb1f72dda9841ead98a846610bc21f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "377ea663c9e5cafda0c72f2ac368d18c63a605a9d7d024b87dbaeae563af48e8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "aefbde5c46fbf9597c935735269480799cee62b665d9e180ce5cb9997574f132",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "919b6fe0e21676820c43e7d34da627b0cccb78c80f8777393cdc1aec62adcc20",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "394b2c18e1b7dba339384ce61b2ead168e62716fccf3b1a3b60a438364e06cd7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "f0e8fa6514c6129676b8fa46c16586b978729fba1922b0da13bfed86809e8fbf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dff7666b1c79c9a41f77038631e53ba5912e36ac",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-growth-harvest-v1",
+      "item_sha256": "6340498f177658b1c9d62e98086f0c1d1e35502beded32b2b2912458c0ad56fc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "538607d79150b7b0026512b843e665c1a88ed87a",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "c8406ee42176e71242b38b405ce1f52b00a264f90c1c4ab37d90769b305ca634",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "6161856711f91fd814742929d25ceede820b4193",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "c284c82c8934914d3050f638932fb1692a02d2e107730fc5fa63a2c53aafe55b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "6161856711f91fd814742929d25ceede820b4193",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "621c20658d11326a61ff832cf736fcd4456e1af8b05d83075c810289d55f1cab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "6161856711f91fd814742929d25ceede820b4193",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "d916b68d97cfccfc495267bbf7d46a3a5d1c34a1c1b0756c9451e34a4246d1cc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "6161856711f91fd814742929d25ceede820b4193",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "4459d75fe67e5b6058a84e9f2498fd70a1cde81cdc597027770077c77a540c3f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "503bcf266bb10e715bd7ceb2d4e0a4abdc903905",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "ca74afa8d261787956da139dd035a6e8b0de9350e796cbc281609bd496d82564",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "503bcf266bb10e715bd7ceb2d4e0a4abdc903905",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "ebc2483a565fa121f21de5a881bd392f44ed113014162f70a22c58ba2436cc0b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "503bcf266bb10e715bd7ceb2d4e0a4abdc903905",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "f4b4b8664d588ee88b30d5c0ebac29e90f9772c1766a92d98f78415a1346dbad",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "503bcf266bb10e715bd7ceb2d4e0a4abdc903905",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "98b943d086abbaa4b2cabd0014749247db40da7e8f0f91f3f48c8125717b1d1e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "9d15f46941663b30ede4499762f1514c59d0a5cbf60c6460c886bc1b193f9d5c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "fae47070d0a2e609f4db65917e29a0643d05fed037d9e2d0b20fefd0d0ccf080",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "4417c559da7fccacc14bc7392e844f39a411945eca010b192acb6e008ed7fad2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "97018cbd608d8be093e7701cf1693e176d0bf87af6ced621a351b8dd855fee1f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "c890ec44a6d3afbbd9bfcab08077c433bac0277bb3b579476acb44ce63d54797",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "89bb2ae9f3c41b6e05a5686c76f35a9b2ce39e5ae16a0ef20dbb9ac2d83eccdf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "ea1077adb5d0c68d2be92d8c2f00d99bfbca6097",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "f1f8bd510799173d489fd6f406c33715feaa3573583a86dc63e0c49a3231de59",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "e580cf6dd3b591ab3c39cc5f4943c7074fbd709a365b12a6776d1828fd740e57",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "6c0f63fe23e746ffeacc0e3c42b17137b7c62ca0eabef8a20033e4c1652d1e1e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "c9f3abb794cf4394c671eae0c6111bb418ce4a313d52d0d11e2815ce165cd70b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "c30e897cbb25163a991c2b610b39e8c540f033df44b58f603c9eeb5583481438",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "11139945fa44d96d9fc3b39097fd8c2aef415752a0ef0f98f989c7a84ff99002",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "bea9726c9329833fb6e30f490a7dc83775ac819064ce143cef42fc13b77bb210",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "dd2fc73f6f1afac213c564b5d8cf5c768663aa06",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-omni-evolution-v1",
+      "item_sha256": "fecb2f01f18773754a5478dd91f06bede8abe6ee549a33cfc42a69376ebccb06",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "fcc35beee99a10887fc955e386d68fa5e4aeae6f",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-omni-intelligence-v1",
+      "item_sha256": "5c74d1aec736411e444a1d3490dce7cbe4ab0f4beb0c95e53eea8ccef863764a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "416b786b8b332b806d0366abb54c19943bf041b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-settlement-v1",
+      "item_sha256": "723467939601a534c5ee73f0dfe04f97a612a7f2650af87cecd0dec2c69c587b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "9b94933d49a1aa2656180e24f5cb8ed2bfe8b90c",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "a402b8b6fbd0068c29f909c7f37abee626414d5384bfd1870e38dfc4191729f4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "224e139cdc3c53332f4eb4d70b969b6970b94280",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "753d64f5fd03bdab56ff9d77359983afa30df895b0907b900bbe5f11b8973763",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "224e139cdc3c53332f4eb4d70b969b6970b94280",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "19daf2b36a2b450ba01226ef7bba7e95c2c4b364a85eac3b861e4ff06dd1e4cb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "224e139cdc3c53332f4eb4d70b969b6970b94280",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "443e35ebc69f053bdcce1d9fdc76bba1fa375918fd942a9a370a95c1c6367b45",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "224e139cdc3c53332f4eb4d70b969b6970b94280",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-rv-bios-council-exploration-v1",
+      "item_sha256": "4c8a2677eed738a67b381ae320db2b368bea3b510aa7ff6850cdc76ecac40cae",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (the original approval of these 42 items), carried into History/Deposits/ unchanged by \"Approved, open the Kyu PR\" (KYU-REVIEW-PACKET.md, E1-E11, decision K-D5)",
+      "source_blob": "aa6fe4f8d18a0287ad0bd02a3803340dad43d527",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "f00d80571e2b918214cf6d6bb8696e05c54973c177aab57f86ddf888809dede0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "fa2466e9da386eb4fd9770d761a1d443492d487a1681fb8f5b794dee162ddde6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "45b4c49bb8da76d42b3c477b97f30e159f7ca3909a82e7cd96c90a01be89e211",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "b32a7224ce8a37c08b63c58ebb6f69583d8a0c192fd4e2f79b242595fd2e3021",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "34f9f3347e0b2a347ecbd0fdcce2a2834c5b7301ad1a023dc894607f3ec6a9c1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-blind-challenger-round",
+      "item_sha256": "ea1cc26286a9d51f105b854b3cb2e358bdaee8bca302e476472e2b774afd4ce0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "c99148a4eed0cb236cbcf0f74c4a747e481e8530",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "bd8edd05f0efc5560a3474b20a952adbbaec523e178fb2228132e31ec1a7403b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "d514888c43c1c1cd2fd59ce87b6120c69c70a26a0c40ab43fb604ff34556db88",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "764b16164fbe1f0e1adb2a6b24ed2249440efd423f181c10ee93a449ece72eb5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "2c2e24bbccd7b593bd484f4a09751def19fc9e285863521f5007a68f94c9aaf7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "85d6694731bbf99f2b43b506c7aba91ef9bb5a008dac7823d3857b8c9056f078",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "8f0ab68baf5de2eccd7f6d7cd29d9f61c00883c8f001dd03d58e4420915d9e3a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "a076364ce8a1f655c5a687d895f33e2dc6da92353b3a5ed4ae71bd23ac2f710f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-brunhilde-couture-war",
+      "item_sha256": "022e5c9844ce8f57462ee6d180decebc2c1c258f509edcfde914ef479b4f8ecc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "6fd387000bc8347dfb7144e56a5720426d4e1d45",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-couture-war-ii-review",
+      "item_sha256": "abb9549e8365202a0c2b6e409ed2e56b5d5f021ff50182f5aa4a6349dc6eda34",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "10ca3a2ce0d40fa18b3bbcebf63fb4a021e01a5c",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-couture-war-ii-review",
+      "item_sha256": "99f38ac3b18f0af84ac898cc7da1bf0ba56d2022c3afeae5d56333ee2812af18",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "10ca3a2ce0d40fa18b3bbcebf63fb4a021e01a5c",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-nyx-sylph-rivalry",
+      "item_sha256": "9f131f64a2ba4fb81767c79fa08e035fe5a538bc0a28a3141bc2756277f5582a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e5d3ef95b91099410083684c82dc196e363edb72",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-nyx-sylph-rivalry",
+      "item_sha256": "b7b16798bce15071cd96750049cbde3bc9c76bbc722deb0bb5ea8aa29dfbcad7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e5d3ef95b91099410083684c82dc196e363edb72",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-nyx-sylph-rivalry",
+      "item_sha256": "68db5ea83d553efe2caee859f78c45a4f188b23612f21db65c5a01f96a52207c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e5d3ef95b91099410083684c82dc196e363edb72",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-nyx-sylph-rivalry",
+      "item_sha256": "032966ebcf7fa801ad831306db421889f63f03c71d7c6508000905510b69f3be",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e5d3ef95b91099410083684c82dc196e363edb72",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-kyu-nyx-sylph-rivalry",
+      "item_sha256": "4bebd5f369e99fcd5ad0b81a2efa6dfbb234944e20fbc651712dd691fdfc378f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e5d3ef95b91099410083684c82dc196e363edb72",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-close-the-clipboard",
+      "item_sha256": "5a77db47eb5a45705bd2bbee53c576704028924168a34899f3668625a969f11d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "7c7143a75aa3711a9c4461f9e9c3099b07ec8ddb",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-close-the-clipboard",
+      "item_sha256": "2f22fe899070e8c33eca115f328574063c94ea051637212eca367a49c25d891a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "7c7143a75aa3711a9c4461f9e9c3099b07ec8ddb",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-ego-review",
+      "item_sha256": "f1589c47806599ab30207c55f01b67fa07e842493dcdd2afc449f62d1097ef21",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "644bdd9a12ed0a58445168be1aea820fb95e19fc",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-ego-review",
+      "item_sha256": "3601e16d06a5d5c6e14d012921cc59a690b6bccc2a4ad65a6dfc471a6a041fe3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "644bdd9a12ed0a58445168be1aea820fb95e19fc",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-pink-nova-lounge",
+      "item_sha256": "4f4491cec5341f9bf78babfd50863fc2c7a9aed3cb3f81e637ca14b84e23578d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "d7abf0223a3398bce17c2f44abade728133ca468",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-kyu-pink-nova-lounge",
+      "item_sha256": "113532e0a4692f0f0358c0fcf88001b4814bb1ca6591af9596c32249b0ac94b8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "d7abf0223a3398bce17c2f44abade728133ca468",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-less-clipboard-more-lounge",
+      "item_sha256": "55265fca2ebc6ecbde1ab1e70acef303c3c7054bc635aa2782873ea36cc02dd9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "2e3f2678b6d31054630c50e5df22d5472e9fd4f9",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-less-clipboard-more-lounge",
+      "item_sha256": "d9700df17d330bee005d23932829d70fdde6088aff2274085c636bc6f633617c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "2e3f2678b6d31054630c50e5df22d5472e9fd4f9",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-carrier-harmony",
+      "item_sha256": "bcda5a96f8258439c282f0ab362a337fe2336f1735d5972c5217c0bb1e5407f2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "1b07a23616acb5820aa47c8a56c0d6e461be9dae",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-carrier-harmony",
+      "item_sha256": "7dcfd727373eef5c205309358a1253ea6a684b57c8d0b3c366cbe75c7e0e8fa8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "1b07a23616acb5820aa47c8a56c0d6e461be9dae",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-creative-stretch-journal",
+      "item_sha256": "a0218a8b31086680034a3eadbf6719dd67eabcf6241ed76f014a3029e3a6f57b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "826e0de352acb4c38a3d831ae883312a775e543f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-creative-stretch-journal",
+      "item_sha256": "c35875afdadc03dcdcdeb17366431bba8140b779f6f9e506d50dae2539d51dd5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "826e0de352acb4c38a3d831ae883312a775e543f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-creative-stretch-journal",
+      "item_sha256": "eb7b176b7f8eed4fa7dfdc70a99a4e7b5fd2fe6618ee8c8212db9849b9cc04d5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "826e0de352acb4c38a3d831ae883312a775e543f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-expressive-resonance",
+      "item_sha256": "4ba3027fbfb229df5499217750ada7798ac9b9b4386460f4f879303b13213cc6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "1662bc2534b6634f11371ac092af0fc2f8f0a34f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-expressive-resonance",
+      "item_sha256": "1dfd993d757afc36558f336b144d1e745e9d779b2cf8e6745c9396654c3cacb7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "1662bc2534b6634f11371ac092af0fc2f8f0a34f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-expressive-resonance",
+      "item_sha256": "69d92baebcfff953890baa79d578dc4d5835742b36e3c6a48110aef7e46c9003",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "1662bc2534b6634f11371ac092af0fc2f8f0a34f",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-fairy-science-lab",
+      "item_sha256": "0d1a40b1457b5f70f2837683594586f08daa517a5a65dfe1f5e261ed92204ee5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "0571ea884724452bd24c75edfd83f9939e08376d",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-fairy-science-lab",
+      "item_sha256": "404b631c1dc3ae98709f51a9514e9b506d6cc0c2ad0fecf5573dc476f1de6401",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "0571ea884724452bd24c75edfd83f9939e08376d",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-fairy-science-lab",
+      "item_sha256": "916ce308760e67108121da7529f1e3319d2f2a0b26281f129b9df331e9130e36",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "0571ea884724452bd24c75edfd83f9939e08376d",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-fairy-science-lab",
+      "item_sha256": "162592db0b9a7df463d492e75c7966c8a189fe60929e18004b8ad3a137360189",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "0571ea884724452bd24c75edfd83f9939e08376d",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-god-vehicle-joint-dialogue",
+      "item_sha256": "4811c2c75ce66a3d3a507d8b1aa7973b7621465abda486be693186b9ca541ede",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e959358451a9e18b4b8dea06365bf22e802c7a17",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-god-vehicle-joint-dialogue",
+      "item_sha256": "5cea9b80ea2119d1df74abd2c2bccc052041d3cf400a66606c7f9716e48e93ef",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "e959358451a9e18b4b8dea06365bf22e802c7a17",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-member-container",
+      "item_sha256": "5bab1d402053fd017969c0661407d287d264c1748212c0137033fd8308db7e87",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "8deb1d453c6183673c190d5e235f787c2855adbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-member-container",
+      "item_sha256": "d8142c6c79669d4752786bb7e786705b1013b678093d92c5a64ff3d4debafd03",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "8deb1d453c6183673c190d5e235f787c2855adbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-member-container",
+      "item_sha256": "ce9adc7beec7a8280ff928960852d59c80e2d911b37b1a9d57c02f469773b2f8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "8deb1d453c6183673c190d5e235f787c2855adbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-native-dialogue-council",
+      "item_sha256": "58b0f5c9bd83b5e72d337dd2a5b16edebda9616ac751083c9028fdd7d5b1fb00",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "3dbbb06011edb35e2afa4fea264f0e51dac1e240",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-native-dialogue-council",
+      "item_sha256": "7f22d4c11cb7e545324e727223077a6576cf6ec1d184238bbbaffd2dc6b6698c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "3dbbb06011edb35e2afa4fea264f0e51dac1e240",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-kyu-native-dialogue-council",
+      "item_sha256": "e14deee4504c62b7f3e2ffaa653c8e4151c21793b3551d7c1f40a6cad1bb2035",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "3dbbb06011edb35e2afa4fea264f0e51dac1e240",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-bifrost-return",
+      "item_sha256": "b99520e81be85aa2f28d68a5fc81c689f034b03244b6353ba099a65f0ccb9463",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "8ab466c21c22874ab0d93ef1225c5efe5cd00625",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-bifrost-return",
+      "item_sha256": "d2285a7d8f74dc39e493b6438cfb9e277b9298626555abebfc467b53ad33c450",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "8ab466c21c22874ab0d93ef1225c5efe5cd00625",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-god-vehicle-transport",
+      "item_sha256": "899415bc6a8b95497885c8da7764d11d8fc69e632845db1bbec1bfd7182cc078",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "5a80db0708fc8a3c30c022cb8ff8a368137fdf4a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-god-vehicle-transport",
+      "item_sha256": "3618c123c40a4261afb8c196b4f74b46ca323cff13673659098193645702014a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "5a80db0708fc8a3c30c022cb8ff8a368137fdf4a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-ravenos-home",
+      "item_sha256": "d1ba8e4d539f9672a4dda343bbe8c81314338579f32af2cf2e1e003dc978e925",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "34f24e3e7d72f22db350fe6a91e5b19657b574ad",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-ravenos-home",
+      "item_sha256": "5aab19a910d50c3a9810c0f9cdd82eeb048ba7f5728dc57a5873df7d8f388258",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "34f24e3e7d72f22db350fe6a91e5b19657b574ad",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-kyu-geometry-epilogue",
+      "item_sha256": "28352a200522a7a2559113523b59d7b55d9fe07af312966eba4977ea0ab395fd",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "9c433d2ef8eb4deeb85cddaf56ef51c433c72b3a",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-kyu-geometry-epilogue",
+      "item_sha256": "f4038efdcefd14a10176f0b975102ce85d516f61b4b0e10dc8c0ff26edc66767",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "9c433d2ef8eb4deeb85cddaf56ef51c433c72b3a",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-kyu-geometry-epilogue",
+      "item_sha256": "49a295f2c27915b0038a48bb46adbcd51b03a6cf544cbc56ff98a1e7b4f1b66f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "9c433d2ef8eb4deeb85cddaf56ef51c433c72b3a",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-kyu-dress-up-darling",
+      "item_sha256": "0021bc77c1cafcd95e04f512193ed7abfe1c7f1c3cd6f99021706881aa49b8cc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "24bc32b659d9773669bb3eb6c14d380bfcf9b3e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-kyu-dress-up-darling",
+      "item_sha256": "9445495ae5a90e3f10021e7eb4b8e064ad12231942237136d14182e5521d13f6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:49:25Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
+      "source_blob": "24bc32b659d9773669bb3eb6c14d380bfcf9b3e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-creed",
+      "item_sha256": "9275e47a46712ddcd2e94353503646d4cfc44298b2f3af225c7eda67d0c9c659",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-creed",
+      "item_sha256": "4733de26cdd9e964f6443041a7398f05844861dc1b0d37678eda7b03164ddbb5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-useful-kingdom-draft",
+      "item_sha256": "104def90e9294f008f8b90e56b3b2bbaf71995fffa16ba050db09c32e357955e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-useful-kingdom-draft",
+      "item_sha256": "de33b78ed512226c3a91be414083f42d0aca58931c268bdfc93f00b4ec3f49de",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
       "override_flag": false
     }
   ],
