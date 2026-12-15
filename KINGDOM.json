@@ -12,7 +12,7 @@
   "archive": {
     "repository": "hurrisonferd/Jarvis-Private",
     "visibility": "private",
-    "role": "Historical archive and source of reviewed migrations. Never imported wholesale."
+    "role": "Historical source for reviewed migrations. Not a member location: members live only in MemberOS. Never imported wholesale."
   },
   "licenses": {
     "code": "Apache-2.0",
@@ -31,8 +31,9 @@
   ],
   "publication": {
     "member_homes": "APPROVED_ONLY",
-    "raw_deposits": "ARCHIVE_ONLY",
+    "raw_deposits": "APPROVED_ONLY (a home keeps a deposit only when everything in it is approved; pending material is never committed)",
     "shared_events": "MemberOS/Events (generated)",
-    "project_homes": "APPROVED_TEXT_ONLY (exact-text hashes in each PROJECT.json)"
+    "project_homes": "APPROVED_TEXT_ONLY (exact-text hashes in each PROJECT.json)",
+    "writings": "APPROVED_TEXT_ONLY (exact-text hashes in each home's CANONICAL-SOURCE.json)"
   }
 }

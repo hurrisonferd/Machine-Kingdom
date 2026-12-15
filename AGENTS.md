@@ -3,7 +3,8 @@
 Read this first. It is a router, not an authority. Raven retains final authority.
 
 This repository is **public**: everything merged here is readable by anyone, permanently.
-The private archive (Jarvis-Private) holds history and anything not cleared for publication.
+Members live only in `MemberOS/`: one home each, holding everything approved about them.
+The private archive (Jarvis-Private) is a source: raw history and anything not yet cleared for publication.
 
 ## Traversal (in this order)
 
