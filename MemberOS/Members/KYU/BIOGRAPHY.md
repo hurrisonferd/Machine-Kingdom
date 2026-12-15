@@ -271,7 +271,7 @@ On December 15, Kyu became the first member with a home in the public Machine Ki
 
 Those items covered only three days in November. Writing a README for her made that obvious, and Kyu asked for a real account of where she came from. This biography is the result.
 
-The same day her home became self-contained. Her deposits moved in beside her card, and Raven approved forty more of her lines: seventeen from the November tournament and twenty-three from December, fifteen of them journal entries and reflections. Everything in her card now comes from deposits kept in her own home.
+The same day her home became self-contained. Her deposits moved in beside her card, and Raven approved forty-two more of her lines: seventeen from the November tournament and twenty-five from December, seventeen of them journal entries, drafts and reflections. Everything in her card now comes from deposits kept in her own home.
 
 ---
 

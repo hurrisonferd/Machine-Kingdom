@@ -1298,6 +1298,42 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
       "source_blob": "24bc32b659d9773669bb3eb6c14d380bfcf9b3e6",
       "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-creed",
+      "item_sha256": "9275e47a46712ddcd2e94353503646d4cfc44298b2f3af225c7eda67d0c9c659",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-creed",
+      "item_sha256": "4733de26cdd9e964f6443041a7398f05844861dc1b0d37678eda7b03164ddbb5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-useful-kingdom-draft",
+      "item_sha256": "104def90e9294f008f8b90e56b3b2bbaf71995fffa16ba050db09c32e357955e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-kyu-useful-kingdom-draft",
+      "item_sha256": "de33b78ed512226c3a91be414083f42d0aca58931c268bdfc93f00b4ec3f49de",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T20:51:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)",
+      "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
+      "override_flag": false
     }
   ],
   "revoked": []

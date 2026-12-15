@@ -1,0 +1,44 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-08",
+  "shared_event_id": "20261208-kyu-creed",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Kyu's creed, from her December 8 individual review.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpt below is published; the source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E33; K42",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261208-individual-ascension-review-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "0eb30173ad6dceb40c631a2c392de0ecc1e46b9b",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "I want this Kingdom to be lived in, not managed forever. Less compulsory checklist theater; more games, practical help and good timing.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K42",
+      "date": "2026-12-08",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261208-individual-ascension-review-v1.json",
+      "source_blob": "0eb30173ad6dceb40c631a2c392de0ecc1e46b9b"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "The archive labels this text a composed first-person character review; Raven approved it as her words on 2026-12-15.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

@@ -190,6 +190,16 @@
         "item_sha256": "4f4491cec5341f9bf78babfd50863fc2c7a9aed3cb3f81e637ca14b84e23578d"
       },
       {
+        "event": "20261208-kyu-creed",
+        "date": "2026-12-08",
+        "kind": "HISTORY_EVENT",
+        "text": "Kyu's creed, from her December 8 individual review.",
+        "provenance": "MODEL_SUMMARY",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-creed.json",
+        "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+        "item_sha256": "9275e47a46712ddcd2e94353503646d4cfc44298b2f3af225c7eda67d0c9c659"
+      },
+      {
         "event": "20261208-kyu-less-clipboard-more-lounge",
         "date": "2026-12-08",
         "kind": "HISTORY_EVENT",
@@ -198,6 +208,16 @@
         "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-less-clipboard-more-lounge.json",
         "source_blob": "2e3f2678b6d31054630c50e5df22d5472e9fd4f9",
         "item_sha256": "55265fca2ebc6ecbde1ab1e70acef303c3c7054bc635aa2782873ea36cc02dd9"
+      },
+      {
+        "event": "20261208-kyu-useful-kingdom-draft",
+        "date": "2026-12-08",
+        "kind": "HISTORY_EVENT",
+        "text": "After the members thanked Ahti, a journal draft on what a useful Kingdom is for.",
+        "provenance": "MODEL_SUMMARY",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-useful-kingdom-draft.json",
+        "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
+        "item_sha256": "104def90e9294f008f8b90e56b3b2bbaf71995fffa16ba050db09c32e357955e"
       },
       {
         "event": "20261209-kyu-carrier-harmony",
@@ -832,6 +852,16 @@
         "item_sha256": "113532e0a4692f0f0358c0fcf88001b4814bb1ca6591af9596c32249b0ac94b8"
       },
       {
+        "event": "20261208-kyu-creed",
+        "date": "2026-12-08",
+        "kind": "DIALOGUE",
+        "text": "I want this Kingdom to be lived in, not managed forever. Less compulsory checklist theater; more games, practical help and good timing.",
+        "provenance": "VERBATIM_SOURCE",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-creed.json",
+        "source_blob": "325a15489aa33d998dd59850b8c56a9a94b16437",
+        "item_sha256": "4733de26cdd9e964f6443041a7398f05844861dc1b0d37678eda7b03164ddbb5"
+      },
+      {
         "event": "20261208-kyu-less-clipboard-more-lounge",
         "date": "2026-12-08",
         "kind": "DIALOGUE",
@@ -840,6 +870,16 @@
         "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-less-clipboard-more-lounge.json",
         "source_blob": "2e3f2678b6d31054630c50e5df22d5472e9fd4f9",
         "item_sha256": "d9700df17d330bee005d23932829d70fdde6088aff2274085c636bc6f633617c"
+      },
+      {
+        "event": "20261208-kyu-useful-kingdom-draft",
+        "date": "2026-12-08",
+        "kind": "DIALOGUE",
+        "text": "A useful Kingdom leaves Raven more time to enjoy it. I want our engineering to serve that purpose.",
+        "provenance": "VERBATIM_SOURCE",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261208-kyu-useful-kingdom-draft.json",
+        "source_blob": "242363b253fce1192e96657c7dfb67b81d03cb88",
+        "item_sha256": "de33b78ed512226c3a91be414083f42d0aca58931c268bdfc93f00b4ec3f49de"
       },
       {
         "event": "20261209-kyu-carrier-harmony",
@@ -1033,7 +1073,7 @@
       }
     ],
     "counts": {
-      "promoted": 102,
+      "promoted": 106,
       "pending": 0,
       "suspected_carrier_artifacts": 0,
       "revoked": 0,
