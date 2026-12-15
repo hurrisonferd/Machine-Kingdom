@@ -222,16 +222,160 @@
         "kind": "artwork",
         "git_blob": "960a7c13afe2848e6ebaad770da896bdd665a444",
         "provenance": "New explicitly requested VI-A-alt replacement, not original missing alternate atlas. PNG RGBA 1254x1254; nine interface components."
+      },
+      "Assets/Branding/VII-B_application_icons.png": {
+        "sha256": "1ea0bb6b9ea4488527cfc953b464b3ed2df43b90ffd6ef25e1500b8e34f96329",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "a90f355df23a90d74f520505e35855aa2d13c778",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Branding/VII-D_splash_loading.png": {
+        "sha256": "b3917ce3d8f0f31600795fab91b11f20f162890e0003cd90ded5c39c62d11d89",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "e86bf6d951be28e8787bde07462f7a343b961ee5",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/FX/V-A_kinetic_particles.png": {
+        "sha256": "f50c5d3a8f8ae195cc0a08764d2ecf000184fa276c30d047d99ddc28db71d20d",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "aeea0817a695097083d707f4885c9410706922e6",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/FX/V-B_impact_destruction.png": {
+        "sha256": "3482461835d82733c057fedf7f10fee6002f49af18b8d2db17fa6808e3d422ea",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "3b05ffb50f0aa11b54ceaf0f4f66e46547d60fa2",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/FX/V-C_kinetic_trails.png": {
+        "sha256": "e5ad4ffd8afe8bb2b88191f188d5f2b0d4280bda4dab1d786c17143741e82e65",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "020fca5803b3086b7903892a3d444d7ac1ce3439",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/FX/V-D_shield_ricochets.png": {
+        "sha256": "c15fc3169ec43e6b1f69fd701d2d5aa6eeb0147fb8b81495d71d29efeebcc3db",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "6aee4f1f3e87379426a8f569d08a8f618e649914",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/FX/V-E_loot_fever.png": {
+        "sha256": "34517ca51c4c25016ddbaf925f0d37b383df59d32bfd738613e5808a06f148f8",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "b0b2f4bcd488bbf441deaa3c6a5254ca13921623",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Marbles/III-A_marble_material_genome.png": {
+        "sha256": "3f59613b2fafcbae968f09c5a7e0b28dc5bf4181ed2e07bb804b015aef78737e",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "65b8abd9d25ece506914b1d32b1f61392b8bc50c",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Marbles/III-B_marble_primary_patterns.png": {
+        "sha256": "62c57e3b751730657fb646668742182bde8b8d6425c4e3144ceb757689c647ef",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "113b78a50f33874ef6c8241531f58c46d93d1c35",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Marbles/III-C_marble_secondary_details.png": {
+        "sha256": "ada57f1dd0c2e8cfafd3c56186b64431dbbb1ae832b570d0aa0ea59ff272337d",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "0f6869be241ffd7149a499d133b085f3dba9deda",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Marbles/III-D_marble_emissive_patterns.png": {
+        "sha256": "9ae76235e53925efb2d96543bef5d95eac377ba1cda316e66b49196b4836f6b0",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "265d9e899eb9421607d39bc370b54f33b77e80b4",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/Materials/I_foundry_materials.png": {
+        "sha256": "c15615d70b9f2eceac510abd2f8c5c82fe830acf799a5f64b9d0997705a6d6cc",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "d11868b9465ffd018f9a44962e369515ae1e78ba",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/UI/00_kinetic_foundry_arena_concept.png": {
+        "sha256": "dae3ebd7a04b126ca204b0a0de36c2969ead6761e93ad46fc8dfbb93130707c1",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "819bb1fca1da4955a8612c58eba68ebdab0a5bf8",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/UI/VI-A-alt_interface_architecture_alternate.png": {
+        "sha256": "13c71aeb6a7fc6002d7ff1c6bcc796af2321254596a71ea13efeea6b5f784339",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "44136951697634d272e75cf2b35c2ed41dc5cbc0",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
+      },
+      "Assets/UI/VI-E_menu_environments.png": {
+        "sha256": "f8a9d71e4e5538e9825691509b9630b32fd3cdd9cc2a3eae88c88c1aa2f906a2",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "PACHINKO BOUNCE ARCHIVE RECOVERY. Complete public original artwork restoration first. Preserve variants.",
+        "kind": "artwork",
+        "git_blob": "e5452375feb4d722572cce1f8cf8c5cfc69efce6",
+        "provenance": "Exact original from recovered GOLD archive, verified against local source bytes."
       }
     },
     "asset_archive": {
-      "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
+      "scope": "Raven-approved original atlas artwork and previously published variants only; no private source, builds, design documents or unrelated artwork.",
       "authorization": "We want the assets in the public machine kingdom ugh",
       "expected_sheets": 24,
       "committed_sheets": 24,
       "pending_sheets": 0,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "complete 24/24 atlas slots on publication branch; III-A and VI-A-alt are regenerated replacements, not recovered originals. Fourteen received WebP files are archived without re-encoding."
+      "status": "24 publication slots preserved; 23/24 exact GOLD source PNGs now present. VII-C original remains private and verified; transfer HOLD. Existing WebP and regenerated variants retained.",
+      "originals_expected": 24,
+      "originals_committed": 23,
+      "originals_pending": 1,
+      "variants_retained": 16,
+      "pending_original": {
+        "slot": "VII-C",
+        "git_blob": "de60c7d50206c785085bbad052b1eeaa2f337d8d",
+        "sha256": "a8338006247b944d763d892e27fbca645f0bb47c3b6a00a7d4aa11d16f5ac54c"
+      }
     }
   }
 }
