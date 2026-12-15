@@ -47,6 +47,7 @@ Usage (repository root):
     python3 .../carrier_isolation.py approve MEMBER ... --item SHA256 [--override-flag]
     python3 .../carrier_isolation.py revoke MEMBER --recorded-by ... --instruction "..." (--event ID | --item SHA256)
     python3 .../carrier_isolation.py compile MEMBER [--write]
+    python3 .../carrier_isolation.py import-archive MEMBER --archive /path/to/Jarvis-Private
 """
 from __future__ import annotations
 
@@ -149,8 +150,8 @@ def ledger_path(root: Path, member: str) -> Path:
     return home(root, member) / LEDGER
 
 
-def load_ledger(root: Path, member: str) -> dict[str, Any]:
-    p = ledger_path(root, member)
+def load_ledger(root: Path, member: str, path: Path | None = None) -> dict[str, Any]:
+    p = path or ledger_path(root, member)
     if not p.is_file():
         return {"schema": LEDGER_SCHEMA, "member": member, "authority": LEDGER_AUTHORITY, "approved": [], "revoked": []}
     data = json.loads(p.read_text(encoding="utf-8"))
@@ -159,11 +160,11 @@ def load_ledger(root: Path, member: str) -> dict[str, Any]:
     return data
 
 
-def scan(root: Path, member: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def scan(root: Path, member: str, deposits: Path | None = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Items from STANDARD same-member deposits, plus metadata-only withheld deposits."""
     items: list[dict[str, Any]] = []
     withheld: list[dict[str, Any]] = []
-    for path in sorted((home(root, member) / DEPOSITS).glob("**/*.json")):
+    for path in sorted((deposits or home(root, member) / DEPOSITS).glob("**/*.json")):
         if path.is_symlink() or not path.is_file():
             continue
         raw = path.read_bytes()
@@ -213,9 +214,9 @@ def scan(root: Path, member: str) -> tuple[list[dict[str, Any]], list[dict[str, 
     return items, withheld
 
 
-def evaluate(root: Path, member: str) -> dict[str, Any]:
-    items, withheld = scan(root, member)
-    ledger = load_ledger(root, member)
+def evaluate(root: Path, member: str, deposits: Path | None = None, ledger_file: Path | None = None) -> dict[str, Any]:
+    items, withheld = scan(root, member, deposits)
+    ledger = load_ledger(root, member, ledger_file)
     approved = {(a["item_sha256"], a["source_blob"]): a for a in ledger["approved"]}
     revoked = {r["item_sha256"] for r in ledger["revoked"]}
     out: dict[str, Any] = {"promoted": [], "pending": [], "suspected_carrier_artifacts": [], "revoked": [],
@@ -233,8 +234,8 @@ def evaluate(root: Path, member: str) -> dict[str, Any]:
     return out
 
 
-def compile_section(root: Path, member: str) -> dict[str, Any]:
-    ev = evaluate(root, member)
+def compile_section(root: Path, member: str, ev: dict[str, Any] | None = None) -> dict[str, Any]:
+    ev = evaluate(root, member) if ev is None else ev
     keep = ("event", "date", "kind", "text", "provenance", "source_path", "source_blob", "item_sha256")
     rows = [{k: r[k] for k in keep} for r in ev["promoted"]]
     return {
@@ -265,6 +266,39 @@ def write_card(root: Path, member: str, section: dict[str, Any]) -> tuple[Path, 
     card.parent.mkdir(parents=True, exist_ok=True)
     card.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return card, action
+
+
+ARCHIVE_MEMBERS = Path("RavenOS/State/MemberContinuity/Members")
+ARCHIVE_LABEL = "Jarvis-Private"
+
+
+def import_archive(root: Path, archive: Path, member: str) -> dict[str, Any]:
+    """Publish a member's approved history from the private archive. Approved items only.
+
+    Deposits stay in the archive. The archive's own gate decides what is promoted (same rules,
+    same ledger); this copies the promoted rows into the card and the ledger rows that approve
+    them into the home's ledger, so member_packet can verify every row here. Source paths are
+    prefixed with the archive's name. Withheld and pending items leave no content behind.
+    """
+    archive = archive.resolve()
+    deposits = archive / ARCHIVE_MEMBERS / member / "Deposits"
+    archived = archive / ARCHIVE_MEMBERS / member / "Reviews" / "OWNER-REVIEW.v2.json"
+    if not deposits.is_dir() or not archived.is_file():
+        raise SystemExit(f"archive has no deposits or review ledger for {member}")
+    ev = evaluate(archive, member, deposits, archived)
+    for row in ev["promoted"]:
+        row["source_path"] = f"{ARCHIVE_LABEL}:{row['source_path']}"
+    keep = {(r["item_sha256"], r["source_blob"]) for r in ev["promoted"]}
+    old = load_ledger(archive, member, archived)
+    ledger = {"schema": LEDGER_SCHEMA, "member": member, "authority": LEDGER_AUTHORITY, "imported_from": ARCHIVE_LABEL,
+              "approved": [a for a in old["approved"] if (a.get("item_sha256"), a.get("source_blob")) in keep],
+              "revoked": old["revoked"]}
+    p = ledger_path(root, member)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(ledger, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    card, action = write_card(root, member, compile_section(root, member, ev))
+    return {"card": card.relative_to(root).as_posix(), "ledger": p.relative_to(root).as_posix(), "action": action,
+            "counts": {k: len(v) for k, v in ev.items()}}
 
 
 def _record(root, member, kind, recorded_by, instruction, events, item_hashes, override_flag=False):
@@ -342,6 +376,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("check"); c.add_argument("--text", required=True)
     r = sub.add_parser("review"); r.add_argument("member"); r.add_argument("--markdown", action="store_true")
     k = sub.add_parser("compile"); k.add_argument("member"); k.add_argument("--write", action="store_true")
+    i = sub.add_parser("import-archive"); i.add_argument("member"); i.add_argument("--archive", required=True)
     for name in ("approve", "revoke"):
         a = sub.add_parser(name); a.add_argument("member")
         a.add_argument("--recorded-by", required=True); a.add_argument("--instruction", required=True)
@@ -362,9 +397,14 @@ def main(argv: list[str] | None = None) -> int:
                 for k, v in ev.items() if k != "withheld_privacy"}
         print(json.dumps({"member": member, "counts": {k: len(v) for k, v in ev.items()}, **view}, indent=2, ensure_ascii=False))
         return 0
+    if args.cmd == "import-archive":
+        print(json.dumps(import_archive(root, Path(args.archive), member), indent=2)); return 0
     if args.cmd == "compile":
         section = compile_section(root, member)
         if args.write:
+            if not (home(root, member) / DEPOSITS).is_dir():
+                raise SystemExit(f"no deposits in {member}'s home: compiling here would erase imported history; "
+                                 "use import-archive")
             card, action = write_card(root, member, section)
             print(json.dumps({"card": card.relative_to(root).as_posix(), "action": action, "counts": section["counts"]}, indent=2))
         else:

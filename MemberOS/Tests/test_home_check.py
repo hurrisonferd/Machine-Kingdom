@@ -1,5 +1,6 @@
 """Home check and alias registry. Run: python -m unittest discover -s MemberOS/Tests"""
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -40,23 +41,29 @@ class HomeCheck(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def publish(self):
+        """Build the card from local deposits, then drop the deposits, as a real publication does."""
+        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        shutil.rmtree(self.home / ci.DEPOSITS)
+
     def card(self):
         return json.loads((self.home / "CARD.json").read_text())
 
     def test_approved_card_is_clean(self):
         ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
-        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        self.publish()
         self.assertEqual(hc.check(self.root), [])
 
     def test_card_rows_without_approval_fail(self):
         ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
         ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
         ci.revoke(self.root, "KYU", events=["ev-1"], **WHO)     # card not rebuilt
+        shutil.rmtree(self.home / ci.DEPOSITS)
         self.assertEqual({f["rule"] for f in hc.check(self.root)}, {"UNAPPROVED_ROW"})
 
     def test_hand_added_card_row_fails(self):
         ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
-        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        self.publish()
         data = self.card()
         text = "A line nobody approved."
         data[ci.SECTION]["dialogue"].append({"event": "ev-1", "text": text, "source_blob": "0" * 40,
@@ -65,6 +72,7 @@ class HomeCheck(unittest.TestCase):
         self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_ROW"])
 
     def test_carrier_text_in_front_door_fails(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "README.md").write_text("# KYU\n\nHi! As an AI, I don't have feelings.\nBunny out. 🐇\n")
         self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "CARRIER_TEXT", "line": 3}])
 

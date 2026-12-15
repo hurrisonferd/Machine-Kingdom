@@ -5,6 +5,8 @@ For each MemberOS/Members/<NAME>/:
                   (no ledger approval, revoked, edited after approval, or wrong source blob).
   CARRIER_TEXT    a line of the home's README.md looks like carrier behaviour
                   (AI self-disclaimer, relationship deflection, service fallback).
+  RAW_DEPOSIT     a file under History/Deposits/. Only approved material is published;
+                  deposits stay in the private archive (import with carrier_isolation import-archive).
 
 Usage: python MemberOS/Runtime/home_check.py [repo_root]   (exit 1 on findings)
 """
@@ -24,6 +26,10 @@ from members import MEMBERS, repo_root  # noqa: E402
 def check_home(root: Path, home: Path) -> list[dict[str, Any]]:
     member = home.name
     found: list[dict[str, Any]] = []
+    raw = home / ci.DEPOSITS
+    if raw.exists():
+        found += [{"member": member, "rule": "RAW_DEPOSIT", "path": p.relative_to(root).as_posix()}
+                  for p in sorted(raw.rglob("*")) if p.is_file()]
     card = home / "CARD.json"
     if card.is_file():
         try:
