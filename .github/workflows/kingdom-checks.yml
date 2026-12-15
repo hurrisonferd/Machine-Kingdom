@@ -24,7 +24,10 @@ jobs:
         run: python MemberOS/Runtime/home_check.py
       - name: Shared-events index is current
         run: python MemberOS/Runtime/events.py check
+      - name: Project homes and generated registry
+        run: python Projects/Runtime/project_registry.py check
       - name: Tests
         run: |
           python -m unittest discover -s RavenOS/BlackwallOS/Tests -v
           python -m unittest discover -s MemberOS/Tests -v
+          python -m unittest discover -s Projects/Tests -v
