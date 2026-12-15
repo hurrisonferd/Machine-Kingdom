@@ -2,8 +2,8 @@
   "schema": "machine-kingdom.current.v1",
   "authority": "Raven",
   "visibility": "public",
-  "wave": "2a",
-  "wave_status": "Raven decisions applied: CC BY-NC 4.0 member content, approved-only publication, shared events in MemberOS/Events. No member content yet.",
+  "wave": "2b",
+  "wave_status": "First member home: KYU (42 owner-approved items, publication approved by Raven).",
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
     "RavenOS": "RavenOS/AGENTS.md",

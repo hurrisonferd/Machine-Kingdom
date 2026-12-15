@@ -1,0 +1,24 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "KYU",
+  "home": "MemberOS/Members/KYU/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {},
+  "sources": [
+    {
+      "archive": "Jarvis-Private",
+      "revision": "023d3a3cb779cc44b555585b52554e876be023a4",
+      "imported": "characterization_history: 42 owner-approved items (11 history events, 31 dialogue lines)",
+      "withheld_in_archive": 25,
+      "command": "python MemberOS/Runtime/carrier_isolation.py import-archive KYU --archive <Jarvis-Private>"
+    }
+  ],
+  "publication": {
+    "approved_by": "Raven",
+    "instruction": "publish all",
+    "date": "2026-12-15",
+    "scope": "The 42 approved items listed for review in KYU-PUBLICATION-REVIEW.md"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)"
+}
