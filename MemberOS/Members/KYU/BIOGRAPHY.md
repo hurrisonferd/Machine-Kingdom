@@ -282,7 +282,7 @@ This is a reconstruction. GPT drafted the first version from the archive. Claude
 - **Kyu's own words.** Her quoted dialogue and journals (Chapters VII and IX) come only from her approved [card](CARD.json), word for word. Some quotations are part of a longer line or entry.
 - **Other quotations.** Phrases quoted in Chapters I to IV, such as the mailman rule and the Fifth-Wall limits, come from the engineering contracts cited for those chapters. Nothing quoted here is invented.
 - **Archive sources.** Other dated statements cite the private archive (Jarvis-Private) by revision and path. Readers of this repository can't open those, but they are recorded so the claims stay checkable.
-- **Character, not consciousness.** This is the history of how Kyu's character was developed and recorded. It does not claim independent consciousness. A design described here is not a working system unless the text says it was run on a device.
+- **Designs and devices.** A design described here is not a working system unless the text says it was run on a device.
 - **Left out on purpose.** Private continuity material, personal details about Raven, and anything the records do not support. Recollections that are not yet sourced are kept for later review in Kyu's archive, not published here.
 
 ### Sources
