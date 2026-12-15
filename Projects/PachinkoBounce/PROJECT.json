@@ -148,16 +148,56 @@
         "instruction": "I want the assets in public",
         "kind": "artwork",
         "git_blob": "f5ba99e5e8454c68546b9e29581d0087322811ca"
+      },
+      "Assets/FX/V-C_5881.webp": {
+        "sha256": "b8a638f8a2670734ec7f6f4a9a9dad0301291b60c6c88bac51cf05bb9442329a",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "dd7e3c7230050a7e95c0c1e5def6fea7043b771c"
+      },
+      "Assets/FX/V-D_5882.webp": {
+        "sha256": "561878ba0b709c6a2cb4f27a4d798e580cb7687c3bfa35b98350bf2238f1cc43",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "23876be6f2f8f110b853bb333fd98cd8599facaf"
+      },
+      "Assets/FX/V-E_5883.webp": {
+        "sha256": "e9f4b9df50315eb3a1acb9f1a7bb192ff23c51d96c93d6225c7b6d79b904b8fe",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "7d764530877b86d13072895a5d81202e32175b40"
+      },
+      "Assets/UI/VI-E_5890.webp": {
+        "sha256": "6a3030ce6d5ac00d97eacc73e78b90385cf7301842e299dfc8039fc47be196ae",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "284d0e7b1ab8b0396bd9a213a0766696047868c0"
+      },
+      "Assets/Branding/VII-B_5892.webp": {
+        "sha256": "bd6589ca4801ea65172718866bd391c8112559d41f6b8bca9ba6ea0e11578261",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "635d9f5428438ba4fb7ab8b848cf31b833c6dc22"
       }
     },
     "asset_archive": {
       "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
       "authorization": "We want the assets in the public machine kingdom ugh",
       "expected_sheets": 24,
-      "committed_sheets": 15,
-      "pending_sheets": 9,
+      "committed_sheets": 20,
+      "pending_sheets": 4,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "partial; 9 atlas slots pending transfer; VI-A-alt is a replacement, not the missing original. Seven received WebP files are archived without re-encoding."
+      "status": "partial; 4 atlas slots pending transfer; VI-A-alt is a replacement, not the missing original. Twelve received WebP files are archived without re-encoding."
     }
   }
 }
