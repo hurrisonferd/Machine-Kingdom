@@ -188,16 +188,32 @@
         "instruction": "I want the assets in public",
         "kind": "artwork",
         "git_blob": "635d9f5428438ba4fb7ab8b848cf31b833c6dc22"
+      },
+      "Assets/Arenas/arena-themes_5893.webp": {
+        "sha256": "8a87a172635724ddd50038b43b8682a2b34240f60d3f8a018171498f7802f482",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "3b6740f57c07a8bc74f08f97c617def514b235a8"
+      },
+      "Assets/Branding/promo-scenes_5900.webp": {
+        "sha256": "2698f7429fa352b1cc2201b8f0bf5b60adcad5a35341a0d593a08f7c7970db51",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "2884c8663019a2bd2133a4bdd007679391d824ad"
       }
     },
     "asset_archive": {
       "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
       "authorization": "We want the assets in the public machine kingdom ugh",
       "expected_sheets": 24,
-      "committed_sheets": 20,
-      "pending_sheets": 4,
+      "committed_sheets": 22,
+      "pending_sheets": 2,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "partial; 4 atlas slots pending transfer; VI-A-alt is a replacement, not the missing original. Twelve received WebP files are archived without re-encoding."
+      "status": "partial; 2 atlas slots pending transfer (5869 and VI-A-alt); VI-A-alt is a replacement, not the missing original. Fourteen received WebP files are archived without re-encoding."
     }
   }
 }
