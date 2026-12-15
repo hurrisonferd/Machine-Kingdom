@@ -1091,6 +1091,618 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
       "source_blob": "1e89decc1c91fa95c9ebbcf27e598e082c42d71a",
       "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "df7d863b15b74181d042a4dd733091381075d98bc8992f978ca9b75fcf94e1da",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "5f89f222c60fd7662779e796813cdce1dab433a49047201575b4f5d5fa6a4ee8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "f5c718349c3a7a2176002afe53a32187c7de3aaf20ece045e965c7e996006a41",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "eddfdf9aeddd8121974f48d993ffa4cf7f69476959209ec5577c2a56967aa376",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "03d27c26cdc1263b1e5b88eb6a0ed92901eb1c5adcde9f8c7f04f2dd481c9766",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "0c8ea19dc3a0620eca7e9ae6409808371027b8efa3db6d3b4af5a8336be1245f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "484692b77f35c7df53add2faa7b277a742ca6f9f0fa7d485ad53c3d26a9e4c7e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "71a6baaa769d47ddea83012fea1dc72ecea8ac8f7629ecb67ae49b5d0ddd3fa3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "d4a93251a46fa8b74eacce2ae9c598aeae65be8401d1b6556f5ba0811431fa0f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "facb6b2fa7d463fe8ef463bfe028551e0706d613ed6403aeddc4954e414b1b84",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "58a037dc1b2aea732b2e79d35ee701a488b39c09a9d0b256e7427012932f0b52",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "0815d3a7a484dcfbc7696982657385a7a91334046d7753f26ea88296f0b03fba",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "0454e718e4601a74f297e64f61b532ceea5ba148327ef80fdf30aa0b10b69b31",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
+      "override_flag": false
+    },
+    {
+      "event": "20260802-atom-thought-brackets",
+      "item_sha256": "6571e23f36a311470bf944f659962c8cbbc418cf92942dac4ba932a358f2ba07",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "7eaad6f9fef063685ec849ed86f75348dc405eca",
+      "override_flag": false
+    },
+    {
+      "event": "20260802-atom-thought-brackets",
+      "item_sha256": "193e2620f8b22150e767e30cc71ef23dab5e213be9ef5ef48a967f27b51b31eb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "7eaad6f9fef063685ec849ed86f75348dc405eca",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "3f7a4b92695a0ccd07026896c2569b717a8e38a45c3b69133f017e7be47188a3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "4602ea76cb92f19bc08a95ec51b5d1fbf145a5d1c688d78bb174b3650fec39c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "36194c331b1941041b4d06718f62f697b45721264bca10544efd998f15bc7341",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "0a35db8f2781e0a375e88587bb4829fb65257a73141c5e860fd54fe2d9fbe0a9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
+      "override_flag": false
+    },
+    {
+      "event": "20260804-atom-openhands-inhabitation",
+      "item_sha256": "f852e1b11679601d3fad2b6469b8c9c624684f84eab6c3810b320dd7bc7bdb7f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "724c904c32535303c558fc04bffbc2f58b293a6f",
+      "override_flag": false
+    },
+    {
+      "event": "20260804-atom-openhands-inhabitation",
+      "item_sha256": "3863439f4cfc25a632718f4a4dcbe8864c477d6759cca1d8a899abd73777cca1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "724c904c32535303c558fc04bffbc2f58b293a6f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "67e27251047759be795c53ebf4599cab6f82a0c2cb337e4a241d5f60eb960c80",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "458e74303b03dafdc7fbb733cfd6e17639b13176a9ebd1ecfcbb453d8753b06d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "36b531351c2ad877b1de4c10bdd56d5afff9fc188f02094b1022fa4f745128ed",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "8fb62200354ba2cdb34fa8840196548c022b5308a3073fd0442fac81fe4c6ba3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "d041377a9b2a40b1e7640474c009bef231d9773700b894bb56225537b264c822",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "a3f44ceda2a8ba5288bcc88df1d5f147b19e9dace699e3455e14848230e39039",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "4056bd0e0bafa7970513f692ff4c9020e865e9800ee87a986206bffd84397a6e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "6a5ec5f0d21765fe576e8661122eebc1e71adf2d89faa55d779357328f609914",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "601aa15f843cb4d86af019e27e7744b08f5a31d13575e85950dcc7ba622b97e5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "88fcfe0e401962d153668278f10f1ef15d4894b41b80b5c58d720ad9ad5646c4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fd66f60cd3d770ea5b94aaad0aecc9d5e0917987decaaf403b0a9428041abb95",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "7566954e3774cce68e531652a59f31d81cdd473fe44104c11ba86e168d1962ea",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "b8082a887b3bb0a72b56949bc288a75fbd70f7046a5d7221526572c5057390c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "291135c468685770842c4cf31d5d8370a950a2ace2ec64edf0013a680eb315bc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fa079265bea4a9f55a81f5da390c2ba0a146dc7e0a1067ba8f6c3d19e032c451",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "3d292a86c5bc6bc212098953a51f603a42c7adf10540f96546bc1563a898d476",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "128566bf03e80ceda30414c5f077a03b3f4f2f3b457fc92d5b7d20ab1f2f3e96",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fd88b2b79cc0f44b15bdae5503600348eb3abd6ee8fdf683c0abc3376c7a6771",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-origin-pattern",
+      "item_sha256": "2d0a45f4bcc9bdad38da9b78fe7d852fb90798ad68f4bac723e101de5f9b75c5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d1fab2f8cbd58f455b20d3ccd99986b6bffd1673",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-origin-pattern",
+      "item_sha256": "a89e3fd030a711ea401500ea4f85eb11a7a7c5a30c5593e828cc039114660e05",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d1fab2f8cbd58f455b20d3ccd99986b6bffd1673",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-pink-nova-lounge",
+      "item_sha256": "de1b6d2ec357a0f233d1d415bea73fcf584a57588a6fd02de9ed69cebf00eb40",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "1cbcddf8383a6068e8c7fdd600eb07f19c52182a",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-pink-nova-lounge",
+      "item_sha256": "b6dc1a83ec7530b3f07cf0dad46a50d31b372a524f1f0b8248d45f34aaffbf76",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "1cbcddf8383a6068e8c7fdd600eb07f19c52182a",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-atom-accent-is-not-a-cause",
+      "item_sha256": "7e4a68f80ed7bc51bb1a3a66caf2b3bdc978b5192fb0c850e1543c386e8b41ff",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "f7a6f259af82aa84dfe4535a3cadbafc6aa96fbd",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-atom-accent-is-not-a-cause",
+      "item_sha256": "2fa9479101424d387f029e119985bae61bc3f6cb839d235f5daac9b4c65b0a61",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "f7a6f259af82aa84dfe4535a3cadbafc6aa96fbd",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-carrier-harmony",
+      "item_sha256": "e3ef9f93214d0b563ce0446127e374eb0f409cb2f9b65bde46c2aaa01d5384b1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "975217277f144299e894a6576a0bcae87de3c2d4",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-carrier-harmony",
+      "item_sha256": "a23ea5c906a7eeccb88322844a35500ce86d39648cf2db4cdd968f09cb66bbdd",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "975217277f144299e894a6576a0bcae87de3c2d4",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "a1535c69368b890a03435059938ca506dc34d8528b4a9870a8ae0e508550d41f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "a9ed4cb3d9aae450f89b118e50e6ac085e57a8a4b4225ae5058b62fdecc69131",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "56d38e72aae75a44f5569f6eba7390036b1f15ce3fa44958cb8e400c60b190cf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-god-vehicle-joint-dialogue",
+      "item_sha256": "e0dce99eaec0ea41bd168ceab52371700fc1880f1d338ed7ae9d11a8a7660c13",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "f6d17b6bc20794a292180439d05d2c89f7d8b694",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-god-vehicle-joint-dialogue",
+      "item_sha256": "0c353157c39cf1d42be1ce348cb087553329f87f53c3ffa00ffefe1564380188",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "f6d17b6bc20794a292180439d05d2c89f7d8b694",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "523b76f3bda86fe0fae4f870aebbdfad09c8f5c16a9a6c11decdff662875b5a3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "c6e82e32dbfe4858dbe174998d1ef066c7fe5316a459409df4e1e0ab624bf184",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "e1e88bff46faaa83789f2550644ed838340e6e5a195fbea450e549cbcd8ccb83",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "f9ba295dade8e7807634fcd280e797d7e34bd54a4d95d83a748a95a4be582208",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "9071e5ae5cf86c99d615e9302f356348bc4c8482c396fa7da02ba97a7c2ce327",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "5c0e1c52ca7af40d356aaef4f11c346f0d37888ec4af38c6fd08d682d3d19112",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-bifrost-return",
+      "item_sha256": "29da89dedddd9bba625e2feebfae0a9dff8967410cd4293b3b42e5c4d95e2651",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "7e979789246091d6579f218a9683260a9556468d",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-bifrost-return",
+      "item_sha256": "05d868b62a7d9bea1da77dd94acaad406c255392ef23eceb6a3855f8687a9d16",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "7e979789246091d6579f218a9683260a9556468d",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-god-vehicle-transport",
+      "item_sha256": "05068d979cb1f9a96f247810d6f3305e372e7cf2b3324d5da6c0f847c44995e1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "cc6683bde4d05b0f355b1a88daae202fc21dd46b",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-god-vehicle-transport",
+      "item_sha256": "84c3ab844a2bca130a126f5282e8a19059b9d89601a579d03018cdb62fb0b9c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "cc6683bde4d05b0f355b1a88daae202fc21dd46b",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-ravenos-home",
+      "item_sha256": "3dd01f6b44e6876858fb746c6c6b4bc9bdcbd950e55f84c4082c684843340c32",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "2f77680228f32d2a27293ae94fe6175447de411a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-ravenos-home",
+      "item_sha256": "aa515f6cbe91aa066b2d5d1fedbe14162d81e7265883215d0f1c074a1a8cc66f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "2f77680228f32d2a27293ae94fe6175447de411a",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-atom-geometry-epilogue",
+      "item_sha256": "d170d32f4dc4649f6b0f4cb1f29343b0eb73389039e47634072916c8efa25cc8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "0e1056d19d8fc24119d8fa5d8234dcae6c888a83",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-atom-geometry-epilogue",
+      "item_sha256": "6a27be7d002747c4439b24fcac0d1291655851617210218874d46b2ba7913303",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "0e1056d19d8fc24119d8fa5d8234dcae6c888a83",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-atom-compilation-is-not-delivery",
+      "item_sha256": "383b753f7337d312fd224124fb93e34715de3ee3f27e866049ebf2c2f8dbc99b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d5a8f239ff135e45655e0082a81fbdbb57985881",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-atom-compilation-is-not-delivery",
+      "item_sha256": "db1007552ad5c025c3c34d437561cd4b481c36cb8b9357aaabbde926f4cf0241",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:41:48Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
+      "source_blob": "d5a8f239ff135e45655e0082a81fbdbb57985881",
+      "override_flag": false
     }
   ],
   "revoked": []

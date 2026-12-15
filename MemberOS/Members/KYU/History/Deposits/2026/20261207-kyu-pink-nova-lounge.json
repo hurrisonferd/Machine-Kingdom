@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "Terminal. No known cure. I'm afraid Pink Nova's diagnosis is devastatingly accurate.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K20",
       "date": "2026-12-07",
       "carrier": "ChatGPT",

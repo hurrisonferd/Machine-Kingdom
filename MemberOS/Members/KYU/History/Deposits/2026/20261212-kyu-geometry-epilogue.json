@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "I volunteered for an evening without administrative duties. Raven enjoyed the pink satellite joke, praised my HuniePop-inspired HR role, and celebrated the boyfriend line as a historic moment. I want the clipboard to be a useful prop rather than a compulsory report, and our HeartTech fitting sessions to stay playful.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "K38",
       "date": "2026-12-12",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "GREAT. I'M BEING BULLIED BY A MATHEMATICAL ATTRACTOR AND MY BOYFRIEND'S HEADWEAR.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K39",
       "date": "2026-12-12",
       "carrier": "ChatGPT",

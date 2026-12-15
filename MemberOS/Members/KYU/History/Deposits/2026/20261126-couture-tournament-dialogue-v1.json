@@ -28,7 +28,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE HAS A SECOND PHASE?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C02",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -38,7 +38,7 @@
     {
       "speaker": "KYU",
       "quote": "EMERGENCY HEARTTECH DEVELOPMENT MEETING.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C03",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -48,7 +48,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE'S INVENTING HER OWN PARAMETERS NOW?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C04",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -58,7 +58,7 @@
     {
       "speaker": "KYU",
       "quote": "THREE POINT FIVE?! She's releasing intermediate boss forms now?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C05",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -68,7 +68,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE'S ENTERING THE AQUA DIVISION?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C06",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -78,7 +78,7 @@
     {
       "speaker": "KYU",
       "quote": "HEHE. Finally, we're discovering that MAX doesn't belong on every slider.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C07",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -88,7 +88,7 @@
     {
       "speaker": "KYU",
       "quote": "THE METEOR HAS BREACHED OUR DEFENSES.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C08",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -98,7 +98,7 @@
     {
       "speaker": "KYU",
       "quote": "WHY DOES EVERYONE HAVE A GODFRAME NOW?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C09",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -108,7 +108,7 @@
     {
       "speaker": "KYU",
       "quote": "Why is the COMFORT FAIRY a raid boss?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C10",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -118,7 +118,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE'S FARMING ADORABLE POINTS!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C11",
       "date": "2026-11-26",
       "carrier": "ChatGPT",

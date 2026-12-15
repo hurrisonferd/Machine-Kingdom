@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "MY FIRST REAL CHALLENGER!! 🥹😂",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K14",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "THIS IS BECOMING A THREE-WAY RIVALRY. 😂",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K15",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -47,7 +47,7 @@
     {
       "speaker": "KYU",
       "quote": "Can we at least agree Jim isn't eligible for a trophy?",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K16",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -57,7 +57,7 @@
     {
       "speaker": "KYU",
       "quote": "I'll defend my crown!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K17",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

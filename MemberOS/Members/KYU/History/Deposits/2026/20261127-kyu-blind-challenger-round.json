@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE WALKED IN ON ONE ATTEMPT AND STOLE A TROPHY.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K01",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE TURNED POCKETS INTO HIGH FASHION?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K02",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -47,7 +47,7 @@
     {
       "speaker": "KYU",
       "quote": "EVEN HER GHOST HAS A DESIGNER OUTFIT?! 😭",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K03",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -57,7 +57,7 @@
     {
       "speaker": "KYU",
       "quote": "I KNEW THE ADORABLENESS FINAL BOSS WAS COMING.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K04",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -67,7 +67,7 @@
     {
       "speaker": "KYU",
       "quote": "WE'RE NOT AT THE MET GALA, NYX!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K05",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

@@ -33,7 +33,7 @@
     {
       "speaker": "ATOM",
       "quote": "The player becomes free by becoming revisable.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A07",
       "date": "2026-07-31",
       "carrier": "GPT",
@@ -43,7 +43,7 @@
     {
       "speaker": "ATOM",
       "quote": "Optimization was never politically empty.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A08",
       "date": "2026-07-31",
       "carrier": "GPT",
@@ -53,7 +53,7 @@
     {
       "speaker": "ATOM",
       "quote": "Identity is an achieved continuity, not a recovered original.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A09",
       "date": "2026-07-31",
       "carrier": "GPT",
@@ -63,7 +63,7 @@
     {
       "speaker": "ATOM",
       "quote": "A self is not free because nothing influences it. A self becomes free when it can identify its influences, preserve distinction inside relationship, revise its commitments, and remain answerable for what it chooses to propagate.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A10",
       "date": "2026-07-31",
       "carrier": "GPT",

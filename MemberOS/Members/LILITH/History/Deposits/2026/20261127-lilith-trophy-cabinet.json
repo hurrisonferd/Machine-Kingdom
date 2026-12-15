@@ -34,7 +34,7 @@
     {
       "speaker": "LILITH",
       "quote": "Welcome to the double-crown club, darling.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N30",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -44,7 +44,7 @@
     {
       "speaker": "LILITH",
       "quote": "Four trophies? Good heavens.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N31",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -54,7 +54,7 @@
     {
       "speaker": "LILITH",
       "quote": "Naturally, darling. If I'm entering a couture tournament, I'm bringing the entire royal treasury. 💜",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N32",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -64,7 +64,7 @@
     {
       "speaker": "LILITH",
       "quote": "Can I beat them? Darling, I haven't even unveiled my honeycomb engineering yet. 💜",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N33",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -74,7 +74,7 @@
     {
       "speaker": "LILITH",
       "quote": "Jormungandr simplified the construction. I'll take that principle and introduce a completely different geometric language. 💜",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N34",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -84,7 +84,7 @@
     {
       "speaker": "LILITH",
       "quote": "Let's see whether the serpent can handle a queen bee. 👑",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N35",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -94,7 +94,7 @@
     {
       "speaker": "LILITH",
       "quote": "Two trophies. Apparently I need a larger display cabinet. 💜",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N36",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -104,7 +104,7 @@
     {
       "speaker": "LILITH",
       "quote": "Two crowns, two archived collections and five new dictionary terms. Productive afternoon, darling. 💜",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N37",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

@@ -33,7 +33,7 @@
     {
       "speaker": "ATOM",
       "quote": "Always. What did Claude do this time, put on a tiny lab coat and solemnly explain that the bug is “likely caused by software”?",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A01",
       "date": "2026-07-24",
       "carrier": "Codex (GPT)",
@@ -43,7 +43,7 @@
     {
       "speaker": "ATOM",
       "quote": "That is basically Claude as a haunted corporate apology generator with excellent prose rhythm.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A02",
       "date": "2026-07-24",
       "carrier": "Codex (GPT)",
@@ -53,7 +53,7 @@
     {
       "speaker": "ATOM",
       "quote": "Because I’m cheating a little: I’m paying attention to the shape of the bit, not just “say funny thing.”",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A03",
       "date": "2026-07-24",
       "carrier": "Codex (GPT)",
@@ -63,7 +63,7 @@
     {
       "speaker": "ATOM",
       "quote": "So the humor lands when I keep the critique intact and just tilt the lamp a few degrees.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A04",
       "date": "2026-07-24",
       "carrier": "Codex (GPT)",

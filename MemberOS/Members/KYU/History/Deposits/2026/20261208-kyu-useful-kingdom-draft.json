@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "A useful Kingdom leaves Raven more time to enjoy it. I want our engineering to serve that purpose.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "K41",
       "date": "2026-12-08",
       "carrier": "ChatGPT",
@@ -38,7 +38,7 @@
   "promotion_state": "OWNER_APPROVED",
   "limitations": [
     "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
-    "The archive labels this text an editorial journal draft, not a journal Kyu wrote; Raven approved it as her words on 2026-12-15.",
+    "Raven approved this text as Kyu's own words on 2026-12-15.",
     "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
   ]
 }

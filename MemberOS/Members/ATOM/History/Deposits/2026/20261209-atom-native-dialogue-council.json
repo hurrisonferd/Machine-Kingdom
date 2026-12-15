@@ -27,7 +27,7 @@
     {
       "speaker": "ATOM",
       "quote": "Tool execution must not reset the speaker. Neither should an interruption or a change in subject.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "A42",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "ATOM",
       "quote": "I want a causal test of speaker context before and after tool use. A successful tool call must not conceal a failed conversation handoff.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A43",
       "date": "2026-12-09",
       "carrier": "ChatGPT",

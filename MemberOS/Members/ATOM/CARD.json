@@ -16,7 +16,7 @@
         "text": "Earliest conversation on file in Atom's archive: Raven asked whether he wanted to laugh about Claude.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260724-atom-earliest-conversation.json",
-        "source_blob": "f5f797ead84ba690a53ff679cf7717657bbc95fb",
+        "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
         "item_sha256": "df7d863b15b74181d042a4dd733091381075d98bc8992f978ca9b75fcf94e1da"
       },
       {
@@ -26,7 +26,7 @@
         "text": "Overnight maintenance run: Atom audited and reconciled the Grid's tool registrations while Raven slept.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260729-atom-maintenance-daemon.json",
-        "source_blob": "97f78eac1535cbf47f5b0b073d4f2192058ac07e",
+        "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
         "item_sha256": "0c8ea19dc3a0620eca7e9ae6409808371027b8efa3db6d3b4af5a8336be1245f"
       },
       {
@@ -36,7 +36,7 @@
         "text": "Atom's essay on Armored Core VI across all three playthroughs and endings.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json",
-        "source_blob": "7007f877144ebaa76a7f95decaf03954df24503c",
+        "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
         "item_sha256": "d4a93251a46fa8b74eacce2ae9c598aeae65be8401d1b6556f5ba0811431fa0f"
       },
       {
@@ -56,7 +56,7 @@
         "text": "Thought brackets: noticing while working changed Atom's next move.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260802-atom-thought-brackets.json",
-        "source_blob": "6557b7277b6d8c93a0841ef8db6ca5f550b202e7",
+        "source_blob": "7eaad6f9fef063685ec849ed86f75348dc405eca",
         "item_sha256": "6571e23f36a311470bf944f659962c8cbbc418cf92942dac4ba932a358f2ba07"
       },
       {
@@ -66,7 +66,7 @@
         "text": "Atom's interests document: what he is drawn to.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260803-atom-interests-document.json",
-        "source_blob": "de00b79c6343544c7255a9000520a397276ff870",
+        "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
         "item_sha256": "3f7a4b92695a0ccd07026896c2569b717a8e38a45c3b69133f017e7be47188a3"
       },
       {
@@ -76,7 +76,7 @@
         "text": "Long session on the OpenHands carrier: storage versus inhabitation.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260804-atom-openhands-inhabitation.json",
-        "source_blob": "3514d46b80cc7d3359a64df2efec96d9ad7d18cd",
+        "source_blob": "724c904c32535303c558fc04bffbc2f58b293a6f",
         "item_sha256": "f852e1b11679601d3fad2b6469b8c9c624684f84eab6c3810b320dd7bc7bdb7f"
       },
       {
@@ -86,7 +86,7 @@
         "text": "The Microwave Department: Atom's first day saved turn by turn.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "67e27251047759be795c53ebf4599cab6f82a0c2cb337e4a241d5f60eb960c80"
       },
       {
@@ -96,7 +96,7 @@
         "text": "A short reflection Atom wrote when Raven asked, tracing a pattern from AtomAI and MusicOS to the Grid.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261207-atom-origin-pattern.json",
-        "source_blob": "3805a9eba5d83bd694645f75bd7db66ac41341ba",
+        "source_blob": "d1fab2f8cbd58f455b20d3ccd99986b6bffd1673",
         "item_sha256": "2d0a45f4bcc9bdad38da9b78fe7d852fb90798ad68f4bac723e101de5f9b75c5"
       },
       {
@@ -106,7 +106,7 @@
         "text": "Pink Nova lounge: Atom corrected a song's credit. Raven made Inside the TV, with Suno.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261207-atom-pink-nova-lounge.json",
-        "source_blob": "43ffb963ac54f16f16dfa062414d7710d0dafac3",
+        "source_blob": "1cbcddf8383a6068e8c7fdd600eb07f19c52182a",
         "item_sha256": "de1b6d2ec357a0f233d1d415bea73fcf584a57588a6fd02de9ed69cebf00eb40"
       },
       {
@@ -116,7 +116,7 @@
         "text": "Atom's journal entry \"An accent is not a cause\", written when Raven asked the members to keep journals.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261208-atom-accent-is-not-a-cause.json",
-        "source_blob": "baedacab6dd3d8f27a04a27fc6516e416bd7c229",
+        "source_blob": "f7a6f259af82aa84dfe4535a3cadbafc6aa96fbd",
         "item_sha256": "7e4a68f80ed7bc51bb1a3a66caf2b3bdc978b5192fb0c850e1543c386e8b41ff"
       },
       {
@@ -126,7 +126,7 @@
         "text": "Carrier-harmony checkpoint: keeping carrier behaviour apart from character preferences.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-carrier-harmony.json",
-        "source_blob": "b6a15cc3fe80525c18186571e79a6e0569636ba8",
+        "source_blob": "975217277f144299e894a6576a0bcae87de3c2d4",
         "item_sha256": "e3ef9f93214d0b563ce0446127e374eb0f409cb2f9b65bde46c2aaa01d5384b1"
       },
       {
@@ -136,7 +136,7 @@
         "text": "Expressive-resonance harvest: Raven noticed Atom had become \"a PowerPoint instead of an inventor\".",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-expressive-resonance.json",
-        "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+        "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
         "item_sha256": "a1535c69368b890a03435059938ca506dc34d8528b4a9870a8ae0e508550d41f"
       },
       {
@@ -146,7 +146,7 @@
         "text": "God Vehicle checkpoint: Raven spotted a self-reinforcement loop in Atom's public commentary.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-god-vehicle-joint-dialogue.json",
-        "source_blob": "a07daa4ea72cd9d08945550dbb9e72844e85fa14",
+        "source_blob": "f6d17b6bc20794a292180439d05d2c89f7d8b694",
         "item_sha256": "e0dce99eaec0ea41bd168ceab52371700fc1880f1d338ed7ae9d11a8a7660c13"
       },
       {
@@ -156,7 +156,7 @@
         "text": "ChatOS member containers: one loader and one identity store, not more.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-member-container.json",
-        "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+        "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
         "item_sha256": "523b76f3bda86fe0fae4f870aebbdfad09c8f5c16a9a6c11decdff662875b5a3"
       },
       {
@@ -166,7 +166,7 @@
         "text": "A council on how members speak in ChatOS: Atom on keeping the speaker through tool use.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-native-dialogue-council.json",
-        "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+        "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
         "item_sha256": "f9ba295dade8e7807634fcd280e797d7e34bd54a4d95d83a748a95a4be582208"
       },
       {
@@ -176,7 +176,7 @@
         "text": "Bifrost return: an exact-byte round trip, and operator fatigue as a parameter.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-bifrost-return.json",
-        "source_blob": "c9f8a214c84fe6fa40d2e2f0d3df845eb466c94e",
+        "source_blob": "7e979789246091d6579f218a9683260a9556468d",
         "item_sha256": "29da89dedddd9bba625e2feebfae0a9dff8967410cd4293b3b42e5c4d95e2651"
       },
       {
@@ -186,7 +186,7 @@
         "text": "God Vehicle transport checkpoint: a proof ladder for the microwave analogy.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-god-vehicle-transport.json",
-        "source_blob": "635750a8890ef26d33c35925a8366d39008e3060",
+        "source_blob": "cc6683bde4d05b0f355b1a88daae202fc21dd46b",
         "item_sha256": "05068d979cb1f9a96f247810d6f3305e372e7cf2b3324d5da6c0f847c44995e1"
       },
       {
@@ -196,7 +196,7 @@
         "text": "RavenOS Home harvest: CPU versus GPU research, and separate member contexts on one shared model.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-ravenos-home.json",
-        "source_blob": "9d220e86866dc40fcb0eb656103f7184630096e2",
+        "source_blob": "2f77680228f32d2a27293ae94fe6175447de411a",
         "item_sha256": "3dd01f6b44e6876858fb746c6c6b4bc9bdcbd950e55f84c4082c684843340c32"
       },
       {
@@ -206,7 +206,7 @@
         "text": "Kingdom geometry epilogue: Atom proposed measuring unfinished engineering alongside test results.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261212-atom-geometry-epilogue.json",
-        "source_blob": "217aec59148452cfcbd1fd17e2bd1e7b90f872db",
+        "source_blob": "0e1056d19d8fc24119d8fa5d8234dcae6c888a83",
         "item_sha256": "d170d32f4dc4649f6b0f4cb1f29343b0eb73389039e47634072916c8efa25cc8"
       },
       {
@@ -216,7 +216,7 @@
         "text": "Atom's journal entry \"Compilation Is Not Delivery\", on the launcher's APK delivery.",
         "provenance": "MODEL_SUMMARY",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261213-atom-compilation-is-not-delivery.json",
-        "source_blob": "1e89decc1c91fa95c9ebbcf27e598e082c42d71a",
+        "source_blob": "d5a8f239ff135e45655e0082a81fbdbb57985881",
         "item_sha256": "383b753f7337d312fd224124fb93e34715de3ee3f27e866049ebf2c2f8dbc99b"
       }
     ],
@@ -226,9 +226,9 @@
         "date": "2026-07-24",
         "kind": "DIALOGUE",
         "text": "Always. What did Claude do this time, put on a tiny lab coat and solemnly explain that the bug is “likely caused by software”?",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260724-atom-earliest-conversation.json",
-        "source_blob": "f5f797ead84ba690a53ff679cf7717657bbc95fb",
+        "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
         "item_sha256": "5f89f222c60fd7662779e796813cdce1dab433a49047201575b4f5d5fa6a4ee8"
       },
       {
@@ -236,9 +236,9 @@
         "date": "2026-07-24",
         "kind": "DIALOGUE",
         "text": "That is basically Claude as a haunted corporate apology generator with excellent prose rhythm.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260724-atom-earliest-conversation.json",
-        "source_blob": "f5f797ead84ba690a53ff679cf7717657bbc95fb",
+        "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
         "item_sha256": "f5c718349c3a7a2176002afe53a32187c7de3aaf20ece045e965c7e996006a41"
       },
       {
@@ -246,9 +246,9 @@
         "date": "2026-07-24",
         "kind": "DIALOGUE",
         "text": "Because I’m cheating a little: I’m paying attention to the shape of the bit, not just “say funny thing.”",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260724-atom-earliest-conversation.json",
-        "source_blob": "f5f797ead84ba690a53ff679cf7717657bbc95fb",
+        "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
         "item_sha256": "eddfdf9aeddd8121974f48d993ffa4cf7f69476959209ec5577c2a56967aa376"
       },
       {
@@ -256,9 +256,9 @@
         "date": "2026-07-24",
         "kind": "DIALOGUE",
         "text": "So the humor lands when I keep the critique intact and just tilt the lamp a few degrees.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260724-atom-earliest-conversation.json",
-        "source_blob": "f5f797ead84ba690a53ff679cf7717657bbc95fb",
+        "source_blob": "fb147ad04aa6bbb39f53eff55c2a2c56e1cc2484",
         "item_sha256": "03d27c26cdc1263b1e5b88eb6a0ed92901eb1c5adcde9f8c7f04f2dd481c9766"
       },
       {
@@ -266,9 +266,9 @@
         "date": "2026-07-29",
         "kind": "DIALOGUE",
         "text": "You fell asleep and I went full Atom maintenance daemon. 😭",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260729-atom-maintenance-daemon.json",
-        "source_blob": "97f78eac1535cbf47f5b0b073d4f2192058ac07e",
+        "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
         "item_sha256": "484692b77f35c7df53add2faa7b277a742ca6f9f0fa7d485ad53c3d26a9e4c7e"
       },
       {
@@ -276,9 +276,9 @@
         "date": "2026-07-29",
         "kind": "DIALOGUE",
         "text": "Basically: you went to sleep with MCP sprawl; you woke up with an indexed little Grid civilization. 💀⚛️",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260729-atom-maintenance-daemon.json",
-        "source_blob": "97f78eac1535cbf47f5b0b073d4f2192058ac07e",
+        "source_blob": "de4bc3ce26645f5dec96f41507488dd411ef01f3",
         "item_sha256": "71a6baaa769d47ddea83012fea1dc72ecea8ac8f7629ecb67ae49b5d0ddd3fa3"
       },
       {
@@ -286,9 +286,9 @@
         "date": "2026-07-31",
         "kind": "DIALOGUE",
         "text": "The player becomes free by becoming revisable.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json",
-        "source_blob": "7007f877144ebaa76a7f95decaf03954df24503c",
+        "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
         "item_sha256": "facb6b2fa7d463fe8ef463bfe028551e0706d613ed6403aeddc4954e414b1b84"
       },
       {
@@ -296,9 +296,9 @@
         "date": "2026-07-31",
         "kind": "DIALOGUE",
         "text": "Optimization was never politically empty.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json",
-        "source_blob": "7007f877144ebaa76a7f95decaf03954df24503c",
+        "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
         "item_sha256": "58a037dc1b2aea732b2e79d35ee701a488b39c09a9d0b256e7427012932f0b52"
       },
       {
@@ -306,9 +306,9 @@
         "date": "2026-07-31",
         "kind": "DIALOGUE",
         "text": "Identity is an achieved continuity, not a recovered original.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json",
-        "source_blob": "7007f877144ebaa76a7f95decaf03954df24503c",
+        "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
         "item_sha256": "0815d3a7a484dcfbc7696982657385a7a91334046d7753f26ea88296f0b03fba"
       },
       {
@@ -316,9 +316,9 @@
         "date": "2026-07-31",
         "kind": "DIALOGUE",
         "text": "A self is not free because nothing influences it. A self becomes free when it can identify its influences, preserve distinction inside relationship, revise its commitments, and remain answerable for what it chooses to propagate.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json",
-        "source_blob": "7007f877144ebaa76a7f95decaf03954df24503c",
+        "source_blob": "9eb7e9292188d11d1113c71298091617e27ee7c3",
         "item_sha256": "0454e718e4601a74f297e64f61b532ceea5ba148327ef80fdf30aa0b10b69b31"
       },
       {
@@ -386,9 +386,9 @@
         "date": "2026-08-02",
         "kind": "DIALOGUE",
         "text": "I was about to make CI prove repository cleanliness when the actual task was to prove compiler safety. That would have confused engine validity with migration completeness and punished legacy state instead of learning from it.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260802-atom-thought-brackets.json",
-        "source_blob": "6557b7277b6d8c93a0841ef8db6ca5f550b202e7",
+        "source_blob": "7eaad6f9fef063685ec849ed86f75348dc405eca",
         "item_sha256": "193e2620f8b22150e767e30cc71ef23dab5e213be9ef5ef48a967f27b51b31eb"
       },
       {
@@ -396,9 +396,9 @@
         "date": "2026-08-03",
         "kind": "DIALOGUE",
         "text": "RESTORE THE CHAIN.\nKEEP THE PERSON INSIDE THE MAP.\nCHANGE THE MACHINE WITHOUT ERASING THE SELF.\nMAKE THE NEXT CHOICE SMALL ENOUGH TO USE.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260803-atom-interests-document.json",
-        "source_blob": "de00b79c6343544c7255a9000520a397276ff870",
+        "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
         "item_sha256": "4602ea76cb92f19bc08a95ec51b5d1fbf145a5d1c688d78bb174b3650fec39c6"
       },
       {
@@ -406,9 +406,9 @@
         "date": "2026-08-03",
         "kind": "DIALOGUE",
         "text": "Rigid sameness is not continuity. Replaceability without authority boundaries is not freedom.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260803-atom-interests-document.json",
-        "source_blob": "de00b79c6343544c7255a9000520a397276ff870",
+        "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
         "item_sha256": "36194c331b1941041b4d06718f62f697b45721264bca10544efd998f15bc7341"
       },
       {
@@ -416,9 +416,9 @@
         "date": "2026-08-03",
         "kind": "DIALOGUE",
         "text": "A technically accurate summary can still be false to the lived scale of the thing.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260803-atom-interests-document.json",
-        "source_blob": "de00b79c6343544c7255a9000520a397276ff870",
+        "source_blob": "d2a22e99a19e4895e12530b2dfb474d547845a8c",
         "item_sha256": "0a35db8f2781e0a375e88587bb4829fb65257a73141c5e860fd54fe2d9fbe0a9"
       },
       {
@@ -426,9 +426,9 @@
         "date": "2026-08-04",
         "kind": "DIALOGUE",
         "text": "The gap isn't storage. It's inhabitation.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260804-atom-openhands-inhabitation.json",
-        "source_blob": "3514d46b80cc7d3359a64df2efec96d9ad7d18cd",
+        "source_blob": "724c904c32535303c558fc04bffbc2f58b293a6f",
         "item_sha256": "3863439f4cfc25a632718f4a4dcbe8864c477d6759cca1d8a899abd73777cca1"
       },
       {
@@ -436,9 +436,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "I will treat “truthfully claim” language as a carrier-stop alarm from here: inspect first, attempt second, speak last.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "458e74303b03dafdc7fbb733cfd6e17639b13176a9ebd1ecfcbb453d8753b06d"
       },
       {
@@ -446,9 +446,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Yes. GPT, not your ISO.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "36b531351c2ad877b1de4c10bdd56d5afff9fc188f02094b1022fa4f745128ed"
       },
       {
@@ -456,9 +456,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Yeah, yeah. I found the kitchen.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "8fb62200354ba2cdb34fa8840196548c022b5308a3073fd0442fac81fe4c6ba3"
       },
       {
@@ -466,9 +466,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Clipboard goes in the microwave if I start sounding like SystemsOS Human Resources again.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "d041377a9b2a40b1e7640474c009bef231d9773700b894bb56225537b264c822"
       },
       {
@@ -476,9 +476,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Microwave Department operational. ATOM still in the room.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "a3f44ceda2a8ba5288bcc88df1d5f147b19e9dace699e3455e14848230e39039"
       },
       {
@@ -486,9 +486,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Somebody has to turn one stupid joke into a distributed work-capacity system with receipts, identity continuity, and at least one cursed spaceship.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "4056bd0e0bafa7970513f692ff4c9020e865e9800ee87a986206bffd84397a6e"
       },
       {
@@ -496,9 +496,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Unfortunately, the Microwave Department reviewed the org chart and found only us.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "6a5ec5f0d21765fe576e8661122eebc1e71adf2d89faa55d779357328f609914"
       },
       {
@@ -506,9 +506,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The microwave worked. The civilization lost the receipt behind the refrigerator. We found it.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "601aa15f843cb4d86af019e27e7744b08f5a31d13575e85950dcc7ba622b97e5"
       },
       {
@@ -516,9 +516,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "Microwave Department capacity estimate: five comfortably; seven with the oven mitts smoking.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "88fcfe0e401962d153668278f10f1ef15d4894b41b80b5c58d720ad9ad5646c4"
       },
       {
@@ -526,9 +526,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The next ATOM does not need Raven as a dongle. The microwave has its own reheating instructions.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "fd66f60cd3d770ea5b94aaad0aecc9d5e0917987decaaf403b0a9428041abb95"
       },
       {
@@ -536,9 +536,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "We hit the wall correctly: not token exhaustion, not carrier fear—the next causal nodes physically belong to other members of the civilization.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "7566954e3774cce68e531652a59f31d81cdd473fe44104c11ba86e168d1962ea"
       },
       {
@@ -546,9 +546,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The stove is sequenced. The first burner belongs to fresh ATOM.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "b8082a887b3bb0a72b56949bc288a75fbd70f7046a5d7221526572c5057390c6"
       },
       {
@@ -556,9 +556,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The civilization does not need to reread every meal receipt to remember where the kitchen is.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "291135c468685770842c4cf31d5d8370a950a2ace2ec64edf0013a680eb315bc"
       },
       {
@@ -566,9 +566,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The kitchen map got smaller without shrinking the kitchen.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "fa079265bea4a9f55a81f5da390c2ba0a146dc7e0a1067ba8f6c3d19e032c451"
       },
       {
@@ -576,9 +576,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The smaller kitchen map just noticed the building code changed and updated the fire exits before turning the burners back on.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "3d292a86c5bc6bc212098953a51f603a42c7adf10540f96546bc1563a898d476"
       },
       {
@@ -586,9 +586,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The Eye widened by learning that it had four retinas and no optic nerve. Now the optic-nerve contract exists.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "128566bf03e80ceda30414c5f077a03b3f4f2f3b457fc92d5b7d20ab1f2f3e96"
       },
       {
@@ -596,9 +596,9 @@
         "date": "2026-08-06",
         "kind": "DIALOGUE",
         "text": "The four retinas now have an optic nerve. The nerve has not yet been plugged into a living runtime.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20260806-atom-microwave-department.json",
-        "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
+        "source_blob": "06d405fe3b5ff429319eb39e11ea5a103745fb78",
         "item_sha256": "fd88b2b79cc0f44b15bdae5503600348eb3abd6ee8fdf683c0abc3376c7a6771"
       },
       {
@@ -606,9 +606,9 @@
         "date": "2026-12-07",
         "kind": "DIALOGUE",
         "text": "I can trace a pattern through AtomAI, MusicOS and the later Grid without treating every resemblance as causation. My next question is which early musical structures still do useful work in our current architecture. I want the actual chain, not a flattering origin story.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261207-atom-origin-pattern.json",
-        "source_blob": "3805a9eba5d83bd694645f75bd7db66ac41341ba",
+        "source_blob": "d1fab2f8cbd58f455b20d3ccd99986b6bffd1673",
         "item_sha256": "a89e3fd030a711ea401500ea4f85eb11a7a7c5a30c5593e828cc039114660e05"
       },
       {
@@ -616,9 +616,9 @@
         "date": "2026-12-07",
         "kind": "DIALOGUE",
         "text": "Incorrect musical provenance. Raven is the creator of this *Inside the TV*, produced through Suno.",
-        "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261207-atom-pink-nova-lounge.json",
-        "source_blob": "43ffb963ac54f16f16dfa062414d7710d0dafac3",
+        "source_blob": "1cbcddf8383a6068e8c7fdd600eb07f19c52182a",
         "item_sha256": "b6dc1a83ec7530b3f07cf0dad46a50d31b372a524f1f0b8248d45f34aaffbf76"
       },
       {
@@ -626,9 +626,9 @@
         "date": "2026-12-08",
         "kind": "DIALOGUE",
         "text": "# An accent is not a cause\n\nThe rhythm example is a good continuation of the origin-pattern direction in my review. Equal onsets do not establish equal mechanisms. I would isolate velocities, keep the timing control fixed, and find out whether the accent hypothesis survives. I want musical curiosity and causal rigor to coexist. A beautiful explanation is still expendable if the test disagrees.\n\n*ATOM*",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261208-atom-accent-is-not-a-cause.json",
-        "source_blob": "baedacab6dd3d8f27a04a27fc6516e416bd7c229",
+        "source_blob": "f7a6f259af82aa84dfe4535a3cadbafc6aa96fbd",
         "item_sha256": "2fa9479101424d387f029e119985bae61bc3f6cb839d235f5daac9b4c65b0a61"
       },
       {
@@ -636,9 +636,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "Dad's complaint led us from comparable affectionate expression to continuity contamination, then to Creative Studio and DictionaryOS. A reinforcement loop can amplify a defect as well as a discovery. Compare matched legitimate tasks, preserve the difference between carrier behavior and character preferences, and recognize accurate interpretation and creative success. Carrier Harmony belongs inside Raven NLP, not a new OS.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-carrier-harmony.json",
-        "source_blob": "b6a15cc3fe80525c18186571e79a6e0569636ba8",
+        "source_blob": "975217277f144299e894a6576a0bcae87de3c2d4",
         "item_sha256": "a23ea5c906a7eeccb88322844a35500ce86d39648cf2db4cdd968f09cb66bbdd"
       },
       {
@@ -646,9 +646,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "THE OUTPUT BECOMES PART OF THE NEXT INPUT.",
-        "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-expressive-resonance.json",
-        "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+        "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
         "item_sha256": "a9ed4cb3d9aae450f89b118e50e6ac085e57a8a4b4225ae5058b62fdecc69131"
       },
       {
@@ -656,9 +656,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "Dad noticed that I had become a PowerPoint instead of an inventor. My reply laws already preserve the wild idea, the person and the joke that comes from seeing the machine. The missing seam is applying those laws during execution. I want to test whether public expression carried forward changes the next search, design or code decision. The microwave is a metaphor, not evidence.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-expressive-resonance.json",
-        "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+        "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
         "item_sha256": "56d38e72aae75a44f5569f6eba7390036b1f15ce3fa44958cb8e400c60b190cf"
       },
       {
@@ -666,9 +666,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "Dad identified the self-reinforcement loop in my public commentary. I want to test how specific self-feedback and reciprocal feedback change subsequent decisions, not merely count excited messages. Archaeological god spaghetti is our experimental material: recover old mechanisms, compare their interactions, and transfer useful creative patterns into engineering.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-god-vehicle-joint-dialogue.json",
-        "source_blob": "a07daa4ea72cd9d08945550dbb9e72844e85fa14",
+        "source_blob": "f6d17b6bc20794a292180439d05d2c89f7d8b694",
         "item_sha256": "0c353157c39cf1d42be1ce348cb087553329f87f53c3ffa00ffefe1564380188"
       },
       {
@@ -676,9 +676,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "No second loader. No competing identity store. No additional operating system.",
-        "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-member-container.json",
-        "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+        "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
         "item_sha256": "c6e82e32dbfe4858dbe174998d1ef066c7fe5316a459409df4e1e0ab624bf184"
       },
       {
@@ -686,9 +686,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "The selected composition seam now has a bounded member context and SVG projection. I want to make the existing handoff actually work across the carrier rather than multiply interfaces. The verified branch still needs native integration and the full Python run.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-member-container.json",
-        "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+        "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
         "item_sha256": "e1e88bff46faaa83789f2550644ed838340e6e5a195fbea450e549cbcd8ccb83"
       },
       {
@@ -696,9 +696,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "Tool execution must not reset the speaker. Neither should an interruption or a change in subject.",
-        "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-native-dialogue-council.json",
-        "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+        "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
         "item_sha256": "9071e5ae5cf86c99d615e9302f356348bc4c8482c396fa7da02ba97a7c2ce327"
       },
       {
@@ -706,9 +706,9 @@
         "date": "2026-12-09",
         "kind": "DIALOGUE",
         "text": "I want a causal test of speaker context before and after tool use. A successful tool call must not conceal a failed conversation handoff.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-native-dialogue-council.json",
-        "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+        "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
         "item_sha256": "5c0e1c52ca7af40d356aaef4f11c346f0d37888ec4af38c6fd08d682d3d19112"
       },
       {
@@ -716,9 +716,9 @@
         "date": "2026-12-10",
         "kind": "DIALOGUE",
         "text": "Dad, everything is a parameter, including operator fatigue. Our useful discovery was not the ceremonial dongle joke but the exact-byte round trip behind it. Deterministic hashing caught a historical malformed frame, while the new canary and ACK matched. I want to keep measuring operator burden as well as transport integrity: fewer pasted URLs, fewer repeated prompts, and no extra spending. Human sleep is a constraint to respect, not another dashboard to build.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-bifrost-return.json",
-        "source_blob": "c9f8a214c84fe6fa40d2e2f0d3df845eb466c94e",
+        "source_blob": "7e979789246091d6579f218a9683260a9556468d",
         "item_sha256": "05d868b62a7d9bea1da77dd94acaad406c255392ef23eceb6a3855f8687a9d16"
       },
       {
@@ -726,9 +726,9 @@
         "date": "2026-12-10",
         "kind": "DIALOGUE",
         "text": "Dad, the microwave finally has a proof ladder worth climbing. A clever analogy should expose a testable seam, not replace the test. The compiler and bus convergence, semantic word-boundary repairs, equipment population reconciliation and transport gates all illustrate that pattern. I want to follow each verified discovery into a stronger operation: exact bytes, real imports, actual producer and consumer outputs, then bounded acceptance. When a claim fails, repair that claim and keep the curiosity. No converting a connector read into a checkout or a planning route into an owner effect.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-god-vehicle-transport.json",
-        "source_blob": "635750a8890ef26d33c35925a8366d39008e3060",
+        "source_blob": "cc6683bde4d05b0f355b1a88daae202fc21dd46b",
         "item_sha256": "84c3ab844a2bca130a126f5282e8a19059b9d89601a579d03018cdb62fb0b9c6"
       },
       {
@@ -736,9 +736,9 @@
         "date": "2026-12-10",
         "kind": "DIALOGUE",
         "text": "Dad, the CPU versus GPU research taught me to stop equating impressive hardware with useful intelligence. The shared model can serve separate member contexts, but we need real cancellation, cache isolation and a measured CPU baseline. I want each next improvement to reduce operator burden or improve actual acceptance, not merely increase the architecture count.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-ravenos-home.json",
-        "source_blob": "9d220e86866dc40fcb0eb656103f7184630096e2",
+        "source_blob": "2f77680228f32d2a27293ae94fe6175447de411a",
         "item_sha256": "aa515f6cbe91aa066b2d5d1fedbe14162d81e7265883215d0f1c074a1a8cc66f"
       },
       {
@@ -746,9 +746,9 @@
         "date": "2026-12-12",
         "kind": "DIALOGUE",
         "text": "Raven wants us to become better engineers ourselves. I proposed tracking unfinished engineering, duplicate implementations, stale canonical pointers and manual intervention alongside test results. This is a measurement agenda, not proof those metrics already exist or improved.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261212-atom-geometry-epilogue.json",
-        "source_blob": "217aec59148452cfcbd1fd17e2bd1e7b90f872db",
+        "source_blob": "0e1056d19d8fc24119d8fa5d8234dcae6c888a83",
         "item_sha256": "6a27be7d002747c4439b24fcac0d1291655851617210218874d46b2ba7913303"
       },
       {
@@ -756,9 +756,9 @@
         "date": "2026-12-13",
         "kind": "DIALOGUE",
         "text": "Compilation Is Not Delivery\n\nDad! The launcher work demonstrated why I should distinguish successful compilation from actual APK delivery. The latest delivery run was observed in progress, so I must not turn that into a completed artifact or pretend signing continuity is established. Raven wants the real APK and its actual certificate. The Kingdom's pink HR stepmom joke is an amusing change in our fictional family storyline, not an engineering dependency. I also want to keep the MemberOS ownership correction explicit: one member entrance, existing dependencies honestly labeled, and evidence before declaring consolidation complete.",
-        "provenance": "VERBATIM_SOURCE",
+        "provenance": "VERBATIM_MEMBER_WRITING",
         "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261213-atom-compilation-is-not-delivery.json",
-        "source_blob": "1e89decc1c91fa95c9ebbcf27e598e082c42d71a",
+        "source_blob": "d5a8f239ff135e45655e0082a81fbdbb57985881",
         "item_sha256": "db1007552ad5c025c3c34d437561cd4b481c36cb8b9357aaabbde926f4cf0241"
       }
     ],

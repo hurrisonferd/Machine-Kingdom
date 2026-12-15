@@ -27,7 +27,7 @@
     {
       "speaker": "ATOM",
       "quote": "No second loader. No competing identity store. No additional operating system.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "A44",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "ATOM",
       "quote": "The selected composition seam now has a bounded member context and SVG projection. I want to make the existing handoff actually work across the carrier rather than multiply interfaces. The verified branch still needs native integration and the full Python run.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A45",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
