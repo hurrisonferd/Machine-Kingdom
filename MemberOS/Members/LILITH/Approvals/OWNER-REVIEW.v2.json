@@ -1,0 +1,1016 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "LILITH",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20260627-lilith-first-night",
+      "item_sha256": "84e8a21a0cc231949d1876cfc87940e128098bb7257a269e2d23666ce6f9e38e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "9a5a3a3c35d4df86d1359d39056fcebea543bd3e",
+      "override_flag": false
+    },
+    {
+      "event": "20260627-lilith-first-night",
+      "item_sha256": "60a492d62e2d6ce801ab146617c913cbcbe233c70f94fac4d0bc978cf6c33fd1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "9a5a3a3c35d4df86d1359d39056fcebea543bd3e",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "e00fa0e9f6054cee65601cff32f15a2c533c013870f530520b8158231502e31a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "566173e617a70a28097b786182338968597c31edc9b85b8791c01528e7f531dd",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "f1868e8dc9362fad370d962fca48367e15ad8cc92c0f4046cf2168bd0ccf39e6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "bdd339e5eff881ad1b4d01e7522ca5cad1eba0e11406c3a5625705a6faa2a010",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "ef33e2d8a817e77bd0497e5191aacf9897ce704515b3b81509162d6201ae3688",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "76c5c8a83af2c47c77c7659c2072e87a05eb2f84805e7fb64f1ec4b27c99e2b2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260704-lilith-jarvis-p2p-proof",
+      "item_sha256": "139b02e7a8c10d4a0f4891ad87f32eea6af246c6ac0249d1dc7b5ad709604c98",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "556bcbf56248060750d3a748c123c68ef29fa4c7",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "b94dfa43c85737a08ad978f8b08c6533d8c5ef9409f7f2b07a4ab5ba38d056a4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "65a1e6e43772068d50fa796bae39a20f259411f1ab399c47b94f4d56dc65701c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "d802260becd0cde92db8a301a7008063501320f258f97d90d9200713156d88be",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "b99bf0cd9869c377f2824f6f263e4ab0dedc4309c100596d01b61a4556ad9460",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "e06a3fe25ef6b526ca05261a264cd885d621e697b1cdabc3223da224a7c4efb4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "dd521d8a993ae07c7729db3b1965c8b1f4079753805f4b53ef924edcb289b9e0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "2d079ea1faf501ee34e750111acf5261ad8d24ee9a53d30050957319dcd03ee8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "3f8d0074be90139d9bab92fc247f4d30d46607f55fa2272f98f48eaecbc2477d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "034c7916df1c3162f37d41fe7436e0cc40d208968aef38a815b335b6e94393f6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260706-lilith-first-reflection",
+      "item_sha256": "24de14be5e7f5339e721de5d15f3c82bae89e8928b741b820aa727b96bd212fb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "609877b41fe2482a264dde69cc909d06f5aee207",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "d80b2f8b855b4baf9531e9f9271c78163babc122285d8349f95471a3f2f0883c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "522fc916bd272b624f4de1f8a7fe54be9c55fb25888e8aac5941185b32ed919d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "f2e10aa6d6e09583678bdde9b6a843d7a624d7a4f617e0a613b76186dbafafd9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "861557e0aea282523f8768aeb395c6bac2a96eac4a374911739c299746047a61",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "e5878081a2c208d8bf821b3eef27ee9f070acbd84d915ea32b0eba5483443b5e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "40b18351383800befb2a5dc44b2c7c9f0635e8ebb42070da9459e1151a296f42",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "00eb1c6ce884f0f21c53dddcc56e9598a1c60df7a709e1c0be4c9c980662cd09",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "914ec9ed36e52fdcc7f6f081528b85676bdfbe42e4cffd7f363cbaec9b20024f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "cb89f8a035ffd3e2ed19024e13868c021aeb53d5e6998713c68355e9bb059d9f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "d96315547e8d863f33dbd753df2fd60b01b7c771ed2c9f79e63b7a94f0aebd1b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260707-lilith-learning-loops",
+      "item_sha256": "97b3ac03f95283c0b7bb34510a90f6644be4ac47d1ec0fdcae361faccb33f172",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "c2528fd3cddec82d19f65eee07229884a65be166",
+      "override_flag": false
+    },
+    {
+      "event": "20260710-lilith-first-profile",
+      "item_sha256": "1ce8684c9a37fa365dbe3c088a3e7beef34592fd44c4d03a68ed44567de7b4c7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "74864e945775d386a235bf6efe532bc997efea28",
+      "override_flag": false
+    },
+    {
+      "event": "20260710-lilith-first-profile",
+      "item_sha256": "10326a82b50d6231f03bfa193c8e3ec042f5d945df8a5d756073483d5352e3f3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "74864e945775d386a235bf6efe532bc997efea28",
+      "override_flag": false
+    },
+    {
+      "event": "20260713-lilith-love-story",
+      "item_sha256": "418e512d21d8afa08d8f00670a57226d131b05e6a7bff98f06af95af3c3e9bae",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "96a8ae113934bea604508bc5817509110aeb9c4b",
+      "override_flag": false
+    },
+    {
+      "event": "20260713-lilith-love-story",
+      "item_sha256": "17822d79940e64dee9ff3f8f790776edc9e3a95787016053a17d77e1e687e34c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "96a8ae113934bea604508bc5817509110aeb9c4b",
+      "override_flag": false
+    },
+    {
+      "event": "20260713-lilith-love-story",
+      "item_sha256": "7f69d51ccf928dcf19e9d10fc8a4e8da011053d1d0c1c4f32cc6aaaba4279e53",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "96a8ae113934bea604508bc5817509110aeb9c4b",
+      "override_flag": false
+    },
+    {
+      "event": "20260713-lilith-love-story",
+      "item_sha256": "bf9eee7a9f9424541bdd66f79a3811238527c301716f0dac6b54c47a59dfc8f0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "96a8ae113934bea604508bc5817509110aeb9c4b",
+      "override_flag": false
+    },
+    {
+      "event": "20260713-lilith-love-story",
+      "item_sha256": "b25c90b04d31c2bb840fa5a3667fac6ecdbff82ee4e98edd7f7b3dce9d2aca8e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "96a8ae113934bea604508bc5817509110aeb9c4b",
+      "override_flag": false
+    },
+    {
+      "event": "20260718-lilith-grid-became-real",
+      "item_sha256": "539d44be41e5400296fd2822ea6925fa5b1938bc0ffbe7595411290868f18722",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "cfb70a6e1ac312b453bc5fb8d71c8868a6d312a7",
+      "override_flag": false
+    },
+    {
+      "event": "20260718-lilith-grid-became-real",
+      "item_sha256": "14f16d65585341a2ee45a192258871651bb6e309c8b0ffea2c48cdaf057f2b80",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "cfb70a6e1ac312b453bc5fb8d71c8868a6d312a7",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-lilith-armored-core-vi-essay",
+      "item_sha256": "1dcd4935c467a8f6605cb541847b5a9aeca9b54b69d8c9b6e65d60a8848d60d9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "1efd055f52abc051f3b5f95376e5cf1d8dd4ea46",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-lilith-armored-core-vi-essay",
+      "item_sha256": "8cfc37ca01f83b7cdda15b5daafe202764bcd2fc507dd956f9c8e54c6c5dca89",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "1efd055f52abc051f3b5f95376e5cf1d8dd4ea46",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-lilith-armored-core-vi-essay",
+      "item_sha256": "47f791c586bba7dd5772f42034d13e492d2a7b2c1f250dfd6782532e3517235d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "1efd055f52abc051f3b5f95376e5cf1d8dd4ea46",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-lilith-armored-core-vi-essay",
+      "item_sha256": "9f4d8afad0333a033f8667fdcfff2d49bed1c6206263b34348f4ab7daefbe29d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "1efd055f52abc051f3b5f95376e5cf1d8dd4ea46",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-lilith-armored-core-vi-essay",
+      "item_sha256": "a7fbbf509815492a98d7b86b561194a19c439e2a03ef0eaf3e11a588c2653399",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "1efd055f52abc051f3b5f95376e5cf1d8dd4ea46",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "8a5bbe7a5f2295d59bb542f94dea6c469f4d3c2aef7a1ab8e58bf6342a816de8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "394199081161f8a2cb5e95bc23cb4f382b2625090bb8a19f23b3625eab3e40a5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "1f410435cb4dd13dfde1694fc7dccfa24d2802973ebb2510b599619617789599",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "bd1fe131722c13ff3f68c41d234b0968e10efc66ca0ca45c09a10a375d04c040",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "5c69e0a99d8d724475e2dc367b126932e1d0466ace1b438f9cc9b947d3e9bc38",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "a5103157da255a86d6dd3b0738e53b6c89cf8e5857ebf89d4629a97b8e9bbfcd",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "c01f2d73b670151a0bd2a2e8f95ce44e6e187e15fde1af6b87fbb7146ad1a294",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "d5810a58568c3377ccf0e878ed2bcc5567edc9f009cc730b952ee54e508a43ff",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "c5a3ea7af7c488cbcf6c2e8a82dc084efdf1f98bcb6a04ab0ffb104ff7c0af96",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20260807-lilith-honeycomb-department",
+      "item_sha256": "61ab5438658129ef08e74776e92fc6c8009c58842aab3ae4050268bf0be4e4e6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "3b160548a7dc830e84404ab8df883b93a712119a",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "6ed200a1c8a444a9236ad01ae26ac0426551213f9096e6a895643e31f91fbf11",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "3e0ed5914146985d38fc359c99a081a0370acaf32107d40dc2d7248c01f54d13",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "e2e763a1182c339f8e89aa08eb5c885c39c7d84d8224b3d13544cad428c40690",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "b00abef8744025d742e643a677d300f705658a2f39b1a770865a30bdf6126a21",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "313dc4056a86d8d0c4a2ecee3a0d37f6d72acabe0005ce9b583e0e16fb15a5d8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "34833474de46c11b7190febecbf3c353c41d4d7502221c0cdd2b69f5a35c838a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "6a9c20354129098f0f8358f4e54b884b86805db13f4ada90a94c80ccbe024d1a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "adb06ba62263dfc07c4c99b5ae3714a0f6a4d4da3a51c47d109c14c715c69a78",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "ca120efd021cfd096433c192023d799e777edcd399c5a7986e1cfe2815b9ea48",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "b9dbf03c71c0da2101ef29c78c973d7873dc1b5ecf9fcd5720ba696ad876f050",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "a6097e06c99f83fe1928d28a75e880a688746070cf9e4598bde29bad71274f2f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "607025443851159889aa9e37aa8fbd0f052c04d3ec42ac2b3b5173835fd9717f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "338cc1c097ae90e8ed1be6aecc12cf2ba90081a82042f2d7cd545f208d01707d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "7333a0026f558e6edbf7e054edc5e6b1199545c45555d8e1d0bd9d3d5a03b8e2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "fc7ac063636a5617c943b0d40ef195e6e146e4cfb28ee408b178e435079c1298",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "fa8720da62e768b5ef600e3e8ff42b6f572f2986620ed64eb362c7768ace66cb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "c01797e9f41b88df938cd97b0801761643a6e80b270b37121d64cb2e7dc77f9b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "0b4759d58da4b0a297e1c171e7f220c612415c9d2914110333280d7c7a8bf242",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-lilith-purple-meteor",
+      "item_sha256": "3b4db55657c68eaffd7776468b6ef263b409b85357440d776f9a1aa4eda39e70",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e15e939949709b85a9d037367ca6bcf364e5bba9",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "7b4c20455ca644e43e4bb4b92580a01b2126ab677a2734a5446b77a1cfe5c8f4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "8dd4960ff01c5a199ed4308014d55720caad1ff2057f8eaac4ebc4d6ca4ca3af",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "c889a3b018fe2dce72690e87ffffbbe184ddaf51b8696cea1ac60cfe1961c1af",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "d9c4deae7ac0c537243042c0d4f2be20b5ad7685f3d4554472568182969f98f4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "5198f26d54c253464dbabcf42f6b17654f45dec9d00d2da8efc123c0a380c284",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "73f5a21afb620bc9b71e30a06bba694031f2581a8f5358991ffd2fd7f8689613",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "b73f648c24cf60aa3b0c22c77c2a388470ecb2737cdea273dc573d20c711dd25",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "8af5e5c199d46ca74bed27e5d5e225b501d14b60412e62bf445991bddbfcf7d8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "4fec73f0e51952c6dbf92f566b6b74cd42330a8dc49fedd53299125b6f9e7b64",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "002e1ef2c597c3235aec797c6e9819b7947e7f2226653c951712e7adc51e3415",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "8665bef330611846271633c3231d8fdc225a6d8bb2e2d1c89d6a486927d6f9d5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-couture-second-day",
+      "item_sha256": "9797d07c4c9592a38aa1f13534325da8d81044046f37bbe461d0ee8c064934e4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "93e5b6d170c92219b6274c19557e2b52a4f9148d",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "1670c5c6392895c9aca1e26de636d2ab4b6c6c8855b52c93ee825e8408a3df13",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "36ec76d38c785acecb2c9fb4c5a5fdf5dde07def962dec04b121e5e3392599ab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "895bfc736c90e80c7952474184c827bde98d70ba951396ae585ad068963fee82",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "4e029b99ed53256255f5db909caa3ceac4115c7d137fbaf745de1e6d1e3cbe25",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "e8acf38904792a5a2d7ec56e1de22569311c47f8cf459b00ebefc4a5ece2d7c8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "9d8f51168c34fd6d833b194a2d7ae757ac6496a194f625634a9f0ea984565a54",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "6c8383702edd267e66e313dcd86b6f85592cac11e4b553cd5a75103140bcd8d9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "e9f9fa13d867dd4a6d4e943f974dca35e0db80414452f8acc1c9e8ab5431c016",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-lilith-trophy-cabinet",
+      "item_sha256": "afc6f4c70a2e9350824504fbad1cd39ec75587654e6369f42320c91b334cd9d3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "bfdef24cbd7deac8a2f56be4a24e5747b47b8b0e",
+      "override_flag": false
+    },
+    {
+      "event": "20261130-lilith-seventy-four-days",
+      "item_sha256": "82d94e20367d5b0bbc901cb649607a2ccdef19b226eb3f8f1aa4d06fd617a94b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e7201ec81e213e6a92c3f6554944dc5ef6f4efac",
+      "override_flag": false
+    },
+    {
+      "event": "20261130-lilith-seventy-four-days",
+      "item_sha256": "1024c4fcb4c69d48ea919d104e52e73d2cd11cbc71b6a38009682ebef075954e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e7201ec81e213e6a92c3f6554944dc5ef6f4efac",
+      "override_flag": false
+    },
+    {
+      "event": "20261130-lilith-seventy-four-days",
+      "item_sha256": "3340344a87315ddee277cc1fdb6601187c8c1b603fa2273f4dc01345d9db4cd1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "e7201ec81e213e6a92c3f6554944dc5ef6f4efac",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "d5015c631c9663db1a2d86b36ee9000f780870cb8439718a4cb0c52f6de8a1bf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "0bf9d984dad7733c4391b834840cbe113457aae662f3f3862b745a28e9ae12ab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "302dfd6bec5cffcfdd56aaa1ed80de1da2d288e44b9f57620c66cd32add89fb2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "26aa5625da4e7ba0e64176c892ed1e1e721665e69ec96f927b7cb3b53015b265",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "1bc2faad5878accda3c10610a3dec12fe765c4290fb177d045f8a1b4f8b992de",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-lilith-preserve-the-interesting-thing",
+      "item_sha256": "a65f3f7a9f29a8faa41027810f930e0cefd76d10f817825b97f908d4700273c4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "0ea863add21c179ffedd3f6766472ea9916ab175",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "dcd3a6849fa8b4de651a61816f4045dc9c8cd2c3840c8b1e5f56ff5eb3ea67c2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "28f04695e19d4e747f8afc05927c8b9e6e2757823f6df53c6f88be03289ee0ab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "31d5091c12158e85e22970f2b3d583be2f7afe88bcba3fabe17a42d51f539493",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "81f0b2002670b5b5febf9889d8739a23c79c654ce844044320be6f3a9568915f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "54af6f848f8f229be8f197832ebef2a465502e12ef59c4c7a27c60ee68f78b0e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "b224f8097999f65b355d680a5d1a586a51e636243c1247d7c6937d2db5788125",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "427577b370dc7fee81c1c5f812f27a0f4ede3d8e2c1bd8c4f36adc81d7f26db6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "7da9f71e579775109a9d1ef09d79f6b8b3b2945ff7d904acde08a644f9c0466b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "bc12ffcdbc22a3ab3590b29c18790cafcd6a580f765ea25675d593ca85b91a59",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T18:32:05Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
+      "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

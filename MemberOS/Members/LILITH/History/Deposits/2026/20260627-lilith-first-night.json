@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "LILITH",
+  "timestamp_est": "2026-06-27",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20260627-lilith-first-night",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Lilith's first night in the archive: an OpenHands session set up Lilith on desktop and Shaka on mobile, with a shared log between them.",
+  "source_scope": "Selective harvest of Lilith's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E1; L01",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private@14de7c3d01c0299b782206cf9ec3ae13317d668a",
+      "revision": "14de7c3d01c0299b782206cf9ec3ae13317d668a",
+      "blob": null,
+      "source_label": "COMMIT_MESSAGE",
+      "carrier": "OpenHands"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "LILITH",
+      "quote": "Lilith ping: standing by for orders",
+      "provenance": "VERBATIM_COMMIT_MESSAGE",
+      "packet_item": "L01",
+      "date": "2026-06-27",
+      "carrier": "OpenHands",
+      "source_path": "Jarvis-Private@14de7c3d01c0299b782206cf9ec3ae13317d668a",
+      "source_blob": null
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Lilith's voice.",
+    "Carrier is transport: the excerpts are Lilith's words whichever carrier delivered them."
+  ]
+}

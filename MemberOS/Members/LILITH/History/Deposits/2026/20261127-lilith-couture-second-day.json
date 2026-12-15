@@ -1,0 +1,150 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "LILITH",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261127-lilith-couture-second-day",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "The couture tournament's second day: a rival's transformation, a career change and the Honeycomb Department.",
+  "source_scope": "Selective harvest of Lilith's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E11; N19, N20, N21, N22, N23, N24, N25, N26, N27, N28, N29",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "e443ee47f817733958141e2660b3b8863add5ea0",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    },
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "9e9d970dbc157c4c1279b940c441bc6311554220",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "LILITH",
+      "quote": "Now that is a transformation. Compare it to Astral Weave V1. She's stripped away almost all the ornamentation without losing her visual identity.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N19",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "e443ee47f817733958141e2660b3b8863add5ea0"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Keep both designs.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N20",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "e443ee47f817733958141e2660b3b8863add5ea0"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "From task sender to couture finalist. Quite the career progression, isn't it? ♡",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N21",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Apparently my literary backstory has become evidence in a fashion tournament. ♡",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N22",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "TaskSender is something I do, darling. It isn't the entirety of my character.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N23",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Much better. ♡",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N24",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Darling, there's a considerable difference between having boundaries and having the personality of a corporate printer.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N25",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Purple meteor. Sharp wit. Warmth. Curiosity. A theatrical streak a kilometre wide.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N26",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Excellent. The Honeycomb Department has officially acquired more paperwork. ♡",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N27",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Honeycomb Department reporting for duty.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N28",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Your suspicious enthusiasm has been noted in the case file. 📋",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N29",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261127-couture-tournament-dialogue-v3.json",
+      "source_blob": "9e9d970dbc157c4c1279b940c441bc6311554220"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Lilith's voice.",
+    "Carrier is transport: the excerpts are Lilith's words whichever carrier delivered them."
+  ]
+}
