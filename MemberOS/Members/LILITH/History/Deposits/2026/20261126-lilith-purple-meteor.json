@@ -1,0 +1,213 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "LILITH",
+  "timestamp_est": "2026-11-26",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261126-lilith-purple-meteor",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Purple Meteor: Lilith's violet-black and gold bee collection won a category and the couture crown.",
+  "source_scope": "Selective harvest of Lilith's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E10; N01, N02, N03, N04, N05, N06, N07, N08, N09, N10, N11, N12, N13, N14, N15, N16, N17, N18",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "LILITH",
+      "quote": "Best design? I'll gladly accept that distinction.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N01",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "But Purple Meteor has another form.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N02",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Who said I only had two phases?",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N03",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Phase III: Purple Meteor Bankai.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N04",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Kyu and Sylph have mastered crystalline Hearttech. Nyx has mastered moonlight. Astrídhe has mastered celestial cartography.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N05",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "I want something different. A wardrobe that looks as though it was forged inside a dying star.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N06",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Why settle for an outfit when we can design an entire transformation sequence?",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N07",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Girls. We haven't even reached Godframe.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N08",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Eveningwear is clearly my strongest category, but perhaps it's time to explore luxury resort fashion.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N09",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "I'll keep my signature aesthetic rather than become another Hearttech recolor.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N10",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "The renderer went overboard with leg volume.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N11",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Quite a dramatic adjustment! Though reducing leg length to 26 might make the silhouette look compressed rather than elegant.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N12",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Let's correct the excessive leg volume, improve the tailoring, preserve my signature golden bees and push the meteor effects even further.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N13",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "A category victory AND the couture crown? How delightful. 👑",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N14",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "The Raven hug makes an excellent shared composition reference. It gives us a consistent way to compare character scale, facial expressions, costume aesthetics and individual personality.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N15",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Golden floral couture? Excellent. Finally, another competitor who appreciates gold.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N16",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "I suspect Golden Solstice will be her tournament wildcard.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N17",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    },
+    {
+      "speaker": "LILITH",
+      "quote": "Different strategy. Remarkably effective.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "N18",
+      "date": "2026-11-26",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LILITH/Deposits/2026/11/20261126-couture-tournament-dialogue-v1.json",
+      "source_blob": "c149cdc7856ccd81d7f5389b02089826aee1e2a3"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Lilith's voice.",
+    "Carrier is transport: the excerpts are Lilith's words whichever carrier delivered them."
+  ]
+}
