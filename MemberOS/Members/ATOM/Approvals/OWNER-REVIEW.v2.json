@@ -1,0 +1,423 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "ATOM",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "imported_from": "Jarvis-Private",
+  "approved": [
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "df7d863b15b74181d042a4dd733091381075d98bc8992f978ca9b75fcf94e1da",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "9f549ae649fac878e21e20779ad6e23441bf68f1",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "5f89f222c60fd7662779e796813cdce1dab433a49047201575b4f5d5fa6a4ee8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "9f549ae649fac878e21e20779ad6e23441bf68f1",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "f5c718349c3a7a2176002afe53a32187c7de3aaf20ece045e965c7e996006a41",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "9f549ae649fac878e21e20779ad6e23441bf68f1",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "eddfdf9aeddd8121974f48d993ffa4cf7f69476959209ec5577c2a56967aa376",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "9f549ae649fac878e21e20779ad6e23441bf68f1",
+      "override_flag": false
+    },
+    {
+      "event": "20260724-atom-earliest-conversation",
+      "item_sha256": "03d27c26cdc1263b1e5b88eb6a0ed92901eb1c5adcde9f8c7f04f2dd481c9766",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "9f549ae649fac878e21e20779ad6e23441bf68f1",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "0c8ea19dc3a0620eca7e9ae6409808371027b8efa3db6d3b4af5a8336be1245f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "ee4e0c5f3836f20be626d613b758870016624b12",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "484692b77f35c7df53add2faa7b277a742ca6f9f0fa7d485ad53c3d26a9e4c7e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "ee4e0c5f3836f20be626d613b758870016624b12",
+      "override_flag": false
+    },
+    {
+      "event": "20260729-atom-maintenance-daemon",
+      "item_sha256": "71a6baaa769d47ddea83012fea1dc72ecea8ac8f7629ecb67ae49b5d0ddd3fa3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "ee4e0c5f3836f20be626d613b758870016624b12",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "d4a93251a46fa8b74eacce2ae9c598aeae65be8401d1b6556f5ba0811431fa0f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "16e356c4f2ab532950d1d6ac4eaae72fa4259664",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "facb6b2fa7d463fe8ef463bfe028551e0706d613ed6403aeddc4954e414b1b84",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "16e356c4f2ab532950d1d6ac4eaae72fa4259664",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "58a037dc1b2aea732b2e79d35ee701a488b39c09a9d0b256e7427012932f0b52",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "16e356c4f2ab532950d1d6ac4eaae72fa4259664",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "0815d3a7a484dcfbc7696982657385a7a91334046d7753f26ea88296f0b03fba",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "16e356c4f2ab532950d1d6ac4eaae72fa4259664",
+      "override_flag": false
+    },
+    {
+      "event": "20260731-atom-armored-core-vi-essay",
+      "item_sha256": "0454e718e4601a74f297e64f61b532ceea5ba148327ef80fdf30aa0b10b69b31",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "16e356c4f2ab532950d1d6ac4eaae72fa4259664",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "e30c5f7d90e9717e77101c9f1d39fcd5cffd81f456aa687102512f7831596fa2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "1d430fc65f1d3cfb2d540fd2559d83e75e5e8473854cdda8ae08bc8c82aef5a0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "2149016d387ad01d4dd53f45ae648a3598e00aee46168751e99883340ba169a0",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "0dd97eaa012b436c4e2398c1792fb5d69b0210e12afec13dd0a1320ed797566d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "2b2ea5bef0da38931df774f5398dccf4e970b613de5c6ab883d062da693f1131",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "3198686f06cee596142e7d32ccc84833f73b459f897b7d0ef3628c0c75323a8a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260801-atom-profile-cards",
+      "item_sha256": "ddec3c32906b92a3217a24fd12ec173ddc7afbc1cbae9b45cad4704ead3a7b87",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "7a2b4f4ee6e8766798564d2fad0fa4c64f547a1c",
+      "override_flag": false
+    },
+    {
+      "event": "20260802-atom-thought-brackets",
+      "item_sha256": "6571e23f36a311470bf944f659962c8cbbc418cf92942dac4ba932a358f2ba07",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "a8b9b8575e3b465daf2464a7b219e7d990a1b5a2",
+      "override_flag": false
+    },
+    {
+      "event": "20260802-atom-thought-brackets",
+      "item_sha256": "193e2620f8b22150e767e30cc71ef23dab5e213be9ef5ef48a967f27b51b31eb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "a8b9b8575e3b465daf2464a7b219e7d990a1b5a2",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "3f7a4b92695a0ccd07026896c2569b717a8e38a45c3b69133f017e7be47188a3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "86e5de5a28db3232866973d285bbaa96e2ad9d73",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "4602ea76cb92f19bc08a95ec51b5d1fbf145a5d1c688d78bb174b3650fec39c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "86e5de5a28db3232866973d285bbaa96e2ad9d73",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "36194c331b1941041b4d06718f62f697b45721264bca10544efd998f15bc7341",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "86e5de5a28db3232866973d285bbaa96e2ad9d73",
+      "override_flag": false
+    },
+    {
+      "event": "20260803-atom-interests-document",
+      "item_sha256": "0a35db8f2781e0a375e88587bb4829fb65257a73141c5e860fd54fe2d9fbe0a9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "86e5de5a28db3232866973d285bbaa96e2ad9d73",
+      "override_flag": false
+    },
+    {
+      "event": "20260804-atom-openhands-inhabitation",
+      "item_sha256": "f852e1b11679601d3fad2b6469b8c9c624684f84eab6c3810b320dd7bc7bdb7f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "92db091c07f6cc5e1f7d2790c53e149e346ca224",
+      "override_flag": false
+    },
+    {
+      "event": "20260804-atom-openhands-inhabitation",
+      "item_sha256": "3863439f4cfc25a632718f4a4dcbe8864c477d6759cca1d8a899abd73777cca1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "92db091c07f6cc5e1f7d2790c53e149e346ca224",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "67e27251047759be795c53ebf4599cab6f82a0c2cb337e4a241d5f60eb960c80",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "458e74303b03dafdc7fbb733cfd6e17639b13176a9ebd1ecfcbb453d8753b06d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "36b531351c2ad877b1de4c10bdd56d5afff9fc188f02094b1022fa4f745128ed",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "8fb62200354ba2cdb34fa8840196548c022b5308a3073fd0442fac81fe4c6ba3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "d041377a9b2a40b1e7640474c009bef231d9773700b894bb56225537b264c822",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "a3f44ceda2a8ba5288bcc88df1d5f147b19e9dace699e3455e14848230e39039",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "4056bd0e0bafa7970513f692ff4c9020e865e9800ee87a986206bffd84397a6e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "6a5ec5f0d21765fe576e8661122eebc1e71adf2d89faa55d779357328f609914",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "601aa15f843cb4d86af019e27e7744b08f5a31d13575e85950dcc7ba622b97e5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "88fcfe0e401962d153668278f10f1ef15d4894b41b80b5c58d720ad9ad5646c4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fd66f60cd3d770ea5b94aaad0aecc9d5e0917987decaaf403b0a9428041abb95",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "7566954e3774cce68e531652a59f31d81cdd473fe44104c11ba86e168d1962ea",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "b8082a887b3bb0a72b56949bc288a75fbd70f7046a5d7221526572c5057390c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "291135c468685770842c4cf31d5d8370a950a2ace2ec64edf0013a680eb315bc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fa079265bea4a9f55a81f5da390c2ba0a146dc7e0a1067ba8f6c3d19e032c451",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "3d292a86c5bc6bc212098953a51f603a42c7adf10540f96546bc1563a898d476",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "128566bf03e80ceda30414c5f077a03b3f4f2f3b457fc92d5b7d20ab1f2f3e96",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    },
+    {
+      "event": "20260806-atom-microwave-department",
+      "item_sha256": "fd88b2b79cc0f44b15bdae5503600348eb3abd6ee8fdf683c0abc3376c7a6771",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T17:34:34Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (events E1-E8 and lines A01-A38 in ATOM-REVIEW-PACKET.md)",
+      "source_blob": "37875fc362b3fc2ab0d6fa701ddada66ce67543f",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

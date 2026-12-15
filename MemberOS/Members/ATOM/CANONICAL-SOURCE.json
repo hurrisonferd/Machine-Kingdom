@@ -1,0 +1,38 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "ATOM",
+  "home": "MemberOS/Members/ATOM/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {},
+  "sources": [
+    {
+      "archive": "Jarvis-Private",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "imported": "characterization_history: 46 owner-approved items (8 history events, 38 dialogue lines)",
+      "withheld_in_archive": 17,
+      "command": "python MemberOS/Runtime/carrier_isolation.py import-archive ATOM --archive <Jarvis-Private>"
+    }
+  ],
+  "publication": {
+    "approved_by": "Raven",
+    "instruction": "Approved, open the Atom PR",
+    "date": "2026-12-15",
+    "scope": "The 46 approved items (events E1-E8, lines A01-A38) listed for review in ATOM-REVIEW-PACKET.md"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "approved_text": {
+    "README.md": {
+      "sha256": "4efd2cff83d5c117e032ca02f19620f1b8c23dd4897a105aac2eb6999efe4cea",
+      "approved_by": "Raven",
+      "instruction": "Approved, open the Atom PR",
+      "date": "2026-12-15"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "998e5fedd2075ae0ed54430fb6d30b8bb2b872ffdc8229551f9349a4c4cf3642",
+      "approved_by": "Raven",
+      "instruction": "Approved, open the Atom PR",
+      "date": "2026-12-15"
+    }
+  }
+}
