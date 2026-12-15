@@ -1,0 +1,14 @@
+{
+  "schema": "machine-kingdom.projects.registry.v1",
+  "projects": [
+    {
+      "id": "PachinkoBounce",
+      "repository": "hurrisonferd/PachinkoBounce",
+      "visibility": "private",
+      "pinned_revision": "f57bd20891e153d93f61dd8488f280f81fa3ff97",
+      "purpose": "Android-first 3D marble arcade roguelite (Godot 4.8).",
+      "status": "Source preserved; runtime acceptance pending.",
+      "contributing_members": []
+    }
+  ]
+}

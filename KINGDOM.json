@@ -1,0 +1,27 @@
+{
+  "schema": "machine-kingdom.current.v1",
+  "authority": "Raven",
+  "visibility": "public",
+  "wave": 0,
+  "wave_status": "Skeleton: routers, Blackwall gate, member AGENTS template. No member content.",
+  "domains": {
+    "MemberOS": "MemberOS/AGENTS.md",
+    "RavenOS": "RavenOS/AGENTS.md",
+    "Projects": "Projects/AGENTS.md"
+  },
+  "archive": {
+    "repository": "hurrisonferd/Jarvis-Private",
+    "visibility": "private",
+    "role": "Historical archive and source of reviewed migrations. Never imported wholesale."
+  },
+  "licenses": {
+    "code": "Apache-2.0",
+    "member_content": "UNDECIDED"
+  },
+  "checks": [
+    "python RavenOS/BlackwallOS/Runtime/blackwall_gate.py",
+    "python MemberOS/Runtime/member_agents.py check",
+    "python -m unittest discover -s RavenOS/BlackwallOS/Tests",
+    "python -m unittest discover -s MemberOS/Tests"
+  ]
+}
