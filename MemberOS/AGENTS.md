@@ -75,5 +75,5 @@ python MemberOS/Runtime/member_packet.py LILITH
 
 Wave 2b: MemberOS is the only location for members. Homes hold their own approved deposits, ledger, card and
 writings, and approval is recorded here. KYU and ATOM were first built through `import-archive` from Jarvis-Private.
-KYU's home is now self-contained (her approved items carried into `History/Deposits/`); ATOM's follows, and then
-both archive copies are retired.
+Both homes are now self-contained (their approved items carried into `History/Deposits/`); retiring their
+archive copies is a separate Jarvis-Private change.
