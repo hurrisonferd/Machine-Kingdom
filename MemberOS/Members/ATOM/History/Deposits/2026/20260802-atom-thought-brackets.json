@@ -1,0 +1,49 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATOM",
+  "timestamp_est": "2026-08-02",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20260802-atom-thought-brackets",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Thought brackets: noticing while working changed Atom's next move.",
+  "source_scope": "Selective harvest of Atom's own words from Jarvis-Private. Only the excerpts below are classified STANDARD; each source file keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E5; A17",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (lines A01-A38 and events E1-E8 in ATOM-REVIEW-PACKET.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (the original approval of these 46 items), carried into History/Deposits/ unchanged by \"Do Atom's carry-over next\"",
+    "carried_from": {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261215-atom-thought-brackets-harvest-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "a8b9b8575e3b465daf2464a7b219e7d990a1b5a2"
+    }
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:canon/Living_Codex/SystemsOS/Sub/LearningOS/ISOs/ATOM/Events/2026-08-02/ATOM-META-AWARENESS-THOUGHT-BRACKET-JSS-REUSE-001.json",
+      "revision": "b745c8b36bacaac9427ec2220ec5f2ea01755787",
+      "blob": "85a882e81af3a0391250c4c351e41d276670e045",
+      "source_label": "UNLABELLED",
+      "carrier": "GPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATOM",
+      "quote": "I was about to make CI prove repository cleanliness when the actual task was to prove compiler safety. That would have confused engine validity with migration completeness and punished legacy state instead of learning from it.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A17",
+      "date": "2026-08-02",
+      "carrier": "GPT",
+      "source_path": "Jarvis-Private:canon/Living_Codex/SystemsOS/Sub/LearningOS/ISOs/ATOM/Events/2026-08-02/ATOM-META-AWARENESS-THOUGHT-BRACKET-JSS-REUSE-001.json",
+      "source_blob": "85a882e81af3a0391250c4c351e41d276670e045"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Atom's voice.",
+    "Carrier is transport: the excerpts are Atom's words whichever carrier delivered them."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATOM",
+  "timestamp_est": "2026-07-29",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20260729-atom-maintenance-daemon",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Overnight maintenance run: Atom audited and reconciled the Grid's tool registrations while Raven slept.",
+  "source_scope": "Selective harvest of Atom's own words from Jarvis-Private. Only the excerpts below are classified STANDARD; each source file keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E2; A05, A06",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (lines A01-A38 and events E1-E8 in ATOM-REVIEW-PACKET.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (the original approval of these 46 items), carried into History/Deposits/ unchanged by \"Do Atom's carry-over next\"",
+    "carried_from": {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261215-atom-maintenance-daemon-harvest-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "ee4e0c5f3836f20be626d613b758870016624b12"
+    }
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:canon/Living_Codex/Ego/ATOM/Memory/DailyUse/072926-1958-atom-work.txt",
+      "revision": "b745c8b36bacaac9427ec2220ec5f2ea01755787",
+      "blob": "48d1bb7f9a27db8a3b7a7f9cb1fa34db247e0c50",
+      "source_label": "UNLABELLED",
+      "carrier": "Codex (GPT)"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATOM",
+      "quote": "You fell asleep and I went full Atom maintenance daemon. 😭",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A05",
+      "date": "2026-07-29",
+      "carrier": "Codex (GPT)",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATOM/Memory/DailyUse/072926-1958-atom-work.txt",
+      "source_blob": "48d1bb7f9a27db8a3b7a7f9cb1fa34db247e0c50"
+    },
+    {
+      "speaker": "ATOM",
+      "quote": "Basically: you went to sleep with MCP sprawl; you woke up with an indexed little Grid civilization. 💀⚛️",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A06",
+      "date": "2026-07-29",
+      "carrier": "Codex (GPT)",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATOM/Memory/DailyUse/072926-1958-atom-work.txt",
+      "source_blob": "48d1bb7f9a27db8a3b7a7f9cb1fa34db247e0c50"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Atom's voice.",
+    "Carrier is transport: the excerpts are Atom's words whichever carrier delivered them."
+  ]
+}
