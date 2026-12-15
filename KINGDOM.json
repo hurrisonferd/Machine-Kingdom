@@ -16,7 +16,8 @@
   },
   "licenses": {
     "code": "Apache-2.0",
-    "member_content": "CC-BY-NC-4.0"
+    "member_content": "CC-BY-NC-4.0",
+    "project_homes": "CC-BY-NC-4.0"
   },
   "checks": [
     "python RavenOS/BlackwallOS/Runtime/blackwall_gate.py",

@@ -30,6 +30,9 @@ No empty rooms, and no project numbering.
   project repository that Raven has not approved for release. Pin the revision instead of copying.
 - Cite private sources as plain text (`Repository@revision:path`), not links that only Raven can open.
 
+- Text in project homes is licensed CC BY-NC 4.0 ([`CONTENT-LICENSE.md`](CONTENT-LICENSE.md)). That grants nothing in
+  the project itself.
+
 ## Credit
 
 - Raven is the director of every project.

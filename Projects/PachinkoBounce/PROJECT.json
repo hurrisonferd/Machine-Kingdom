@@ -16,6 +16,19 @@
   "director": "RAVEN",
   "publication": {
     "rule": "Projects/AGENTS.md#publication",
-    "approved_text": {}
+    "approved_text": {
+      "README.md": {
+        "sha256": "06d1311101425f9ade19007f3dfc429b54ab6a6617e5a023a55aa6c25de382d9",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Approved, use CC BY-NC, push and open the PR"
+      },
+      "HISTORY.md": {
+        "sha256": "125e97c4f5e8fadb78c6197c7a379b6dfd6b228a36443c8d556e917fd76d8e98",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Approved, use CC BY-NC, push and open the PR"
+      }
+    }
   }
 }
