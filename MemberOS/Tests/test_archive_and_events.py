@@ -86,12 +86,12 @@ class Archive(unittest.TestCase):
         published = {(r["item_sha256"], r["source_blob"]) for r in card["history_events"] + card["dialogue"]}
         self.assertEqual({(a["item_sha256"], a["source_blob"]) for a in ledger["approved"]}, published)
 
-    def test_raw_deposits_are_refused(self):
+    def test_unapproved_deposits_are_refused(self):
         ci.import_archive(self.root, self.archive, "KYU")
         raw = self.root / "MemberOS/Members/KYU" / ci.DEPOSITS / "x.json"
         raw.parent.mkdir(parents=True)
         raw.write_text("{}")
-        self.assertEqual({f["rule"] for f in hc.check(self.root)}, {"RAW_DEPOSIT"})
+        self.assertEqual({f["rule"] for f in hc.check(self.root)}, {"PRIVATE_DEPOSIT"})
 
     def test_compile_write_cannot_erase_imported_history(self):
         with self.assertRaises(SystemExit):

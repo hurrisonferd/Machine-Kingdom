@@ -16,6 +16,8 @@ This module is the promotion gate between a member's deposits and the
 
 MemberOS/Runtime/member_packet.py delivers the section and re-checks it against the ledger.
 Ported from Jarvis-Private (MemberContinuityOS) with the same rules; only paths changed.
+Because the repository is public, a deposit is committed only once everything in it is
+approved; MemberOS/Runtime/home_check.py refuses any other deposit in a home.
 
 Rules
 * Privacy: the privacy label lives inside each deposit, so every same-member

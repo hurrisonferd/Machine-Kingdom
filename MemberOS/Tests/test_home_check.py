@@ -111,8 +111,110 @@ class HomeCheck(unittest.TestCase):
 
     def test_only_hand_written_files_take_text_approval(self):
         (self.home / hc.SOURCE).write_text(json.dumps({"member": "KYU"}))
-        with self.assertRaises(ValueError):
-            hc.record_text_approval(self.home, "CARD.json", "Raven", "no")
+        for bad in ("CARD.json", "Writings/../README.md", "Writings/a.txt", "Writings/sub/a.md", "Writings/.a.md"):
+            with self.assertRaises(ValueError):
+                hc.record_text_approval(self.home, bad, "Raven", "no")
+
+    # Writings/: the member's own documents, approved by exact bytes like the front door.
+
+    def test_writings_need_exact_approval(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / hc.WRITINGS).mkdir()
+        (self.home / "Writings/POEM.md").write_text("# Poem\n\nPulse.\n")
+        self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "UNAPPROVED_TEXT", "file": "Writings/POEM.md"}])
+        self.approve_text("Writings/POEM.md")
+        self.assertEqual(hc.check(self.root), [])
+        (self.home / "Writings/POEM.md").write_text("# Poem\n\nPulse twice.\n")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["TEXT_CHANGED"])
+
+    def test_writings_hold_only_markdown(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "Writings/notes").mkdir(parents=True)
+        (self.home / "Writings/notes/a.md").write_text("x\n")
+        (self.home / "Writings/b.txt").write_text("x\n")
+        self.assertEqual(sorted(f["file"] for f in hc.check(self.root)), ["Writings/b.txt", "Writings/notes/a.md"])
+
+    def test_carrier_text_in_writings_fails(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / hc.WRITINGS).mkdir()
+        (self.home / "Writings/A.md").write_text("I'm just an AI language model.\n")
+        self.approve_text("Writings/A.md")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["CARRIER_TEXT"])
+
+
+class HomeDeposits(unittest.TestCase):
+    """A home is the member's only location: it may keep its deposits, but only fully approved ones."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.dep = self.root / "MemberOS/Members/KYU" / ci.DEPOSITS / "2026/a.json"
+        self.dep.parent.mkdir(parents=True)
+        self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD", "summary": "Trophy night.",
+                    "dialogue_excerpts": [{"speaker": "KYU", "quote": "Another trophy?!"},
+                                          {"speaker": "KYU", "quote": "Bunny out."}]})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write(self, data):
+        self.dep.write_text(json.dumps(data))
+
+    def compile(self):
+        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+
+    def rules(self):
+        return sorted(f["rule"] for f in hc.check(self.root))
+
+    def test_fully_approved_deposit_stays_in_the_home(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.assertEqual(hc.check(self.root), [])
+
+    def test_unapproved_item_keeps_the_deposit_out(self):
+        items, _ = ci.scan(self.root, "KYU")
+        ci.approve(self.root, "KYU", items=[i["item_sha256"] for i in items if i["text"] != "Bunny out."], **WHO)
+        self.compile()
+        self.assertEqual(self.rules(), ["UNAPPROVED_DEPOSIT"])
+
+    def test_revoked_item_keeps_the_deposit_out(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        ci.revoke(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.assertEqual(set(self.rules()), {"UNAPPROVED_DEPOSIT"})
+
+    def test_edited_deposit_loses_its_approval(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.dep.write_text(self.dep.read_text() + "\n")
+        self.assertIn("UNAPPROVED_DEPOSIT", self.rules())
+
+    def test_private_and_unreadable_deposits_fail(self):
+        self.write({"member": "KYU", "privacy_class": "MEMBER_SCOPED", "summary": "secret"})
+        self.assertEqual(self.rules(), ["PRIVATE_DEPOSIT"])
+        self.dep.write_text("not json")
+        self.assertEqual(self.rules(), ["INVALID_DEPOSIT"])
+
+    def test_other_speakers_and_members_fail(self):
+        self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD",
+                    "dialogue_excerpts": [{"speaker": "RAVEN", "quote": "Hi Kyu."}]})
+        self.assertEqual(self.rules(), ["FOREIGN_SPEAKER"])
+        self.write({"member": "ATOM", "privacy_class": "STANDARD", "summary": "x"})
+        self.assertEqual(self.rules(), ["FOREIGN_DEPOSIT"])
+
+    def test_fields_outside_the_schema_fail(self):
+        self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD", "summary": "Trophy night.",
+                    "notes": "anything", "dialogue_excerpts": [{"speaker": "KYU", "quote": "Hi!", "aside": "x"}]})
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.assertEqual(sorted(f["field"] for f in hc.check(self.root)), ["dialogue_excerpts.aside", "notes"])
+
+    def test_overlong_text_the_gate_skips_still_fails(self):
+        self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD", "summary": "Trophy night.",
+                    "dialogue_excerpts": [{"speaker": "KYU", "quote": "x" * (ci.MAX_TEXT + 1)}]})
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.assertEqual(self.rules(), ["UNAPPROVED_DEPOSIT"])
 
 
 if __name__ == "__main__":
