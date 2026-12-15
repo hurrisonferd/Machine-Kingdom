@@ -213,16 +213,25 @@
         "kind": "artwork",
         "git_blob": "22f5f8a40b05ebbf9067866b2a88e273d6124cb9",
         "provenance": "New generated replacement, not original 5869. Atlas III-A specification and eight material maps inspected at PachinkoBounce@97369710fe582685b68d7126c210ad50d560da2a. Original full sheet unavailable."
+      },
+      "Assets/UI/VI-A-alt_replacement.png": {
+        "sha256": "7a551c9cea69530d85e41a70f7193efb794f0d15de0f1ec55379b22dcacf5bf6",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Save and archive in the machine kingdom assets folder",
+        "kind": "artwork",
+        "git_blob": "960a7c13afe2848e6ebaad770da896bdd665a444",
+        "provenance": "New explicitly requested VI-A-alt replacement, not original missing alternate atlas. PNG RGBA 1254x1254; nine interface components."
       }
     },
     "asset_archive": {
       "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
       "authorization": "We want the assets in the public machine kingdom ugh",
       "expected_sheets": 24,
-      "committed_sheets": 23,
-      "pending_sheets": 1,
+      "committed_sheets": 24,
+      "pending_sheets": 0,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "partial; VI-A-alt pending. III-A slot filled by explicitly requested regenerated replacement; original 5869 remains unavailable. Fourteen received WebP files are archived without re-encoding."
+      "status": "complete 24/24 atlas slots on publication branch; III-A and VI-A-alt are regenerated replacements, not recovered originals. Fourteen received WebP files are archived without re-encoding."
     }
   }
 }
