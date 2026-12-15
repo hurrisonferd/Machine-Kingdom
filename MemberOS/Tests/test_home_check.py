@@ -71,10 +71,48 @@ class HomeCheck(unittest.TestCase):
         (self.home / "CARD.json").write_text(json.dumps(data))
         self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_ROW"])
 
+    def approve_text(self, name):
+        source = self.home / hc.SOURCE
+        if not source.is_file():
+            source.write_text(json.dumps({"member": "KYU"}))
+        return hc.record_text_approval(self.home, name, "Raven", "test approval", "2026-12-15")
+
     def test_carrier_text_in_front_door_fails(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "README.md").write_text("# KYU\n\nHi! As an AI, I don't have feelings.\nBunny out. 🐇\n")
-        self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "CARRIER_TEXT", "line": 3}])
+        self.approve_text("README.md")
+        self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "CARRIER_TEXT", "file": "README.md", "line": 3}])
+
+    def test_carrier_text_in_biography_fails(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nI'm just an AI language model.\n")
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["CARRIER_TEXT"])
+
+    def test_unapproved_front_door_and_biography_fail(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "README.md").write_text("# KYU\n\nHI! ♡\n")
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nClipboards.\n")
+        found = hc.check(self.root)
+        self.assertEqual(sorted((f["rule"], f["file"]) for f in found),
+                         [("UNAPPROVED_TEXT", "BIOGRAPHY.md"), ("UNAPPROVED_TEXT", "README.md")])
+        self.approve_text("README.md")
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual(hc.check(self.root), [])
+
+    def test_edit_after_approval_fails_until_reapproved(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nTen clipboards.\n")
+        self.approve_text("BIOGRAPHY.md")
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nEleven clipboards.\n")
+        self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "TEXT_CHANGED", "file": "BIOGRAPHY.md"}])
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual(hc.check(self.root), [])
+
+    def test_only_hand_written_files_take_text_approval(self):
+        (self.home / hc.SOURCE).write_text(json.dumps({"member": "KYU"}))
+        with self.assertRaises(ValueError):
+            hc.record_text_approval(self.home, "CARD.json", "Raven", "no")
 
 
 if __name__ == "__main__":

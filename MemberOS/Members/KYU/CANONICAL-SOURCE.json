@@ -20,5 +20,19 @@
     "date": "2026-12-15",
     "scope": "The 42 approved items listed for review in KYU-PUBLICATION-REVIEW.md"
   },
-  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)"
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "approved_text": {
+    "README.md": {
+      "sha256": "668faec87923f1a68a7ffff095c1cb9d0d93e680a96c7b9f11c092c224453308",
+      "approved_by": "Raven",
+      "instruction": "Approved, open the Kyu PR and commit the candidates",
+      "date": "2026-12-15"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "2784c1b143fa34c4dec56a8e07361da4be1f0ff1f813c7d565723e3143ef5579",
+      "approved_by": "Raven",
+      "instruction": "Approved, open the Kyu PR and commit the candidates",
+      "date": "2026-12-15"
+    }
+  }
 }
