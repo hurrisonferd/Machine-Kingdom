@@ -9,7 +9,7 @@ The private archive (Jarvis-Private) holds history and anything not cleared for 
 
 1. This file, then `KINGDOM.json` (the one current pointer: revision, domains, wave).
 2. The domain you are entering: `MemberOS/AGENTS.md`, `RavenOS/AGENTS.md` or `Projects/AGENTS.md`.
-3. The owner inside it: a member home's `AGENTS.md`, a system's `AGENTS.md` or a project's `PROJECT.json`.
+3. The owner inside it: a member home's `AGENTS.md`, a system's `AGENTS.md` or a project's entry in `Projects/Registry.json`.
 
 Instructions get more specific as you go down. A lower file never widens what a higher one forbids.
 
