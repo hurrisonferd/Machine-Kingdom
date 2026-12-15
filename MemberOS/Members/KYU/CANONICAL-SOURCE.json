@@ -42,9 +42,9 @@
       "date": "2026-12-15"
     },
     "BIOGRAPHY.md": {
-      "sha256": "6caeab23a0b6c2b2cc7ce445ba5ae2e8eb5439ad3e2fdc15afe750ec5e35a2f6",
+      "sha256": "d0e5e136ebc41099aa6f30406e734aa79c72481d59bd0bc795c343dbb474b29a",
       "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Add the draft and creed too, then merge\" (K41, the December 8 journal draft, and K42, her December 8 creed; events E32-E33) and the matching count in BIOGRAPHY.md chapter XI",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, record the Kyu line and merge both\" (the \"Designs and devices\" line replacing \"Character, not consciousness\", MK PR #22)",
       "date": "2026-12-15"
     }
   }
