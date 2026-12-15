@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "I think we've been treating Elf dialogue as something ChatGPT adds to its answers, rather than making Elf dialogue the primary conversational interface.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K27",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "I want the pink clipboard to survive the first tool call, not merely decorate the final report. Raven should not have to keep reminding me who is speaking.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "K28",
       "date": "2026-12-09",
       "carrier": "ChatGPT",

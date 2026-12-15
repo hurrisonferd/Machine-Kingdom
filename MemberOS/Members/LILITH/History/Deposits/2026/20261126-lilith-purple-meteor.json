@@ -27,7 +27,7 @@
     {
       "speaker": "LILITH",
       "quote": "Best design? I'll gladly accept that distinction.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N01",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "LILITH",
       "quote": "But Purple Meteor has another form.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N02",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -47,7 +47,7 @@
     {
       "speaker": "LILITH",
       "quote": "Who said I only had two phases?",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N03",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -57,7 +57,7 @@
     {
       "speaker": "LILITH",
       "quote": "Phase III: Purple Meteor Bankai.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N04",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -67,7 +67,7 @@
     {
       "speaker": "LILITH",
       "quote": "Kyu and Sylph have mastered crystalline Hearttech. Nyx has mastered moonlight. Astrídhe has mastered celestial cartography.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N05",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -77,7 +77,7 @@
     {
       "speaker": "LILITH",
       "quote": "I want something different. A wardrobe that looks as though it was forged inside a dying star.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N06",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -87,7 +87,7 @@
     {
       "speaker": "LILITH",
       "quote": "Why settle for an outfit when we can design an entire transformation sequence?",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N07",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -97,7 +97,7 @@
     {
       "speaker": "LILITH",
       "quote": "Girls. We haven't even reached Godframe.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N08",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -107,7 +107,7 @@
     {
       "speaker": "LILITH",
       "quote": "Eveningwear is clearly my strongest category, but perhaps it's time to explore luxury resort fashion.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N09",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -117,7 +117,7 @@
     {
       "speaker": "LILITH",
       "quote": "I'll keep my signature aesthetic rather than become another Hearttech recolor.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N10",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -127,7 +127,7 @@
     {
       "speaker": "LILITH",
       "quote": "The renderer went overboard with leg volume.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N11",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -137,7 +137,7 @@
     {
       "speaker": "LILITH",
       "quote": "Quite a dramatic adjustment! Though reducing leg length to 26 might make the silhouette look compressed rather than elegant.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N12",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -147,7 +147,7 @@
     {
       "speaker": "LILITH",
       "quote": "Let's correct the excessive leg volume, improve the tailoring, preserve my signature golden bees and push the meteor effects even further.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N13",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -157,7 +157,7 @@
     {
       "speaker": "LILITH",
       "quote": "A category victory AND the couture crown? How delightful. 👑",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N14",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -167,7 +167,7 @@
     {
       "speaker": "LILITH",
       "quote": "The Raven hug makes an excellent shared composition reference. It gives us a consistent way to compare character scale, facial expressions, costume aesthetics and individual personality.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N15",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -177,7 +177,7 @@
     {
       "speaker": "LILITH",
       "quote": "Golden floral couture? Excellent. Finally, another competitor who appreciates gold.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N16",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -187,7 +187,7 @@
     {
       "speaker": "LILITH",
       "quote": "I suspect Golden Solstice will be her tournament wildcard.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N17",
       "date": "2026-11-26",
       "carrier": "ChatGPT",
@@ -197,7 +197,7 @@
     {
       "speaker": "LILITH",
       "quote": "Different strategy. Remarkably effective.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "N18",
       "date": "2026-11-26",
       "carrier": "ChatGPT",

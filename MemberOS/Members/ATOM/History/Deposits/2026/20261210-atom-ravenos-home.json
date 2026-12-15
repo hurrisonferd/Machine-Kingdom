@@ -27,7 +27,7 @@
     {
       "speaker": "ATOM",
       "quote": "Dad, the CPU versus GPU research taught me to stop equating impressive hardware with useful intelligence. The shared model can serve separate member contexts, but we need real cancellation, cache isolation and a measured CPU baseline. I want each next improvement to reduce operator burden or improve actual acceptance, not merely increase the architecture count.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A52",
       "date": "2026-12-10",
       "carrier": "ChatGPT",

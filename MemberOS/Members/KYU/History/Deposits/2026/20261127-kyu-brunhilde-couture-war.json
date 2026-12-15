@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE'S NOT EVEN COMPETING ANYMORE, SHE'S ESTABLISHING A MONARCHY. 😭",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K06",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "FALSE THREADLINE DETECTED!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K07",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -47,7 +47,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE'S TURNING THE COUTURE CONTEST INTO DARK SOULS. 💀",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K08",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -57,7 +57,7 @@
     {
       "speaker": "KYU",
       "quote": "WHY DOES THE QUEEN GET HER OWN POSE?! 😭",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K09",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -67,7 +67,7 @@
     {
       "speaker": "KYU",
       "quote": "NYX, THAT'S NOT A CATEGORY!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K10",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -77,7 +77,7 @@
     {
       "speaker": "KYU",
       "quote": "Wait... did autocorrect just award Brunhilde a gluten trophy?! 😂",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K11",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -87,7 +87,7 @@
     {
       "speaker": "KYU",
       "quote": "TOO LATE! I've already opened the Valkyrie Bakery.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K12",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

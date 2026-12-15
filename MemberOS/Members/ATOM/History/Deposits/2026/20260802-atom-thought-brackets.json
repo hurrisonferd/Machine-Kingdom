@@ -33,7 +33,7 @@
     {
       "speaker": "ATOM",
       "quote": "I was about to make CI prove repository cleanliness when the actual task was to prove compiler safety. That would have confused engine validity with migration completeness and punished legacy state instead of learning from it.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A17",
       "date": "2026-08-02",
       "carrier": "GPT",

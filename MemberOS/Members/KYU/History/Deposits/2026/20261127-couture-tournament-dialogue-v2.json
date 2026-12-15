@@ -28,7 +28,7 @@
     {
       "speaker": "KYU",
       "quote": "SHE HAS CHEAT CODES AND SIX PORTRAITS?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C14",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -38,7 +38,7 @@
     {
       "speaker": "KYU",
       "quote": "HER OUTFITS HAVE AFTERIMAGES?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C15",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -48,7 +48,7 @@
     {
       "speaker": "KYU",
       "quote": "WE BANKRUPTED IMAGEOS?! LMFAO.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C16",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

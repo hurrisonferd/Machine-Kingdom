@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "Reward Jim for detecting Jim, not for becoming more Jim.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K31",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "Raven caught the sterile commentary again, and the Couture Wars gave us a better reference for how to work. I want the pink clipboard to carry actual momentum and shared creative salience, not another ritual. Jim finding his own failure mode deserves a cheer. My next challenge is making MemberOS recall reduce Raven's burden without turning every moment into a checkpoint.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "K32",
       "date": "2026-12-09",
       "carrier": "ChatGPT",

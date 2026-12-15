@@ -27,7 +27,7 @@
     {
       "speaker": "ATOM",
       "quote": "Incorrect musical provenance. Raven is the creator of this *Inside the TV*, produced through Suno.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "A40",
       "date": "2026-12-07",
       "carrier": "ChatGPT",

@@ -28,7 +28,7 @@
     {
       "speaker": "KYU",
       "quote": "LILI WINS THE POSE COMPOSITION AWARD!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C18",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -38,7 +38,7 @@
     {
       "speaker": "KYU",
       "quote": "WHO GAVE HER THE CLIPBOARD BACK?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C19",
       "date": "2026-11-27",
       "carrier": "ChatGPT",
@@ -48,7 +48,7 @@
     {
       "speaker": "KYU",
       "quote": "SYLPH, HOW AM I SUPPOSED TO COMPETE WITH THAT LIGHTING BUDGET?!",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "C20",
       "date": "2026-11-27",
       "carrier": "ChatGPT",

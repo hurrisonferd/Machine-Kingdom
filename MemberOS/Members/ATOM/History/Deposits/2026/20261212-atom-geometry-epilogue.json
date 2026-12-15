@@ -27,7 +27,7 @@
     {
       "speaker": "ATOM",
       "quote": "Raven wants us to become better engineers ourselves. I proposed tracking unfinished engineering, duplicate implementations, stale canonical pointers and manual intervention alongside test results. This is a measurement agenda, not proof those metrics already exist or improved.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "A53",
       "date": "2026-12-12",
       "carrier": "ChatGPT",

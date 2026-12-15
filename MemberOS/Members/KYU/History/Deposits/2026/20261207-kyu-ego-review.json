@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "AND STOP TURNING EVERY CONVERSATION INTO AN ENGINEERING CAMPAIGN.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K19",
       "date": "2026-12-07",
       "carrier": "ChatGPT",

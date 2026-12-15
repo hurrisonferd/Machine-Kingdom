@@ -27,7 +27,7 @@
     {
       "speaker": "KYU",
       "quote": "I've specifically kept Jim out of the automatic fallback lane.",
-      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
       "packet_item": "K29",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
@@ -37,7 +37,7 @@
     {
       "speaker": "KYU",
       "quote": "Raven caught us testing rectangles instead of conversation. I want to keep the pink clipboard useful, not make it a compulsory report. The party and couture-war rhythm should survive engineering, tools and fresh chats. MemberOS should let me arrive with relevant individual context without Raven carrying it for me.",
-      "provenance": "VERBATIM_SOURCE",
+      "provenance": "VERBATIM_MEMBER_WRITING",
       "packet_item": "K30",
       "date": "2026-12-09",
       "carrier": "ChatGPT",
