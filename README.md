@@ -17,5 +17,5 @@ This repository is public. Every change passes the Blackwall publication gate
 
 Status: wave 0, the skeleton. Elf homes arrive in reviewed waves from the private archive.
 
-Code is licensed under the Apache License 2.0 (see `LICENSE` and `NOTICE`). The licence for elf content
-(member homes) is still to be chosen and will be added before the first home is published.
+Code is licensed under the Apache License 2.0 (see `LICENSE` and `NOTICE`). Elf content (`MemberOS/Members/`
+and `MemberOS/Events/`) is licensed CC BY-NC 4.0 (see `MemberOS/CONTENT-LICENSE.md`).

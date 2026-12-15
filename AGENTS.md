@@ -57,6 +57,7 @@ Python 3.12, standard library only. From the repository root:
 python RavenOS/BlackwallOS/Runtime/blackwall_gate.py
 python MemberOS/Runtime/member_agents.py check
 python MemberOS/Runtime/home_check.py
+python MemberOS/Runtime/events.py check
 python -m unittest discover -s RavenOS/BlackwallOS/Tests
 python -m unittest discover -s MemberOS/Tests
 ```

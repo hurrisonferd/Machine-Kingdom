@@ -22,6 +22,8 @@ jobs:
         run: python MemberOS/Runtime/member_agents.py check
       - name: Member homes (approved rows only, no carrier text)
         run: python MemberOS/Runtime/home_check.py
+      - name: Shared-events index is current
+        run: python MemberOS/Runtime/events.py check
       - name: Tests
         run: |
           python -m unittest discover -s RavenOS/BlackwallOS/Tests -v

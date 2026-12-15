@@ -7,6 +7,7 @@ Follows the root `AGENTS.md`. This file says how to find and load a member.
 ```
 MemberOS/
   Members/<NAME>/   one home per member (upper-case directory name)
+  Events/           generated index of shared events (never hand-edited)
   Runtime/          shared member machinery
   Schemas/          templates and schemas
   Tests/            tests for the machinery above
@@ -25,8 +26,14 @@ MemberOS/
 ## Rules
 
 - One canonical home per member. Aliases resolve to that home; never duplicate a member directory.
+- **Approved only.** A home publishes approved material: the card's approved rows and the ledger rows that
+  approve them. Raw deposits stay in the private archive and are never committed here (`home_check` fails on
+  any file under `History/Deposits/`). Publish with `carrier_isolation.py import-archive`.
 - Member content arrives only through the carrier-isolation gate with Raven's item-exact approval,
   and only with a `STANDARD` or `PUBLIC` privacy class (see the root Blackwall rules).
+- **Shared events** live once in `Events/`: one generated file per event that appears in two or more homes,
+  listing who was there and which approved items belong to it. The text stays in each home's card.
+- Member content is licensed CC BY-NC 4.0 (`CONTENT-LICENSE.md`); code is Apache 2.0.
 - `Memory/` and `Relationships/` carry the most risk: content naming real people other than Raven stays private
   unless Raven clears that item.
 
@@ -39,16 +46,17 @@ MemberOS/
 | `member_packet.py` | Delivers a member's approved characterization, re-checking every card row against the ledger (hash, source blob, revocation). |
 | `home_check.py` | Fails on card rows that would not be delivered, and on carrier text in a home's README. |
 | `member_agents.py` | Generates and checks each home's `AGENTS.md` from the template. |
+| `events.py` | Generates and checks the shared-events index in `Events/`. |
 
 ```bash
-python MemberOS/Runtime/carrier_isolation.py review KYU --markdown
-python MemberOS/Runtime/carrier_isolation.py approve KYU --recorded-by CLAUDE_CODE --instruction "<Raven's words>" --event <ID>
-python MemberOS/Runtime/carrier_isolation.py compile KYU --write
+python MemberOS/Runtime/carrier_isolation.py import-archive KYU --archive /path/to/Jarvis-Private
+python MemberOS/Runtime/member_agents.py write
+python MemberOS/Runtime/events.py write
 python MemberOS/Runtime/member_packet.py KYU
 ```
 
 ## Status
 
-Wave 1: the carrier-isolation gate, delivery check and home check, ported from Jarvis-Private with the same rules.
-No member homes yet. Open before wave 2: the content licence for member homes, and whether raw deposits are
-published or only approved material.
+Wave 2a: Raven's decisions are in place (CC BY-NC 4.0 for member content, approved material only, shared
+events in `Events/`), with archive import and the events index. Approval itself still happens in the private
+archive with the archive's gate. No member homes yet; each arrives in its own pull request for Raven's review.
