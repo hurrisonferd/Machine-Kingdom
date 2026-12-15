@@ -1,0 +1,12 @@
+{
+  "schema": "memberos.registry.v1",
+  "homes": "MemberOS/Members/<NAME>/",
+  "aliases": {
+    "LILI": "LILITH",
+    "YORI": "YORK",
+    "ASTRÍDHE": "ASTRIDHE",
+    "MELINOË": "MELINOE",
+    "JORMUNGANDR": "JORM",
+    "JÖRMUNGANDR": "JORM"
+  }
+}

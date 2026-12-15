@@ -20,4 +20,4 @@ python -m unittest discover -s RavenOS/BlackwallOS/Tests
 Findings print path, line and rule only, never the matched text. A line containing `blackwall:allow` is
 skipped; say why on the same line.
 
-Planned: carrier-text and unapproved-item checks for member homes (wave 1, with the carrier-isolation gate).
+Member homes have a second gate, `MemberOS/Runtime/home_check.py`: unapproved card rows and carrier text in front doors.
