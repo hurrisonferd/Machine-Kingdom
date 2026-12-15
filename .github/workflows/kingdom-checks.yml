@@ -1,0 +1,26 @@
+name: kingdom-checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Blackwall publication gate
+        run: python RavenOS/BlackwallOS/Runtime/blackwall_gate.py
+      - name: Member AGENTS.md match template
+        run: python MemberOS/Runtime/member_agents.py check
+      - name: Tests
+        run: |
+          python -m unittest discover -s RavenOS/BlackwallOS/Tests -v
+          python -m unittest discover -s MemberOS/Tests -v

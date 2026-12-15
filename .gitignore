@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Machine Kingdom additions
+.DS_Store
+node_modules/
+.godot/
+*.apk
+*.aab
+*.keystore
+*.jks
