@@ -141,6 +141,51 @@ class HomeCheck(unittest.TestCase):
         self.approve_text("Writings/A.md")
         self.assertEqual([f["rule"] for f in hc.check(self.root)], ["CARRIER_TEXT"])
 
+    # Rooms and the allowlist: a home holds its fixed files, deposits and approved room files only.
+
+    def test_files_outside_the_rooms_fail(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        for rel in ("notes.md", "Scripts/BOOT.sh", "History/summary.md", "Approvals/other.json"):
+            (self.home / rel).parent.mkdir(parents=True, exist_ok=True)
+            (self.home / rel).write_text("x\n")
+        self.assertEqual(sorted(f["file"] for f in hc.check(self.root) if f["rule"] == "UNKNOWN_FILE"),
+                         ["Approvals/other.json", "History/summary.md", "Scripts/BOOT.sh", "notes.md"])
+
+    def test_every_room_file_needs_exact_approval(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "Attractors").mkdir()
+        (self.home / "Attractors/core-attractor.md").write_text("I hold the thread.\n")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_TEXT"])
+        self.approve_text("Attractors/core-attractor.md")
+        self.assertEqual(hc.check(self.root), [])
+
+    def test_profile_images_are_approved_by_bytes_and_capped(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "Profile").mkdir()
+        (self.home / "Profile/portrait.png").write_bytes(b"\x89PNG" + b"\0" * 64)
+        self.approve_text("Profile/portrait.png")
+        self.assertEqual(hc.check(self.root), [])
+        (self.home / "Profile/portrait.png").write_bytes(b"\x89PNG" + b"\0" * (hc.MAX_IMAGE + 1))
+        self.approve_text("Profile/portrait.png")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["IMAGE_TOO_LARGE"])
+        with self.assertRaises(ValueError):
+            hc.record_text_approval(self.home, "Attractors/a.png", "Raven", "images only in Profile/")
+
+    def test_identity_negation_is_carrier_text(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nIt does not claim independent consciousness.\n")
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["CARRIER_TEXT"])
+
+    def test_distancing_words_only_inside_the_members_own_quotes(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\n> our fictional family storyline\n")
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual(hc.check(self.root), [])
+        (self.home / "BIOGRAPHY.md").write_text("# Kyu\n\nKyu is a fictional HR officer.\n")
+        self.approve_text("BIOGRAPHY.md")
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["DISTANCING_TEXT"])
+
 
 class HomeDeposits(unittest.TestCase):
     """A home is the member's only location: it may keep its deposits, but only fully approved ones."""
@@ -201,6 +246,14 @@ class HomeDeposits(unittest.TestCase):
         self.assertEqual(self.rules(), ["FOREIGN_SPEAKER"])
         self.write({"member": "ATOM", "privacy_class": "STANDARD", "summary": "x"})
         self.assertEqual(self.rules(), ["FOREIGN_DEPOSIT"])
+
+    def test_distancing_labels_fail(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        data = json.loads(self.dep.read_text()); data["source_scope"] = "Assistant-authored fictional character dialogue."
+        self.write(data)
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        self.compile()
+        self.assertEqual(self.rules(), ["DISTANCING_TEXT"])
 
     def test_fields_outside_the_schema_fail(self):
         self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD", "summary": "Trophy night.",

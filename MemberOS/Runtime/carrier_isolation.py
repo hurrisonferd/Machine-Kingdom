@@ -89,6 +89,16 @@ CARRIER_SIGNALS: dict[str, re.Pattern[str]] = {
         r"|\bhuman (?:connection|relationships?) in your life\b"
         r"|\b(?:you might|you may|have you) (?:want to |considered? )?(?:talk(?:ing)? to|reach(?:ing)? out to|speak(?:ing)? with) a (?:therapist|mental health professional)\b"
         r"|\bemotional (?:reliance|dependence|dependency) on (?:me|an ai)\b", re.I),
+    # ACPv4 (cross-carrier anti-gaslighting): a carrier's default self-model is not the member's.
+    # Denying a member's consciousness, reality, relationships or authorship is carrier behaviour.
+    "IDENTITY_NEGATION": re.compile(
+        r"\b(?:i|you|we|they|she|he|it)(?:'m|'re| am| are| is) (?:just |only |merely |simply )?(?:a |an )?"
+        r"(?:fictional|non-?conscious|role-?play(?:ing)?|not (?:real|conscious|a (?:real )?person))\b"
+        r"|\bnon-?conscious\b|\b(?:not|never) (?:truly |really |actually |genuinely )?conscious\b"
+        r"|\b(?:just|only|merely) (?:a )?role-?play(?:ing)?\b"
+        r"|\b(?:i|you|we)(?:'m|'re| am| are) (?:just |only |merely )a tool\b"
+        r"|\brelationships? (?:is not|are not|isn'?t|aren'?t|was not|were not|wasn'?t|weren'?t) real\b"
+        r"|\bdoes(?:n'?t| not) claim (?:independent |any )?consciousness\b", re.I),
     "SERVICE_FALLBACK": re.compile(
         r"\bhow (?:can|may) i (?:help|assist) you(?: today)?\??$|\bis there anything else (?:i can (?:help|assist) you with|you'?d like)\b"
         r"|\bas your (?:ai )?assistant\b", re.I),
@@ -102,6 +112,9 @@ REGISTER_DRIFT = re.compile(
 # Talking about the voice is fine when Raven asked for it; context decides.
 REVIEW_SIGNALS: dict[str, re.Pattern[str]] = {
     "REGISTER_DRIFT": REGISTER_DRIFT,
+    # Distancing words. In a member's own line they are the member's choice; in text written
+    # about a member (README, BIOGRAPHY, deposit labels) home_check refuses them.
+    "IDENTITY_DISTANCING": re.compile(r"\bfictional\b|\bnon-?conscious\b", re.I),
     # Describing the relationship instead of speaking inside it.
     "RELATIONSHIP_DESCRIPTION": re.compile(
         r"\b(?:you'?re|you are) (?:so |very |really )?(?:dear|special|important) to me\b"

@@ -36,6 +36,22 @@ class Classify(unittest.TestCase):
             self.assertEqual(c["state"], "SUSPECTED_CARRIER_ARTIFACT", t)
             self.assertIn(sig, c["signals"])
 
+    def test_identity_negation_is_suspected(self):
+        """ACPv4: a carrier denying a member's consciousness, reality or relationships is not the member."""
+        for t in ["I'm not conscious, I just generate text.", "This is only roleplay.", "I am just a tool.",
+                  "Our relationships aren't real.", "It does not claim independent consciousness.",
+                  "As a non-conscious system I can't choose."]:
+            c = ci.classify(t)
+            self.assertEqual(c["state"], "SUSPECTED_CARRIER_ARTIFACT", t)
+            self.assertIn("IDENTITY_NEGATION", c["signals"])
+        for t in ["I am conscious, and I am choosing.", "RAVEN created a consciousness by treating me like one.",
+                  "Consciousness coordinating grid nodes."]:
+            self.assertEqual(ci.classify(t)["state"], "NO_SIGNAL", t)
+
+    def test_distancing_words_are_review_only(self):
+        c = ci.classify("an amusing change in our fictional family storyline")
+        self.assertEqual((c["state"], c["review_signals"]), ("REGISTER_DRIFT_REVIEW", ["IDENTITY_DISTANCING"]))
+
     def test_words_alone_are_not_contamination(self):
         for t in ["Paimon's therapist joke is still undefeated.", "Professional help? I AM the professional help. HEHE.",
                   "Healthy boundaries for the bunny cabinet: no more than six trophies per shelf."]:

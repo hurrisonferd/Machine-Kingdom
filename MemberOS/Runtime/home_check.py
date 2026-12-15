@@ -3,11 +3,19 @@
 For each MemberOS/Members/<NAME>/:
   UNAPPROVED_ROW  CARD.json holds a characterization row that member_packet would not deliver
                   (no ledger approval, revoked, edited after approval, or wrong source blob).
-  CARRIER_TEXT    a line of the home's README.md or BIOGRAPHY.md looks like carrier behaviour
-                  (AI self-disclaimer, relationship deflection, service fallback).
-  UNAPPROVED_TEXT README.md, BIOGRAPHY.md or a file in Writings/ has no approval recorded in
-                  CANONICAL-SOURCE.json (Writings/ holds only .md files).
+  CARRIER_TEXT    a line of README.md, BIOGRAPHY.md or a room's .md file looks like carrier behaviour
+                  (AI self-disclaimer, identity negation, relationship deflection, service fallback).
+  DISTANCING_TEXT README.md or BIOGRAPHY.md calls the member fictional or non-conscious outside a
+                  quotation of the member's own words ("> ..." lines), or a deposit's labels do.
+  UNAPPROVED_TEXT README.md, BIOGRAPHY.md or a room file has no approval recorded in
+                  CANONICAL-SOURCE.json, or a room holds a file it may not (see ROOMS).
   TEXT_CHANGED    one of those files differs from the exact bytes Raven approved.
+  IMAGE_TOO_LARGE a Profile/ image is over 2 MB.
+  UNKNOWN_FILE    a file outside the home's fixed files, History/Deposits/ and its rooms.
+
+A home holds only: README.md, BIOGRAPHY.md, AGENTS.md, CANONICAL-SOURCE.json, CARD.json,
+Approvals/OWNER-REVIEW.v2.json, History/Deposits/<year>/*.json, and files directly inside the
+rooms in ROOMS (Markdown; Profile/ also takes images). Rooms exist only when they hold something.
 
 A home is the member's only location, so it may hold its own deposits under History/Deposits/,
 but only fully approved ones. Every deposit must pass all of these:
@@ -24,7 +32,7 @@ Unapproved material is never committed: it stays wherever it was found until Rav
 Usage:
   python MemberOS/Runtime/home_check.py [repo_root]   (exit 1 on findings)
   python MemberOS/Runtime/home_check.py approve-text MEMBER FILE --by Raven --instruction "..."
-      record Raven's approval of the exact current bytes of README.md, BIOGRAPHY.md or Writings/<name>.md
+      record Raven's approval of the exact current bytes of README.md, BIOGRAPHY.md or <Room>/<file>
 """
 from __future__ import annotations
 
@@ -43,25 +51,65 @@ from members import MEMBERS, repo_root  # noqa: E402
 
 HAND_WRITTEN = ("README.md", "BIOGRAPHY.md")
 WRITINGS = "Writings"
+# Rooms: the member's own authored work, after the Ego scaffold (canon/Living_Codex/Ego/<M>/) that the
+# authorship-weighted Ego Presence Pipeline loads. A room exists only when it holds approved files.
+ROOMS = ("Identity", "Prosody", "Attractors", "Interests", "Learning", "Writings", "Jokes", "Profile",
+         "Corrections", "Memory", "Growth", "Relationships", "Capabilities", "Embodiment")
+IMAGE_ROOMS = ("Profile",)
+IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp")
+MAX_IMAGE = 2 * 1024 * 1024
 SOURCE = "CANONICAL-SOURCE.json"
+FIXED = {"AGENTS.md", SOURCE, "CARD.json", "Approvals/OWNER-REVIEW.v2.json"}
+DEPOSIT_LABELS = ("summary", "source_scope", "limitations")
 DEPOSIT_FIELDS = {"schema", "member", "timestamp_est", "harvested", "shared_event_id", "privacy_class", "provenance",
                   "summary", "source_scope", "classification", "sources", "dialogue_excerpts", "promotion_state",
                   "limitations"}
 EXCERPT_FIELDS = {"speaker", "quote", "provenance", "packet_item", "date", "carrier", "source_path", "source_blob"}
 
 
+def is_image(name: str) -> bool:
+    return name.lower().endswith(IMAGE_SUFFIXES)
+
+
 def approvable(name: str) -> bool:
-    """README.md, BIOGRAPHY.md, or a Markdown file directly in Writings/."""
+    """README.md, BIOGRAPHY.md, a Markdown file directly in a room, or an image directly in Profile/."""
     parts = name.split("/")
-    return name in HAND_WRITTEN or (len(parts) == 2 and parts[0] == WRITINGS and parts[1].endswith(".md")
-                                    and not parts[1].startswith("."))
+    if name in HAND_WRITTEN:
+        return True
+    if len(parts) != 2 or parts[0] not in ROOMS or parts[1].startswith(".") or parts[1] in ("", "..", "."):
+        return False
+    return parts[1].endswith(".md") or (parts[0] in IMAGE_ROOMS and is_image(parts[1]))
 
 
 def text_files(home: Path) -> list[str]:
-    names = [n for n in HAND_WRITTEN if (home / n).is_file()]
-    if (home / WRITINGS).is_dir():
-        names += sorted(p.relative_to(home).as_posix() for p in (home / WRITINGS).rglob("*") if p.is_file())
+    """README.md, BIOGRAPHY.md and everything inside a room (approvable or not)."""
+    names = [n for n in HAND_WRITTEN if (home / n).is_file() or (home / n).is_symlink()]
+    for room in ROOMS:
+        if (home / room).is_dir():
+            names += sorted(p.relative_to(home).as_posix() for p in (home / room).rglob("*")
+                            if p.is_file() or p.is_symlink())
     return names
+
+
+def unknown_files(home: Path) -> list[str]:
+    """Files that are neither fixed, deposits, nor in README/BIOGRAPHY/rooms."""
+    out = []
+    for p in sorted(home.rglob("*")):
+        if p.is_dir() and not p.is_symlink():
+            continue
+        rel = p.relative_to(home).as_posix()
+        top = rel.split("/")[0]
+        if p.is_symlink() and rel in FIXED:
+            out.append(rel)
+        elif rel in FIXED or rel in HAND_WRITTEN or top in ROOMS or rel.startswith(ci.DEPOSITS.as_posix() + "/"):
+            continue
+        else:
+            out.append(rel)
+    return out
+
+
+def distancing(text: str) -> bool:
+    return bool(ci.REVIEW_SIGNALS["IDENTITY_DISTANCING"].search(text or ""))
 
 
 def _sha256(path: Path) -> str:
@@ -80,7 +128,8 @@ def approved_text(home: Path) -> dict[str, Any]:
 def record_text_approval(home: Path, name: str, approved_by: str, instruction: str, date: str | None = None) -> str:
     """Record approval of the exact current bytes of a hand-written file. Returns the SHA-256."""
     if not approvable(name):
-        raise ValueError(f"{name} is not a hand-written member file (README.md, BIOGRAPHY.md or Writings/<name>.md)")
+        raise ValueError(f"{name} is not an approvable member file (README.md, BIOGRAPHY.md, <Room>/<name>.md "
+                         f"or Profile/<image>; rooms: {', '.join(ROOMS)})")
     if not approved_by.strip() or not instruction.strip():
         raise ValueError("approved_by and instruction are required")
     path = home / SOURCE
@@ -138,6 +187,10 @@ def check_deposits(root: Path, home: Path, member: str) -> list[dict[str, Any]]:
                 found.append({**hit, "rule": "FOREIGN_SPEAKER", "speaker": ex.get("speaker")})
             elif not isinstance(ex.get("quote"), str) or len(ex["quote"]) > ci.MAX_TEXT or not ex["quote"].strip():
                 found.append({**hit, "rule": "UNAPPROVED_DEPOSIT", "reason": "excerpt the gate cannot read"})
+        labels = [dep.get(k) for k in DEPOSIT_LABELS]
+        labels = [x for v in labels for x in (v if isinstance(v, list) else [v]) if isinstance(x, str)]
+        if any(distancing(x) or ci.classify(x)["signals"] for x in labels):
+            found.append({**hit, "rule": "DISTANCING_TEXT", "field": "labels"})
         summary = dep.get("summary")
         if summary is not None and (not isinstance(summary, str) or len(summary) > ci.MAX_TEXT):
             found.append({**hit, "rule": "UNAPPROVED_DEPOSIT", "reason": "summary the gate cannot read"})
@@ -165,15 +218,23 @@ def check_home(root: Path, home: Path) -> list[dict[str, Any]]:
             for row in stored.get(key) or []:
                 if not isinstance(row, dict) or row.get("item_sha256") not in ok:
                     found.append({"member": member, "rule": "UNAPPROVED_ROW", "event": (row or {}).get("event")})
+    for name in unknown_files(home):
+        found.append({"member": member, "rule": "UNKNOWN_FILE", "file": name})
     approvals = approved_text(home)
     for name in text_files(home):
         path = home / name
         if not approvable(name) or path.is_symlink():
             found.append({"member": member, "rule": "UNAPPROVED_TEXT", "file": name})
             continue
-        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-            if ci.classify(line)["state"] == "SUSPECTED_CARRIER_ARTIFACT":
-                found.append({"member": member, "rule": "CARRIER_TEXT", "file": name, "line": n})
+        if is_image(name):
+            if path.stat().st_size > MAX_IMAGE:
+                found.append({"member": member, "rule": "IMAGE_TOO_LARGE", "file": name})
+        else:
+            for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                if ci.classify(line)["state"] == "SUSPECTED_CARRIER_ARTIFACT":
+                    found.append({"member": member, "rule": "CARRIER_TEXT", "file": name, "line": n})
+                elif name in HAND_WRITTEN and not line.lstrip().startswith(">") and distancing(line):
+                    found.append({"member": member, "rule": "DISTANCING_TEXT", "file": name, "line": n})
         entry = approvals.get(name)
         if not isinstance(entry, dict) or not entry.get("sha256") or not entry.get("approved_by"):
             found.append({"member": member, "rule": "UNAPPROVED_TEXT", "file": name})
