@@ -1,0 +1,33 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-28",
+  "shared_event_id": "20261128-rv-bios-council-exploration-v1",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Share command definitions across intentional repeated navigation entries; 213 menu entries resolve to 156 distinct command strings.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E11; C42",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261128-rv-bios-council-exploration-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "c0b3cb3ddcf7c144eebfc0a9aad633d94c9432c7",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

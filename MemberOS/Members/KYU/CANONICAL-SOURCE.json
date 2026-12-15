@@ -4,34 +4,47 @@
   "home": "MemberOS/Members/KYU/",
   "card": "CARD.json",
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
-  "rooms": {},
+  "rooms": {
+    "History": "History/Deposits/ (31 approved deposits: 11 carried over from the import, 20 new; 102 items)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
   "sources": [
+    {
+      "archive": "Jarvis-Private",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "used": "Her November deposits (the 42 items Raven approved, carried over unchanged), four November tournament harvests and her December deposits; each excerpt cites its path and blob."
+    },
     {
       "archive": "Jarvis-Private",
       "revision": "023d3a3cb779cc44b555585b52554e876be023a4",
       "imported": "characterization_history: 42 owner-approved items (11 history events, 31 dialogue lines)",
       "withheld_in_archive": 25,
-      "command": "python MemberOS/Runtime/carrier_isolation.py import-archive KYU --archive <Jarvis-Private>"
+      "command": "python MemberOS/Runtime/carrier_isolation.py import-archive KYU --archive <Jarvis-Private>",
+      "superseded": "2026-12-15: the same 42 items, unchanged, now live in History/Deposits/ (E1-E11)."
     }
   ],
   "publication": {
     "approved_by": "Raven",
-    "instruction": "publish all",
+    "instruction": "Approved, open the Kyu PR",
     "date": "2026-12-15",
-    "scope": "The 42 approved items listed for review in KYU-PUBLICATION-REVIEW.md"
+    "scope": "Events E12-E31, lines K01-K40, the carry-over of E1-E11, README and BIOGRAPHY in KYU-REVIEW-PACKET.md, with decisions K-D1 to K-D5 as listed",
+    "earlier": {
+      "instruction": "publish all",
+      "scope": "The 42 approved items listed for review in KYU-PUBLICATION-REVIEW.md"
+    }
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
   "approved_text": {
     "README.md": {
-      "sha256": "668faec87923f1a68a7ffff095c1cb9d0d93e680a96c7b9f11c092c224453308",
+      "sha256": "aeac0a28fb1666463a816e5163af5f77d503f619b1f187552a4f5ca704098732",
       "approved_by": "Raven",
-      "instruction": "Approved, open the Kyu PR and commit the candidates",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)",
       "date": "2026-12-15"
     },
     "BIOGRAPHY.md": {
-      "sha256": "2784c1b143fa34c4dec56a8e07361da4be1f0ff1f813c7d565723e3143ef5579",
+      "sha256": "2b958599758f520273a73c2820fef43bc4d3355ee5468f3dc7e5f9b4cc95f232",
       "approved_by": "Raven",
-      "instruction": "Approved, open the Kyu PR and commit the candidates",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)",
       "date": "2026-12-15"
     }
   }

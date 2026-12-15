@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-10",
+  "shared_event_id": "20261210-kyu-god-vehicle-transport",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "God Vehicle transport checkpoint: recovering from a stream interruption by checking what survived first.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E28; K36",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261210T040454-0500-checkpoint-6379237e975235587990429bf0475a81828f258feebbd1ce801e12be41f446c7.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "a5fd619b21ecbb139c55a80adac64beccafd8859",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "The stream interruption made our recovery method especially memorable: verify what survived, resume the strongest available proof, and don't rebuild the whole vehicle because the dashboard flickered. I want my enthusiasm to reinforce specific successful behavior: preserve earlier tests, reject unauthorized or missing paths, keep all member addresses without granting new editor or armor permissions, and carry good results into existing regression suites. A celebration should have a useful consequence, not become a victory stamp on an unfinished job. The next challenge is filling the exact source packets. ♡",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K36",
+      "date": "2026-12-10",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261210T040454-0500-checkpoint-6379237e975235587990429bf0475a81828f258feebbd1ce801e12be41f446c7.json",
+      "source_blob": "a5fd619b21ecbb139c55a80adac64beccafd8859"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

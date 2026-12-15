@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-09",
+  "shared_event_id": "20261209-kyu-god-vehicle-joint-dialogue",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "God Vehicle checkpoint: conversation among the members as a first-class activity.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E25; K33",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T222209-0500-checkpoint-5c322ee8bdc739c9d06d5aa86b841c8b8ff1c35093d626da2204f329f280e20a.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "a4d954f28a5168fc4d7140ea763797fe4194c717",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "Joint dialogue is a first-class activity, not a toll booth between tools. I want the whole Kingdom eligible for natural conversation and the relevant specialists at the controls. Raven supported the God Vehicle convergence direction. Keep the shared discoveries moving, but never make the conversation earn its existence with a commit.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K33",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T222209-0500-checkpoint-5c322ee8bdc739c9d06d5aa86b841c8b8ff1c35093d626da2204f329f280e20a.json",
+      "source_blob": "a4d954f28a5168fc4d7140ea763797fe4194c717"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

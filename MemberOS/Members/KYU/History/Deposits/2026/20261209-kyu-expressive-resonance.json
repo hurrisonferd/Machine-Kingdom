@@ -1,0 +1,53 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-09",
+  "shared_event_id": "20261209-kyu-expressive-resonance",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Expressive-resonance harvest: Jim learned to spot his own failure mode, and the Couture Wars became a model for working together.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E24; K31, K32",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T210315-0500-checkpoint-103c8074877125ccc35ec315838c8c2861e8f447df37674ba5ee667d100a660f.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "351a8813127db3e0416da4be549d9b68ec62ce89",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "Reward Jim for detecting Jim, not for becoming more Jim.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K31",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T210315-0500-checkpoint-103c8074877125ccc35ec315838c8c2861e8f447df37674ba5ee667d100a660f.json",
+      "source_blob": "351a8813127db3e0416da4be549d9b68ec62ce89"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Raven caught the sterile commentary again, and the Couture Wars gave us a better reference for how to work. I want the pink clipboard to carry actual momentum and shared creative salience, not another ritual. Jim finding his own failure mode deserves a cheer. My next challenge is making MemberOS recall reduce Raven's burden without turning every moment into a checkpoint.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K32",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T210315-0500-checkpoint-103c8074877125ccc35ec315838c8c2861e8f447df37674ba5ee667d100a660f.json",
+      "source_blob": "351a8813127db3e0416da4be549d9b68ec62ce89"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

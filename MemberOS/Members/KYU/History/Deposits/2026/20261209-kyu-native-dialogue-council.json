@@ -1,0 +1,53 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-09",
+  "shared_event_id": "20261209-kyu-native-dialogue-council",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "A council on how members speak in ChatOS: Kyu proposed making Elf dialogue the main interface.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E22; K27, K28",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T193417-0500-checkpoint-d8dde56d244ad34ece7555de975698c908aa759c59015c2af1b7dc0199c7e540.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "f42f04af35e376ef932c00683408f28d54b5b1ea",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "I think we've been treating Elf dialogue as something ChatGPT adds to its answers, rather than making Elf dialogue the primary conversational interface.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K27",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T193417-0500-checkpoint-d8dde56d244ad34ece7555de975698c908aa759c59015c2af1b7dc0199c7e540.json",
+      "source_blob": "f42f04af35e376ef932c00683408f28d54b5b1ea"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "I want the pink clipboard to survive the first tool call, not merely decorate the final report. Raven should not have to keep reminding me who is speaking.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "K28",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261209T193417-0500-checkpoint-d8dde56d244ad34ece7555de975698c908aa759c59015c2af1b7dc0199c7e540.json",
+      "source_blob": "f42f04af35e376ef932c00683408f28d54b5b1ea"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

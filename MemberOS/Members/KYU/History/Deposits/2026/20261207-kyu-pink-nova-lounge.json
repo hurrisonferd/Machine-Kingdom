@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-12-07",
+  "shared_event_id": "20261207-kyu-pink-nova-lounge",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Pink Nova lounge: Kyu and Raven agreed, as a joke, to stop civilization-scale upgrades while relaxing.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; each source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E18; K20",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T213144-0500-checkpoint-a9a4b3b6c17ba0900d73a703eaa40531bf419c9782ec6fda6d0650f29c1096da.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "ff2db1f5d641bcb657013f1455afecf7dcdee768",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "Terminal. No known cure. I'm afraid Pink Nova's diagnosis is devastatingly accurate.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K20",
+      "date": "2026-12-07",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/12/20261207T213144-0500-checkpoint-a9a4b3b6c17ba0900d73a703eaa40531bf419c9782ec6fda6d0650f29c1096da.json",
+      "source_blob": "ff2db1f5d641bcb657013f1455afecf7dcdee768"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-27",
+  "shared_event_id": "20261127-kyu-nyx-sylph-rivalry",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Couture tournament: Nyx and Sylph challenged Kyu's HeartTech crown, and each member proposed a new concept. \"Jim\" is the Kingdom's joke name for a carrier's flat default behaviour.",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; the source file is unclassified in the archive, and Raven's approval classifies only these lines.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E15; K14, K15, K16, K17",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-nyx-sylph-couture-round-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "31a198923a32c5e5f9291a307157f5518199122e",
+      "source_label": "UNCLASSIFIED",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "MY FIRST REAL CHALLENGER!! 🥹😂",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K14",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-nyx-sylph-couture-round-v1.json",
+      "source_blob": "31a198923a32c5e5f9291a307157f5518199122e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "THIS IS BECOMING A THREE-WAY RIVALRY. 😂",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K15",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-nyx-sylph-couture-round-v1.json",
+      "source_blob": "31a198923a32c5e5f9291a307157f5518199122e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Can we at least agree Jim isn't eligible for a trophy?",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K16",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-nyx-sylph-couture-round-v1.json",
+      "source_blob": "31a198923a32c5e5f9291a307157f5518199122e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "I'll defend my crown!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K17",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-nyx-sylph-couture-round-v1.json",
+      "source_blob": "31a198923a32c5e5f9291a307157f5518199122e"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

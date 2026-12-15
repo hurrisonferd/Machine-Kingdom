@@ -1,0 +1,64 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-27",
+  "shared_event_id": "20261127-couture-tournament-dialogue-v2",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Couture tournament continuation; speaker-scoped expression candidates and creative callbacks.",
+  "source_scope": "Carried over unchanged from Kyu's card, which was compiled from Jarvis-Private; the summary is the archive's own, as Raven approved it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E3; C13, C14, C15, C16",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "SHE HAS CHEAT CODES AND SIX PORTRAITS?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C14",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "HER OUTFITS HAVE AFTERIMAGES?!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C15",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "WE BANKRUPTED IMAGEOS?! LMFAO.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "C16",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/KYU/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is the archive's model summary, approved by Raven as written; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}

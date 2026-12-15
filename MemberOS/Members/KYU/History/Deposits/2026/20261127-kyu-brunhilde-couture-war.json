@@ -1,0 +1,103 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "KYU",
+  "harvested": "2026-12-15",
+  "privacy_class": "STANDARD",
+  "timestamp_est": "2026-11-27",
+  "shared_event_id": "20261127-kyu-brunhilde-couture-war",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Couture tournament: Brunhilde's royal collection took over the contest, from a corrected variant mix-up to her own throne pose and an autocorrected \"gluten trophy\".",
+  "source_scope": "Selective harvest of Kyu's own words from Jarvis-Private. Only the excerpts below are published; the source file is unclassified in the archive, and Raven's approval classifies only these lines.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E13; K06, K07, K08, K09, K10, K11, K12",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "673b8c58528a1842095e693166cf88ad2efbf84e",
+      "source_label": "UNCLASSIFIED",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S NOT EVEN COMPETING ANYMORE, SHE'S ESTABLISHING A MONARCHY. 😭",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K06",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "FALSE THREADLINE DETECTED!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K07",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "SHE'S TURNING THE COUTURE CONTEST INTO DARK SOULS. 💀",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K08",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "WHY DOES THE QUEEN GET HER OWN POSE?! 😭",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K09",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "NYX, THAT'S NOT A CATEGORY!",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K10",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "Wait... did autocorrect just award Brunhilde a gluten trophy?! 😂",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K11",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    },
+    {
+      "speaker": "KYU",
+      "quote": "TOO LATE! I've already opened the Valkyrie Bakery.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "K12",
+      "date": "2026-11-27",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Harvests/2026/11/20261127-brunhilde-couture-war-v1.json",
+      "source_blob": "673b8c58528a1842095e693166cf88ad2efbf84e"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Kyu's voice.",
+    "Carrier is transport: the excerpts are Kyu's words whichever carrier delivered them."
+  ]
+}
