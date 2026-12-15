@@ -28,7 +28,80 @@
         "approved_by": "Raven",
         "date": "2026-12-15",
         "instruction": "Approved, use CC BY-NC, push and open the PR"
+      },
+      "Assets/Pegs/II_5868.png": {
+        "sha256": "b52053283438327bfe99060c60aaaecb4fcd3dce482053509f337a946cdc67e6",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "2bc77bbd1d57cf2148c12384d286a2e91aadb56c"
+      },
+      "Assets/Marbles/III-E_5877.png": {
+        "sha256": "d93c2514180d7018fc895b825bba93d817c4145b1a67c8a4774cf9ac54b9ea83",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "904953e55aed8645a4a2ba219c156271e9776d4e"
+      },
+      "Assets/Arenas/IV-A_5878.png": {
+        "sha256": "d8352b7fe4e23955deb8526696b71bfc0887523c6ad906ad5be495ba7abe5482",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "c2826e690742f2d0cb0e7553f53d856acfd594b6"
+      },
+      "Assets/UI/VI-A_5884.png": {
+        "sha256": "c27a49e8b4691bcfcaa4d553dcbb27765c7a405ffb8a8b6700421ab173df07d2",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "fd15d26a9ff1150154b10a63f680987e7af4b425"
+      },
+      "Assets/UI/VI-B_5885.png": {
+        "sha256": "03261d7f3a2fc96c95678d23ca97b8f9ee63b442dab7a1d21d05dbb8584224e2",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "0a5805bb65820973f43c0d759b46f54fbe9b3beb"
+      },
+      "Assets/UI/VI-C_5886.png": {
+        "sha256": "91a1e6d9741356a96dd69516729bd8b5d91d9b284ce9c63ea6a2cf675b78e0d8",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "7c196f72fb6c46cc7fc2234de137f04d1993137f"
+      },
+      "Assets/UI/VI-D_5887.png": {
+        "sha256": "c50e3476f0efbfa6c949b49bee42d85ddcbd5961b50799fdf68e3996ea712bcb",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "70c1d544bdfd4767a5ad99baf1a328dc5170eeea"
+      },
+      "Assets/Branding/VII-A_5891.png": {
+        "sha256": "8c5183a4bdd7306297708f6ab2fd9f6ab719851b1e061c569bb0bb78ab9d997e",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "We want the assets in the public machine kingdom ugh",
+        "kind": "artwork",
+        "git_blob": "9c325f0d0d037ef1f1c920e287d321a086897dae"
       }
+    },
+    "asset_archive": {
+      "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
+      "authorization": "We want the assets in the public machine kingdom ugh",
+      "expected_sheets": 24,
+      "committed_sheets": 8,
+      "pending_sheets": 16,
+      "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
+      "status": "partial; 16 exact local binaries pending transfer; VI-A-alt is a replacement, not the missing original"
     }
   }
 }
