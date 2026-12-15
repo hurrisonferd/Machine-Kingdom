@@ -1,0 +1,360 @@
+{
+  "schema": "pachinko-bounce.artwork-manifest.v1",
+  "source_archive": "PachinkoBounce_AssetFactory_Originals_2026-12-15.zip",
+  "source_archive_sha256": "b011a9621de096fe4b3f13cd49b632f2fd4fbd92a4fccf2768a421795754a4ad",
+  "originals": [
+    {
+      "collection": "00",
+      "source": "originals/00_kinetic_foundry_arena_concept.png",
+      "path": "Assets/UI/00_5866.png",
+      "sha256": "dae3ebd7a04b126ca204b0a0de36c2969ead6761e93ad46fc8dfbb93130707c1",
+      "git_blob": "819bb1fca1da4955a8612c58eba68ebdab0a5bf8",
+      "bytes": 2237389,
+      "width": 941,
+      "height": 1672,
+      "grid": null
+    },
+    {
+      "collection": "I",
+      "source": "originals/I_foundry_materials.png",
+      "path": "Assets/Materials/I_5867.png",
+      "sha256": "c15615d70b9f2eceac510abd2f8c5c82fe830acf799a5f64b9d0997705a6d6cc",
+      "git_blob": "d11868b9465ffd018f9a44962e369515ae1e78ba",
+      "bytes": 3122837,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "II",
+      "source": "originals/II_peg_architecture.png",
+      "path": "Assets/Pegs/II_5868.png",
+      "sha256": "b52053283438327bfe99060c60aaaecb4fcd3dce482053509f337a946cdc67e6",
+      "git_blob": "2bc77bbd1d57cf2148c12384d286a2e91aadb56c",
+      "bytes": 2418409,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "III-A",
+      "source": "originals/III-A_marble_material_genome.png",
+      "path": "Assets/Marbles/III-A_5869.png",
+      "sha256": "3f59613b2fafcbae968f09c5a7e0b28dc5bf4181ed2e07bb804b015aef78737e",
+      "git_blob": "65b8abd9d25ece506914b1d32b1f61392b8bc50c",
+      "bytes": 2691176,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        4
+      ]
+    },
+    {
+      "collection": "III-B",
+      "source": "originals/III-B_marble_primary_patterns.png",
+      "path": "Assets/Marbles/III-B_5874.png",
+      "sha256": "62c57e3b751730657fb646668742182bde8b8d6425c4e3144ceb757689c647ef",
+      "git_blob": "113b78a50f33874ef6c8241531f58c46d93d1c35",
+      "bytes": 2134566,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        4
+      ]
+    },
+    {
+      "collection": "III-C",
+      "source": "originals/III-C_marble_secondary_details.png",
+      "path": "Assets/Marbles/III-C_5875.png",
+      "sha256": "ada57f1dd0c2e8cfafd3c56186b64431dbbb1ae832b570d0aa0ea59ff272337d",
+      "git_blob": "0f6869be241ffd7149a499d133b085f3dba9deda",
+      "bytes": 2136359,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        4
+      ]
+    },
+    {
+      "collection": "III-D",
+      "source": "originals/III-D_marble_emissive_patterns.png",
+      "path": "Assets/Marbles/III-D_5876.png",
+      "sha256": "9ae76235e53925efb2d96543bef5d95eac377ba1cda316e66b49196b4836f6b0",
+      "git_blob": "265d9e899eb9421607d39bc370b54f33b77e80b4",
+      "bytes": 2246326,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        4
+      ]
+    },
+    {
+      "collection": "III-E",
+      "source": "originals/III-E_marble_phenotypes.png",
+      "path": "Assets/Marbles/III-E_5877.png",
+      "sha256": "d93c2514180d7018fc895b825bba93d817c4145b1a67c8a4774cf9ac54b9ea83",
+      "git_blob": "904953e55aed8645a4a2ba219c156271e9776d4e",
+      "bytes": 3047388,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "IV-A",
+      "source": "originals/IV-A_arena_architecture.png",
+      "path": "Assets/Arenas/IV-A_5878.png",
+      "sha256": "d8352b7fe4e23955deb8526696b71bfc0887523c6ad906ad5be495ba7abe5482",
+      "git_blob": "c2826e690742f2d0cb0e7553f53d856acfd594b6",
+      "bytes": 2451013,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "V-A",
+      "source": "originals/V-A_kinetic_particles.png",
+      "path": "Assets/FX/V-A_5879.png",
+      "sha256": "f50c5d3a8f8ae195cc0a08764d2ecf000184fa276c30d047d99ddc28db71d20d",
+      "git_blob": "aeea0817a695097083d707f4885c9410706922e6",
+      "bytes": 1901294,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "V-B",
+      "source": "originals/V-B_impact_destruction.png",
+      "path": "Assets/FX/V-B_5880.png",
+      "sha256": "3482461835d82733c057fedf7f10fee6002f49af18b8d2db17fa6808e3d422ea",
+      "git_blob": "3b05ffb50f0aa11b54ceaf0f4f66e46547d60fa2",
+      "bytes": 1422769,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "V-C",
+      "source": "originals/V-C_kinetic_trails.png",
+      "path": "Assets/FX/V-C_5881.png",
+      "sha256": "e5ad4ffd8afe8bb2b88191f188d5f2b0d4280bda4dab1d786c17143741e82e65",
+      "git_blob": "020fca5803b3086b7903892a3d444d7ac1ce3439",
+      "bytes": 1380366,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        4
+      ]
+    },
+    {
+      "collection": "V-D",
+      "source": "originals/V-D_shield_ricochets.png",
+      "path": "Assets/FX/V-D_5882.png",
+      "sha256": "c15fc3169ec43e6b1f69fd701d2d5aa6eeb0147fb8b81495d71d29efeebcc3db",
+      "git_blob": "6aee4f1f3e87379426a8f569d08a8f618e649914",
+      "bytes": 1190100,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "V-E",
+      "source": "originals/V-E_loot_fever.png",
+      "path": "Assets/FX/V-E_5883.png",
+      "sha256": "34517ca51c4c25016ddbaf925f0d37b383df59d32bfd738613e5808a06f148f8",
+      "git_blob": "b0b2f4bcd488bbf441deaa3c6a5254ca13921623",
+      "bytes": 1658103,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "VI-A",
+      "source": "originals/VI-A_interface_architecture.png",
+      "path": "Assets/UI/VI-A_5884.png",
+      "sha256": "c27a49e8b4691bcfcaa4d553dcbb27765c7a405ffb8a8b6700421ab173df07d2",
+      "git_blob": "fd15d26a9ff1150154b10a63f680987e7af4b425",
+      "bytes": 1462653,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "VI-A-alt",
+      "source": "originals/VI-A-alt_interface_architecture_alternate.png",
+      "path": "Assets/UI/VI-A-alt_original.png",
+      "sha256": "13c71aeb6a7fc6002d7ff1c6bcc796af2321254596a71ea13efeea6b5f784339",
+      "git_blob": "44136951697634d272e75cf2b35c2ed41dc5cbc0",
+      "bytes": 2073526,
+      "width": 1536,
+      "height": 1024,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "VI-B",
+      "source": "originals/VI-B_rarity_frames.png",
+      "path": "Assets/UI/VI-B_5885.png",
+      "sha256": "03261d7f3a2fc96c95678d23ca97b8f9ee63b442dab7a1d21d05dbb8584224e2",
+      "git_blob": "0a5805bb65820973f43c0d759b46f54fbe9b3beb",
+      "bytes": 2533164,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "VI-C",
+      "source": "originals/VI-C_gameplay_icons.png",
+      "path": "Assets/UI/VI-C_5886.png",
+      "sha256": "91a1e6d9741356a96dd69516729bd8b5d91d9b284ce9c63ea6a2cf675b78e0d8",
+      "git_blob": "7c196f72fb6c46cc7fc2234de137f04d1993137f",
+      "bytes": 1891144,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        5,
+        5
+      ]
+    },
+    {
+      "collection": "VI-D",
+      "source": "originals/VI-D_button_states.png",
+      "path": "Assets/UI/VI-D_5887.png",
+      "sha256": "c50e3476f0efbfa6c949b49bee42d85ddcbd5961b50799fdf68e3996ea712bcb",
+      "git_blob": "70c1d544bdfd4767a5ad99baf1a328dc5170eeea",
+      "bytes": 1302318,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "collection": "VI-E",
+      "source": "originals/VI-E_menu_environments.png",
+      "path": "Assets/UI/VI-E_5890.png",
+      "sha256": "f8a9d71e4e5538e9825691509b9630b32fd3cdd9cc2a3eae88c88c1aa2f906a2",
+      "git_blob": "e5452375feb4d722572cce1f8cf8c5cfc69efce6",
+      "bytes": 2693903,
+      "width": 1024,
+      "height": 1536,
+      "grid": [
+        2,
+        2
+      ]
+    },
+    {
+      "collection": "VII-A",
+      "source": "originals/VII-A_logo_exploration.png",
+      "path": "Assets/Branding/VII-A_5891.png",
+      "sha256": "8c5183a4bdd7306297708f6ab2fd9f6ab719851b1e061c569bb0bb78ab9d997e",
+      "git_blob": "9c325f0d0d037ef1f1c920e287d321a086897dae",
+      "bytes": 2689577,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        2,
+        2
+      ]
+    },
+    {
+      "collection": "VII-B",
+      "source": "originals/VII-B_application_icons.png",
+      "path": "Assets/Branding/VII-B_5892.png",
+      "sha256": "1ea0bb6b9ea4488527cfc953b464b3ed2df43b90ffd6ef25e1500b8e34f96329",
+      "git_blob": "a90f355df23a90d74f520505e35855aa2d13c778",
+      "bytes": 3043769,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ]
+    },
+    {
+      "collection": "VII-D",
+      "source": "originals/VII-D_splash_loading.png",
+      "path": "Assets/Branding/VII-D_5900.png",
+      "sha256": "b3917ce3d8f0f31600795fab91b11f20f162890e0003cd90ded5c39c62d11d89",
+      "git_blob": "e86bf6d951be28e8787bde07462f7a343b961ee5",
+      "bytes": 2879769,
+      "width": 1024,
+      "height": 1536,
+      "grid": [
+        2,
+        2
+      ]
+    }
+  ],
+  "pending_originals": [
+    {
+      "collection": "VII-C",
+      "source": "originals/VII-C_arena_worlds.png",
+      "path": "Assets/Arenas/VII-C_5893.png",
+      "sha256": "a8338006247b944d763d892e27fbca645f0bb47c3b6a00a7d4aa11d16f5ac54c",
+      "git_blob": "de60c7d50206c785085bbad052b1eeaa2f337d8d",
+      "bytes": 3891272,
+      "width": 1254,
+      "height": 1254,
+      "grid": [
+        3,
+        3
+      ],
+      "pending_original": true,
+      "current_copy": "Assets/Arenas/arena-themes_5893.webp",
+      "current_copy_sha256": "8a87a172635724ddd50038b43b8682a2b34240f60d3f8a018171498f7802f482"
+    }
+  ],
+  "variants": [
+    {
+      "path": "Assets/Variants/III-A_5869-replacement.png",
+      "old_path": "Assets/Marbles/III-A_5869-replacement.png",
+      "sha256": "4928966e5be227c4cc234bb1dfdbd36152d4872b1776f53827901f12aa8ddbac",
+      "git_blob": "22f5f8a40b05ebbf9067866b2a88e273d6124cb9"
+    },
+    {
+      "path": "Assets/Variants/VI-A-alt_replacement.png",
+      "old_path": "Assets/UI/VI-A-alt_replacement.png",
+      "sha256": "7a551c9cea69530d85e41a70f7193efb794f0d15de0f1ec55379b22dcacf5bf6",
+      "git_blob": "960a7c13afe2848e6ebaad770da896bdd665a444"
+    }
+  ],
+  "license": "Existing artwork terms unchanged; no additional license granted."
+}
