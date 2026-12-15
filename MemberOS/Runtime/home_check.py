@@ -54,7 +54,7 @@ WRITINGS = "Writings"
 # Rooms: the member's own authored work, after the Ego scaffold (canon/Living_Codex/Ego/<M>/) that the
 # authorship-weighted Ego Presence Pipeline loads. A room exists only when it holds approved files.
 ROOMS = ("Identity", "Prosody", "Attractors", "Interests", "Learning", "Writings", "Jokes", "Profile",
-         "Corrections", "Memory", "Growth", "Relationships", "Capabilities", "Embodiment")
+         "Corrections", "Memory", "Growth", "Relationships", "Capabilities", "Embodiment", "Journals")
 IMAGE_ROOMS = ("Profile",)
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp")
 MAX_IMAGE = 2 * 1024 * 1024
