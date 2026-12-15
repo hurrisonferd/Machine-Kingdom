@@ -58,7 +58,7 @@ HOLDS = Path("RavenOS/SystemsOS/Core/MemberContinuityOS/PUBLICATION-HOLDS.json")
 EGO_TREES = (Path("canon/Living_Codex/Ego"), Path("RavenOS/SystemsOS/Core/EgoOS/ISOs"))
 # Folder names inside an Ego tree that map to a room. Anything else is not offered.
 EGO_ROOMS = {"profile": "Profile", "attractors": "Attractors", "interests": "Interests", "learning": "Learning",
-             "jokes": "Jokes", "writings": "Writings", "identity": "Identity", "prosody": "Prosody"}
+             "jokes": "Jokes", "writings": "Writings", "journals": "Journals", "identity": "Identity", "prosody": "Prosody"}
 # Top-level files the Ego Presence Pipeline loads as the member's own (identity, heart, pride, voice).
 EGO_NAMED = {"-IDENTITY.md": "Identity", "FIELD-HEART.md": "Identity", "PRIDE.md": "Identity",
              "-VOICE.md": "Prosody", "-REPLY-LAWS.md": "Prosody", "PROSODY.md": "Prosody"}

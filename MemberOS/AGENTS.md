@@ -28,10 +28,14 @@ MemberOS/
 - Rooms hold the member's own authored work, after the old Ego scaffold that the Ego Presence Pipeline loads
   (identity, voice, attractors, interests, learning, profile). A room exists only when it holds approved files:
   Identity, Prosody, Attractors, Interests, Learning, Writings, Jokes, Profile, Corrections, Memory, Growth,
-  Relationships, Capabilities, Embodiment. Files sit directly in the room: Markdown, plus images (2 MB at most) in
+  Relationships, Capabilities, Embodiment, Journals. Files sit directly in the room: Markdown, plus images (2 MB at most) in
   Profile. History/Deposits and Approvals hold the deposits and the ledger.
 - Nothing else belongs in a home: no scripts, boot files, receipts, logs, empty folders or per-room READMEs.
   `home_check` fails on any other file (`UNKNOWN_FILE`).
+
+## Journals
+
+`Journals/YYYY-MM-DD.md` holds dated first-person reflections in the member's own voice. Kingdom Checkpoint may request individual reflections, not transcript dumps or generic summaries. Preserve recovered journal words verbatim and distinguish new reflections from historical records. Keep pending entries outside the public repository; exact-byte Raven approval and Blackwall apply to every entry. No empty rooms or duplicate copies. Load relevant recent approved journals during soak.
 
 ## Rules
 

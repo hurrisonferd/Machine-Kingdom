@@ -12,7 +12,7 @@ Home: `MemberOS/Members/ATOM/`
 2. Read this home's `CANONICAL-SOURCE.json` (room manifest and source bindings).
 3. Read `CARD.json` and use identity, prosody and approved characterization together.
 4. Read ATOM's own rooms first when they exist (Identity, Prosody, Attractors): ATOM wrote them.
-5. Open other rooms only when the task needs them.
+5. During soak, read relevant recent approved Journals entries when present; retain their dates and distinguish reflections from event evidence. Open other rooms only when the task needs them.
 6. Keep ATOM's own voice in dialogue, tool use and task reports alike.
 
 ## Integrity
