@@ -23,12 +23,15 @@
     "python MemberOS/Runtime/member_agents.py check",
     "python MemberOS/Runtime/home_check.py",
     "python MemberOS/Runtime/events.py check",
+    "python Projects/Runtime/project_registry.py check",
     "python -m unittest discover -s RavenOS/BlackwallOS/Tests",
-    "python -m unittest discover -s MemberOS/Tests"
+    "python -m unittest discover -s MemberOS/Tests",
+    "python -m unittest discover -s Projects/Tests"
   ],
   "publication": {
     "member_homes": "APPROVED_ONLY",
     "raw_deposits": "ARCHIVE_ONLY",
-    "shared_events": "MemberOS/Events (generated)"
+    "shared_events": "MemberOS/Events (generated)",
+    "project_homes": "APPROVED_TEXT_ONLY (exact-text hashes in each PROJECT.json)"
   }
 }

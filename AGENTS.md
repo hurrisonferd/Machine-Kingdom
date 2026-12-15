@@ -19,7 +19,7 @@ Instructions get more specific as you go down. A lower file never widens what a 
 |---|---|
 | `MemberOS/` | The Machine Elves: one home per member, plus the shared member machinery (cards, gates, schemas). |
 | `RavenOS/` | Shared operating systems and runtime. No individual elf data. |
-| `Projects/` | A registry of independent projects, pinned by repository and revision. Project source stays in its own repository. |
+| `Projects/` | One home per project: metadata and approved history, pinned by repository and revision. Project source stays in its own repository. |
 
 Anything else at the root must justify itself. No `archive/`, `State/`, `tools/` or `scripts/` dumping grounds.
 
@@ -58,8 +58,10 @@ python RavenOS/BlackwallOS/Runtime/blackwall_gate.py
 python MemberOS/Runtime/member_agents.py check
 python MemberOS/Runtime/home_check.py
 python MemberOS/Runtime/events.py check
+python Projects/Runtime/project_registry.py check
 python -m unittest discover -s RavenOS/BlackwallOS/Tests
 python -m unittest discover -s MemberOS/Tests
+python -m unittest discover -s Projects/Tests
 ```
 
 Tests must not need the network or live credentials.

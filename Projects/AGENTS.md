@@ -1,9 +1,40 @@
 # AGENTS.md — Projects
 
-Follows the root `AGENTS.md`. Projects are independent: each has its own repository, and this folder only
-registers them.
+Follows the root `AGENTS.md`. Each project is independent: its source lives in its own repository. Machine Kingdom
+holds a home for it, meaning its public face and its approved history, never its internals.
 
-- `Registry.json` lists each project: repository, visibility, pinned revision, purpose, contributing members.
-- Never copy a project's source, assets or tests into this repository. Pin the revision instead.
-- A project may use shared RavenOS machinery without becoming its owner.
-- Private project repositories are listed by name and pinned revision only; their contents stay private.
+## A project home
+
+`Projects/<Id>/` starts with three files and grows only when real material needs more:
+
+| File | Holds |
+|---|---|
+| `PROJECT.json` | The one source of the project's metadata: repository, visibility, pinned revision, status, stack, publication approvals |
+| `README.md` | Introduction and navigation |
+| `HISTORY.md` | Dated, sourced history, with milestones as a section |
+
+Add `AGENTS.md`, `CONTRIBUTIONS.json` or `Milestones/` only when there is something real to put in them.
+No empty rooms, and no project numbering.
+
+`Registry.json` is generated from the manifests: run `python Projects/Runtime/project_registry.py write`, never edit it by hand.
+
+## Publication
+
+- Repository visibility and publication are separate decisions. A private project may have a public home; a public
+  repository does not make its history approved.
+- Every file in a home except `PROJECT.json` and `AGENTS.md` needs Raven's approval of its exact text, recorded in
+  `PROJECT.json` under `publication.approved_text` as the file's SHA-256, with `approved_by` and `date`. Editing an
+  approved file without new approval fails the check.
+- Publishable: name, summary, status, stack, repository name and pinned revision, and history Raven has approved.
+- Never published here: source code, assets, builds, design documents, unreleased designs or anything else from the
+  project repository that Raven has not approved for release. Pin the revision instead of copying.
+- Cite private sources as plain text (`Repository@revision:path`), not links that only Raven can open.
+
+## Credit
+
+- Raven is the director of every project.
+- An elf is credited only with a cited record of their contribution.
+- Carriers (GPT, Claude, Claude Code and others) are credited for the work they did, in a separate carrier role.
+  They are never recorded as members (Law 35).
+
+A project may use shared RavenOS machinery without becoming its owner.

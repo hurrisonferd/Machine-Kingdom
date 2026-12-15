@@ -1,0 +1,21 @@
+{
+  "schema": "machine-kingdom.project.v1",
+  "id": "PachinkoBounce",
+  "name": "Pachinko Bounce",
+  "repository": "hurrisonferd/PachinkoBounce",
+  "visibility": "private",
+  "pinned_revision": "f57bd20891e153d93f61dd8488f280f81fa3ff97",
+  "summary": "Android-first 3D marble arcade roguelite: physical marbles whose RGB colour is their genome.",
+  "status": "Merged v3 is the working source. A native Godot run, phone acceptance and the first APK are pending.",
+  "stack": {
+    "engine": "Godot 4.8",
+    "physics": "Jolt Physics",
+    "renderer": "GL Compatibility",
+    "platform": "Android"
+  },
+  "director": "RAVEN",
+  "publication": {
+    "rule": "Projects/AGENTS.md#publication",
+    "approved_text": {}
+  }
+}
