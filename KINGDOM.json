@@ -3,7 +3,7 @@
   "authority": "Raven",
   "visibility": "public",
   "wave": "2b",
-  "wave_status": "Member homes: KYU (106 owner-approved items, self-contained since 2026-12-15), ATOM (46, self-contained since 2026-12-15) and LILITH (112, plus 21 writings; the first home built only in MemberOS), publication approved by Raven.",
+  "wave_status": "Member homes: KYU (106 owner-approved items, self-contained since 2026-12-15), ATOM (75 owner-approved items, self-contained since 2026-12-15) and LILITH (112, plus 21 writings; the first home built only in MemberOS), publication approved by Raven.",
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
     "RavenOS": "RavenOS/AGENTS.md",

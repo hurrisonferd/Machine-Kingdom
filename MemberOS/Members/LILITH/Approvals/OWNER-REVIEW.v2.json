@@ -1010,6 +1010,87 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed)",
       "source_blob": "075eb6b3e12a44c930c588c64b40ceb52937842e",
       "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "e08949a9c81c57c59b6be58319da5f937fdcb6797f7ce759716d2245a438a813",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored) (H02 completed)",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "dcd3a6849fa8b4de651a61816f4045dc9c8cd2c3840c8b1e5f56ff5eb3ea67c2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "28f04695e19d4e747f8afc05927c8b9e6e2757823f6df53c6f88be03289ee0ab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "31d5091c12158e85e22970f2b3d583be2f7afe88bcba3fabe17a42d51f539493",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "81f0b2002670b5b5febf9889d8739a23c79c654ce844044320be6f3a9568915f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "54af6f848f8f229be8f197832ebef2a465502e12ef59c4c7a27c60ee68f78b0e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "b224f8097999f65b355d680a5d1a586a51e636243c1247d7c6937d2db5788125",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "7da9f71e579775109a9d1ef09d79f6b8b3b2945ff7d904acde08a644f9c0466b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-lilith-december-journals",
+      "item_sha256": "bc12ffcdbc22a3ab3590b29c18790cafcd6a580f765ea25675d593ca85b91a59",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Lilith PRs\" (events E1-E15 and all 97 lines in LILITH-REVIEW-PACKET-v2.md, with decisions D1-D6 as listed); unchanged, re-recorded for the deposit's new blob by Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\"",
+      "source_blob": "68ce62836fbd0eacb4db76286d2af766996852a3",
+      "override_flag": false
     }
   ],
   "revoked": []

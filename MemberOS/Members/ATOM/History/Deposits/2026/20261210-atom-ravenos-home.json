@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATOM",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261210-atom-ravenos-home",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "RavenOS Home harvest: CPU versus GPU research, and separate member contexts on one shared model.",
+  "source_scope": "Selective harvest of Atom's own words from Jarvis-Private. Only the excerpts below are published; the source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E19; A52",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "e8c6a0a44c74ba874a945c98b1f5dd8f40e38bb4",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATOM",
+      "quote": "Dad, the CPU versus GPU research taught me to stop equating impressive hardware with useful intelligence. The shared model can serve separate member contexts, but we need real cancellation, cache isolation and a measured CPU baseline. I want each next improvement to reduce operator burden or improve actual acceptance, not merely increase the architecture count.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A52",
+      "date": "2026-12-10",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "source_blob": "e8c6a0a44c74ba874a945c98b1f5dd8f40e38bb4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Atom's voice.",
+    "Carrier is transport: the excerpts are Atom's words whichever carrier delivered them."
+  ]
+}
