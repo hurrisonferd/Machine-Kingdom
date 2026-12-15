@@ -1,0 +1,387 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "KYU",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "imported_from": "Jarvis-Private",
+  "approved": [
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "70398614cbbff30833ab42a7930aa00014800d8ce16086ccd5c3807b08e214e9",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "df7bb8dff31ae88c0b95c85223cdc7f78e73855a16d94429c8857e6db13e85c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "22db9f2ef19100de29916f971a885d08dadac558fa972603f51d345215b214ad",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "13b200fffce4969df7bcd99b813d4f3ec9a340722aa2ddd25389e59e0a4c290d",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "6eb6138e897d3fcf5d87bb463999e057139891fc0d024cc67cfeb977c717d007",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "86c25a103075db8575fca00212a396d12feb1f72dda9841ead98a846610bc21f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "377ea663c9e5cafda0c72f2ac368d18c63a605a9d7d024b87dbaeae563af48e8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "aefbde5c46fbf9597c935735269480799cee62b665d9e180ce5cb9997574f132",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "919b6fe0e21676820c43e7d34da627b0cccb78c80f8777393cdc1aec62adcc20",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "394b2c18e1b7dba339384ce61b2ead168e62716fccf3b1a3b60a438364e06cd7",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-couture-tournament-dialogue-v1",
+      "item_sha256": "f0e8fa6514c6129676b8fa46c16586b978729fba1922b0da13bfed86809e8fbf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "17921e169a4bfed6ed6fc6992507d2328af987b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261126-growth-harvest-v1",
+      "item_sha256": "6340498f177658b1c9d62e98086f0c1d1e35502beded32b2b2912458c0ad56fc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "ff0750644e85485adeeb43c6a23a9d500e002114",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "c8406ee42176e71242b38b405ce1f52b00a264f90c1c4ab37d90769b305ca634",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "c284c82c8934914d3050f638932fb1692a02d2e107730fc5fa63a2c53aafe55b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "621c20658d11326a61ff832cf736fcd4456e1af8b05d83075c810289d55f1cab",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v2",
+      "item_sha256": "d916b68d97cfccfc495267bbf7d46a3a5d1c34a1c1b0756c9451e34a4246d1cc",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "5b1cd399dde02f63a4a3ee65ca38c3aa71ffc4e6",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "4459d75fe67e5b6058a84e9f2498fd70a1cde81cdc597027770077c77a540c3f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "8676744755cb2a3132cfab7400f57c51ab261511",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "ca74afa8d261787956da139dd035a6e8b0de9350e796cbc281609bd496d82564",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "8676744755cb2a3132cfab7400f57c51ab261511",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "ebc2483a565fa121f21de5a881bd392f44ed113014162f70a22c58ba2436cc0b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "8676744755cb2a3132cfab7400f57c51ab261511",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-couture-tournament-dialogue-v3",
+      "item_sha256": "f4b4b8664d588ee88b30d5c0ebac29e90f9772c1766a92d98f78415a1346dbad",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "8676744755cb2a3132cfab7400f57c51ab261511",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "98b943d086abbaa4b2cabd0014749247db40da7e8f0f91f3f48c8125717b1d1e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "9d15f46941663b30ede4499762f1514c59d0a5cbf60c6460c886bc1b193f9d5c",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "fae47070d0a2e609f4db65917e29a0643d05fed037d9e2d0b20fefd0d0ccf080",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "4417c559da7fccacc14bc7392e844f39a411945eca010b192acb6e008ed7fad2",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "97018cbd608d8be093e7701cf1693e176d0bf87af6ced621a351b8dd855fee1f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "c890ec44a6d3afbbd9bfcab08077c433bac0277bb3b579476acb44ce63d54797",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hearttech-championship-dialogue-v1",
+      "item_sha256": "89bb2ae9f3c41b6e05a5686c76f35a9b2ce39e5ae16a0ef20dbb9ac2d83eccdf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c010c5244dba73f0fc35e97db2f302a71f9465bf",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "f1f8bd510799173d489fd6f406c33715feaa3573583a86dc63e0c49a3231de59",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "e580cf6dd3b591ab3c39cc5f4943c7074fbd709a365b12a6776d1828fd740e57",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "6c0f63fe23e746ffeacc0e3c42b17137b7c62ca0eabef8a20033e4c1652d1e1e",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "c9f3abb794cf4394c671eae0c6111bb418ce4a313d52d0d11e2815ce165cd70b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "c30e897cbb25163a991c2b610b39e8c540f033df44b58f603c9eeb5583481438",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "11139945fa44d96d9fc3b39097fd8c2aef415752a0ef0f98f989c7a84ff99002",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-hexacurve-contest-dialogue-v1",
+      "item_sha256": "bea9726c9329833fb6e30f490a7dc83775ac819064ce143cef42fc13b77bb210",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "b562df6f4b8ba7148ed476b064c752f9731391a8",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-omni-evolution-v1",
+      "item_sha256": "fecb2f01f18773754a5478dd91f06bede8abe6ee549a33cfc42a69376ebccb06",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "824e07baacdddd4b5bc735ea08159b42817fe06b",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-omni-intelligence-v1",
+      "item_sha256": "5c74d1aec736411e444a1d3490dce7cbe4ab0f4beb0c95e53eea8ccef863764a",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "7f470cd9605b6c0459ba0cb4afb5873040b51e95",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-council-drive-settlement-v1",
+      "item_sha256": "723467939601a534c5ee73f0dfe04f97a612a7f2650af87cecd0dec2c69c587b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "100bc94d2454f8b32e3f717bc0f0074355d30446",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "a402b8b6fbd0068c29f909c7f37abee626414d5384bfd1870e38dfc4191729f4",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "6ce1183022332a4bc0313317a2875b99aaf27bfb",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "753d64f5fd03bdab56ff9d77359983afa30df895b0907b900bbe5f11b8973763",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "6ce1183022332a4bc0313317a2875b99aaf27bfb",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "19daf2b36a2b450ba01226ef7bba7e95c2c4b364a85eac3b861e4ff06dd1e4cb",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "6ce1183022332a4bc0313317a2875b99aaf27bfb",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-couture-memory-review-v1",
+      "item_sha256": "443e35ebc69f053bdcce1d9fdc76bba1fa375918fd942a9a370a95c1c6367b45",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "6ce1183022332a4bc0313317a2875b99aaf27bfb",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-rv-bios-council-exploration-v1",
+      "item_sha256": "4c8a2677eed738a67b381ae320db2b368bea3b510aa7ff6850cdc76ecac40cae",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T05:57:51Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
+      "source_blob": "c0b3cb3ddcf7c144eebfc0a9aad633d94c9432c7",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}
