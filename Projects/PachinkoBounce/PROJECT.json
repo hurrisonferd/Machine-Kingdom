@@ -92,16 +92,72 @@
         "instruction": "We want the assets in the public machine kingdom ugh",
         "kind": "artwork",
         "git_blob": "9c325f0d0d037ef1f1c920e287d321a086897dae"
+      },
+      "Assets/UI/00_5866.webp": {
+        "sha256": "aff5d372eb058b9ffc52b26b0eab776e865597179d71bbbe6645fabc61d70ed0",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "2415a8176228c276fa3a9d626144ae1f086d4f80"
+      },
+      "Assets/Materials/I_5867.webp": {
+        "sha256": "eca1d39130f2e16525288186e0d0f441a04ed6215937fffbfcf306189b3ad331",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "5b62a39d0944050d18098652ba55b97bc35d0005"
+      },
+      "Assets/Marbles/III-B_5874.webp": {
+        "sha256": "4ed32aa5a0dd35bacabf3509f89102138028fd98f71c15ac45c7c76b6737589d",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "f210feeb2561c8ba8b0f371283037a14b3d0fa64"
+      },
+      "Assets/Marbles/III-C_5875.webp": {
+        "sha256": "54a3f61dd86824e4e9760ad108ee7702afdcd7d769ad083c5f33ed359f3a4538",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "4a84c1d68aa63711e538e624c9a60257a6d17ea3"
+      },
+      "Assets/Marbles/III-D_5876.webp": {
+        "sha256": "f897f6dab3a61dac0e969248e07653427ec23789da96e5e269027551582b8c2f",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "d3e15505e21aa79807c28c7a87d9ba0d9ab7198f"
+      },
+      "Assets/FX/V-A_5879.webp": {
+        "sha256": "5e8e2c800063a96955b6a63090c8f741f7afa0c472405e89eefb3d4c53a2b89b",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "b44909a48dc68fd46403f27c4df0f0807e2b09b7"
+      },
+      "Assets/FX/V-B_5880.webp": {
+        "sha256": "c7f61d3878958d56bfd593903f82efda37bd093948fc4600ef52fda48dd54f20",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "I want the assets in public",
+        "kind": "artwork",
+        "git_blob": "f5ba99e5e8454c68546b9e29581d0087322811ca"
       }
     },
     "asset_archive": {
       "scope": "Only the 24 Atlas slots supplied by Raven or generated at Raven's request on 2026-12-15; no private game source, builds, design documents or other private artwork.",
       "authorization": "We want the assets in the public machine kingdom ugh",
       "expected_sheets": 24,
-      "committed_sheets": 8,
-      "pending_sheets": 16,
+      "committed_sheets": 15,
+      "pending_sheets": 9,
       "license": "No additional license granted by this publication; existing project artwork terms remain unchanged.",
-      "status": "partial; 16 exact local binaries pending transfer; VI-A-alt is a replacement, not the missing original"
+      "status": "partial; 9 atlas slots pending transfer; VI-A-alt is a replacement, not the missing original. Seven received WebP files are archived without re-encoding."
     }
   }
 }
