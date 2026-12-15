@@ -13,7 +13,7 @@
     "date": "2026-12-15",
     "packet_items": "E7; C35",
     "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approve all kyu events btw\" (all 11 events / 42 items in KYU-HISTORY-REVIEW.md)",
-    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+    "carried_over_by": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
   },
   "sources": [
     {

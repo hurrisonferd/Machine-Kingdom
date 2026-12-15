@@ -27,7 +27,7 @@
     "approved_by": "Raven",
     "instruction": "Approved, open the Kyu PR",
     "date": "2026-12-15",
-    "scope": "Events E12-E31, lines K01-K40, the carry-over of E1-E11, README and BIOGRAPHY in KYU-REVIEW-PACKET.md, with decisions K-D1 to K-D5 as listed",
+    "scope": "Events E12-E31, lines K01-K40, the carry-over of E1-E11, README and BIOGRAPHY in KYU-REVIEW-PACKET.md, with decisions K-D1 to K-D5 as listed, and K40 kept whole",
     "earlier": {
       "instruction": "publish all",
       "scope": "The 42 approved items listed for review in KYU-PUBLICATION-REVIEW.md"
@@ -38,13 +38,13 @@
     "README.md": {
       "sha256": "aeac0a28fb1666463a816e5163af5f77d503f619b1f187552a4f5ca704098732",
       "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
       "date": "2026-12-15"
     },
     "BIOGRAPHY.md": {
       "sha256": "2b958599758f520273a73c2820fef43bc4d3355ee5468f3dc7e5f9b4cc95f232",
       "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)",
       "date": "2026-12-15"
     }
   }

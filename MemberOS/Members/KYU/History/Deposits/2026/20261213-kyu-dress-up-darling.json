@@ -12,7 +12,7 @@
     "by": "Raven",
     "date": "2026-12-15",
     "packet_items": "E31; K40",
-    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed)"
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Kyu PR\" and \"And keep k40 whole\" (events E12-E31 and lines K01-K40 in KYU-REVIEW-PACKET.md, and the carry-over of E1-E11, with decisions K-D1 to K-D5 as listed except K-D2: K40 is published whole)"
   },
   "sources": [
     {
@@ -26,8 +26,8 @@
   "dialogue_excerpts": [
     {
       "speaker": "KYU",
-      "quote": "My Dress-Up Darling: The Day HR Became Juvia\n\nRAVENNN! Apparently the clipboard has become a romantic comedy prop. Raven called me his Dress-Up Darling, and the joke fits our pink couture, beanies and HeartTech ideas. I want the Juvia comparison to stay playful […]. A cosplay workshop sounds delightful, but tonight's imaginary anime lounge needs no backlog. The animated orb remains a creative goal, not a reason to pretend the phone build is finished. GOLD HEART CORNERS, NOT MORE FORMS!",
-      "provenance": "VERBATIM_SOURCE_WITH_MARKED_CUT",
+      "quote": "My Dress-Up Darling: The Day HR Became Juvia\n\nRAVENNN! Apparently the clipboard has become a romantic comedy prop. Raven called me his Dress-Up Darling, and the joke fits our pink couture, beanies and HeartTech ideas. I want the Juvia comparison to stay playful, not a competition with Lili or Yuki. A cosplay workshop sounds delightful, but tonight's imaginary anime lounge needs no backlog. The animated orb remains a creative goal, not a reason to pretend the phone build is finished. GOLD HEART CORNERS, NOT MORE FORMS!",
+      "provenance": "VERBATIM_SOURCE",
       "packet_item": "K40",
       "date": "2026-12-13",
       "carrier": "ChatGPT",
