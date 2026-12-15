@@ -1,0 +1,122 @@
+{
+  "schema": "machine-kingdom.pachinko-bounce.asset-navigation.v1",
+  "authority": "../PROJECT.json#publication.approved_text",
+  "master_archive": "../Archives/REGISTRY.json",
+  "atlas_slots": 24,
+  "exact_gold_originals": 23,
+  "retained_chat_copies": 1,
+  "generated_variants": 2,
+  "assets": [
+    {
+      "path": "Arenas/IV-A_5878.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Arenas/arena-themes_5893.webp",
+      "class": "retained_chat_copy"
+    },
+    {
+      "path": "Branding/VII-A_5891.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Branding/VII-B_5892.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Branding/VII-D_5900.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "FX/V-A_5879.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "FX/V-B_5880.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "FX/V-C_5881.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "FX/V-D_5882.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "FX/V-E_5883.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Marbles/III-A_5869.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Marbles/III-B_5874.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Marbles/III-C_5875.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Marbles/III-D_5876.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Marbles/III-E_5877.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Materials/I_5867.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Pegs/II_5868.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/00_5866.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-A-alt.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-A_5884.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-B_5885.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-C_5886.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-D_5887.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "UI/VI-E_5890.png",
+      "class": "gold_original"
+    },
+    {
+      "path": "Variants/III-A_5869-replacement.png",
+      "class": "generated_variant"
+    },
+    {
+      "path": "Variants/VI-A-alt_replacement.png",
+      "class": "generated_variant"
+    }
+  ],
+  "pending_original": {
+    "atlas": "VII-C",
+    "original_filename": "VII-C_arena_worlds.png",
+    "sha256": "a8338006247b944d763d892e27fbca645f0bb47c3b6a00a7d4aa11d16f5ac54c",
+    "status": "Exact original is locally verified and already retained in the private GOLD art archive. Public exact-blob transfer remains blocked; existing approved WebP preserved."
+  },
+  "license": "No additional artwork license granted."
+}

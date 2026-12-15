@@ -9,9 +9,13 @@ across 16.7 million combinations.
 | Engine | Godot 4.8, Jolt Physics, GL Compatibility renderer |
 | Platform | Android (phone first) |
 | Working source | Merged v3, pinned at `f57bd20` in the project's own repository |
-| Repository | Private. Source, art and design documents stay there |
+| Repository | Private game source and design documents; approved art archive is public |
 | Next | Phone acceptance tests, then the first installable APK |
 
 **[HISTORY.md](HISTORY.md)** tells how the game got here, with dates and who built what.
 
-This home holds only metadata and approved history. See [`../AGENTS.md`](../AGENTS.md) for what may be published.
+**[Assets/MANIFEST.json](Assets/MANIFEST.json)** indexes the public original artwork and regenerated variants.
+
+**[Archives/README.md](Archives/README.md)** documents the private archive coordinates, verified hashes and remaining transport holds.
+
+This home contains approved artwork, metadata and history. Game source and builds remain in the private project repository. See [`../AGENTS.md`](../AGENTS.md) for publication scope.

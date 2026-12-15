@@ -1,0 +1,51 @@
+{
+  "schema": "machine-kingdom.pachinko-bounce.archive-navigation.v1",
+  "owner": "hurrisonferd/PachinkoBounce",
+  "visibility": "private",
+  "observed_private_main": "97369710fe582685b68d7126c210ad50d560da2a",
+  "archives": [
+    {
+      "filename": "PachinkoBounce_AssetFactory_Originals_2026-12-15.zip",
+      "size_bytes": 54521149,
+      "sha256": "b011a9621de096fe4b3f13cd49b632f2fd4fbd92a4fccf2768a421795754a4ad",
+      "git_blob": "b4ebc4f4d4f295d0afeee3f37fefebcb1f90dca9",
+      "role": "Immutable master artwork",
+      "planned_path": "GOLD/archives/PachinkoBounce_AssetFactory_Originals_2026-12-15.zip",
+      "status": "Verified source ZIP retained privately; Git archive transport HOLD"
+    },
+    {
+      "filename": "PachinkoBounce_OMNI_AssetIntegration_Candidate.zip",
+      "size_bytes": 32661598,
+      "sha256": "3ee9a27594682566b6aa52bddd5189a53e6d48aef78dfb31afb3bfbc87e06223",
+      "git_blob": "715300c722360c4ae409dbac8b105e329659ce38",
+      "role": "Historical visual integration and extraction tooling",
+      "planned_path": "GOLD/archives/PachinkoBounce_OMNI_AssetIntegration_Candidate.zip",
+      "status": "Verified source ZIP retained privately; Git archive transport HOLD"
+    },
+    {
+      "filename": "PachinkoBounce-merged-visual-plus-rebalance-v3.zip",
+      "size_bytes": 26894478,
+      "sha256": "40c636ebe8a16be850de9303bdf59d4b36b8b74a966da953ece713d5c0816ef3",
+      "git_blob": "9f9a9e79154f401329495182332ff56e8176b7be",
+      "role": "Merged working source archive",
+      "path": "GOLD/builds/PachinkoBounce-merged-visual-plus-rebalance-v3.zip",
+      "status": "Exact Git blob verified on private main"
+    },
+    {
+      "filename": "PachinkoBounce-phone-source-clean.zip",
+      "size_bytes": 59958,
+      "sha256": "bbb7b5b8412bfc3d3200b301ce45d728555116d9d91788d77b5181f557af21c6",
+      "git_blob": "c8adfb34c4a23a1e56174cf0da91d772908bb445",
+      "role": "Immutable clean phone baseline",
+      "path": "GOLD/builds/PachinkoBounce-phone-source-clean.zip",
+      "status": "Exact Git blob verified on private main"
+    }
+  ],
+  "engineering_recovery": {
+    "path": "AssetFactory/",
+    "candidate_revision": "9a14f434eabdc67477e006cee3e3fe9945980164",
+    "private_pr": 5,
+    "status": "Unmerged; exact registry, extractor, verifier, handoff, QA, patch and checksum list recovered. Native execution HOLD."
+  },
+  "public_policy": "Metadata and approved artwork only; private archive bytes, runtime source and design documents are not published here."
+}

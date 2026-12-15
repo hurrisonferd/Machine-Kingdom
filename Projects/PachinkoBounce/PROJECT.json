@@ -18,10 +18,12 @@
     "rule": "Projects/AGENTS.md#publication",
     "approved_text": {
       "README.md": {
-        "sha256": "06d1311101425f9ade19007f3dfc429b54ab6a6617e5a023a55aa6c25de382d9",
+        "sha256": "68ae243cb1e4a1f7c4fd5cf6e636634853486482b097f5a6a54dabc328e33d4c",
         "approved_by": "Raven",
         "date": "2026-12-15",
-        "instruction": "Approved, use CC BY-NC, push and open the PR"
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "5d4d61da4e2cb1579f08ed00dc783af7e661eb78"
       },
       "HISTORY.md": {
         "sha256": "125e97c4f5e8fadb78c6197c7a379b6dfd6b228a36443c8d556e917fd76d8e98",
@@ -253,6 +255,30 @@
         "kind": "artwork",
         "git_blob": "e86bf6d951be28e8787bde07462f7a343b961ee5",
         "provenance": "Exact original PNG verified against uploaded AssetFactory GOLD ZIP; prior chat copies remain in Git history."
+      },
+      "Assets/MANIFEST.json": {
+        "sha256": "3a3e54d7dc87a89374a5b15415bc5d89883d91cbd79415f52a52e8141787c3c4",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "2991efe23ac8714b02b8db254b9f473c5232b61b"
+      },
+      "Archives/REGISTRY.json": {
+        "sha256": "54dad92c439e36937e551d4cffea6be3b8d41f02ca1b66c9aadf1d1393f4b3ea",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "c9fd63b58b14d7543dcac5870fc1bc40c2657e2a"
+      },
+      "Archives/README.md": {
+        "sha256": "17fe79fea4f6600c0b60a697a69df7b953c527f5d339f169b1e649722f51eec7",
+        "approved_by": "Raven",
+        "date": "2026-12-15",
+        "instruction": "Execute the proposed Pachinko Bounce archive convergence; create public archive navigation.",
+        "kind": "navigation",
+        "git_blob": "47db12edc1902d815879f43cfdad5313c26a62d8"
       }
     },
     "asset_archive": {
