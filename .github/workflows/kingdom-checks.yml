@@ -20,6 +20,8 @@ jobs:
         run: python RavenOS/BlackwallOS/Runtime/blackwall_gate.py
       - name: Member AGENTS.md match template
         run: python MemberOS/Runtime/member_agents.py check
+      - name: Member homes (approved rows only, no carrier text)
+        run: python MemberOS/Runtime/home_check.py
       - name: Tests
         run: |
           python -m unittest discover -s RavenOS/BlackwallOS/Tests -v

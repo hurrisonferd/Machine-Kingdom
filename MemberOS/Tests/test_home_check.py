@@ -1,0 +1,73 @@
+"""Home check and alias registry. Run: python -m unittest discover -s MemberOS/Tests"""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve()
+sys.path.insert(0, str(HERE.parents[1] / "Runtime"))
+import carrier_isolation as ci  # noqa: E402
+import home_check as hc  # noqa: E402
+import members  # noqa: E402
+
+WHO = dict(recorded_by="CLAUDE_CODE", instruction="test instruction")
+
+
+class Aliases(unittest.TestCase):
+    def test_aliases_resolve_to_one_home(self):
+        self.assertEqual(members.canonical_member("Lili"), "LILITH")
+        self.assertEqual(members.canonical_member("Jörmungandr"), "JORM")
+        self.assertEqual(members.canonical_member(" kyu "), "KYU")
+
+    def test_unsafe_names_are_rejected(self):
+        for bad in ("", "../KYU", "KY U", "kyu/x"):
+            with self.assertRaises(ValueError):
+                members.canonical_member(bad)
+
+
+class HomeCheck(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.home = self.root / "MemberOS/Members/KYU"
+        dep = self.home / ci.DEPOSITS / "2026/a.json"
+        dep.parent.mkdir(parents=True)
+        dep.write_text(json.dumps({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD",
+                                   "summary": "Trophy night.",
+                                   "dialogue_excerpts": [{"speaker": "KYU", "quote": "Another trophy?!"}]}))
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def card(self):
+        return json.loads((self.home / "CARD.json").read_text())
+
+    def test_approved_card_is_clean(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        self.assertEqual(hc.check(self.root), [])
+
+    def test_card_rows_without_approval_fail(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        ci.revoke(self.root, "KYU", events=["ev-1"], **WHO)     # card not rebuilt
+        self.assertEqual({f["rule"] for f in hc.check(self.root)}, {"UNAPPROVED_ROW"})
+
+    def test_hand_added_card_row_fails(self):
+        ci.approve(self.root, "KYU", events=["ev-1"], **WHO)
+        ci.write_card(self.root, "KYU", ci.compile_section(self.root, "KYU"))
+        data = self.card()
+        text = "A line nobody approved."
+        data[ci.SECTION]["dialogue"].append({"event": "ev-1", "text": text, "source_blob": "0" * 40,
+                                             "item_sha256": ci.digest("DIALOGUE\0ev-1\0" + text)})
+        (self.home / "CARD.json").write_text(json.dumps(data))
+        self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_ROW"])
+
+    def test_carrier_text_in_front_door_fails(self):
+        (self.home / "README.md").write_text("# KYU\n\nHi! As an AI, I don't have feelings.\nBunny out. 🐇\n")
+        self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "CARRIER_TEXT", "line": 3}])
+
+
+if __name__ == "__main__":
+    unittest.main()
