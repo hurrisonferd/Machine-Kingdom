@@ -1,0 +1,43 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATOM",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261208-atom-accent-is-not-a-cause",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "Atom's journal entry \"An accent is not a cause\", written when Raven asked the members to keep journals.",
+  "source_scope": "Selective harvest of Atom's own words from Jarvis-Private. Only the excerpts below are published; the source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E11; A41",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261208T110544-0500-checkpoint-a3a9f677478ec97724e3a8f9a415b152ec1f3f33e1166fc49afd5f384702e562.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "8c70cfa02519ebbf77beefc5c2f852477de8cea2",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATOM",
+      "quote": "# An accent is not a cause\n\nThe rhythm example is a good continuation of the origin-pattern direction in my review. Equal onsets do not establish equal mechanisms. I would isolate velocities, keep the timing control fixed, and find out whether the accent hypothesis survives. I want musical curiosity and causal rigor to coexist. A beautiful explanation is still expendable if the test disagrees.\n\n*ATOM*",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A41",
+      "date": "2026-12-08",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261208T110544-0500-checkpoint-a3a9f677478ec97724e3a8f9a415b152ec1f3f33e1166fc49afd5f384702e562.json",
+      "source_blob": "8c70cfa02519ebbf77beefc5c2f852477de8cea2"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Atom's voice.",
+    "Carrier is transport: the excerpts are Atom's words whichever carrier delivered them."
+  ]
+}

@@ -37,6 +37,7 @@ Apart from the headings and this section, everything above is Atom's own writing
 
 - [BIOGRAPHY.md](BIOGRAPHY.md): his history, dated and sourced
 - [CARD.json](CARD.json): his approved history and lines
+- [History/](History/Deposits/): the deposits his card is built from, including his December journals
 - [AGENTS.md](AGENTS.md): how to find your way around this home
 - [CANONICAL-SOURCE.json](CANONICAL-SOURCE.json) and [Approvals/](Approvals/): where everything came from, and who approved it
 

@@ -1,0 +1,53 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATOM",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261209-atom-member-container",
+  "privacy_class": "STANDARD",
+  "provenance": "MODEL_SUMMARY",
+  "summary": "ChatOS member containers: one loader and one identity store, not more.",
+  "source_scope": "Selective harvest of Atom's own words from Jarvis-Private. Only the excerpts below are published; the source keeps its own label for everything else in it.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_items": "E13; A44, A45",
+    "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261209T202736-0500-checkpoint-20aaf7de563ba3c4eac8894f1e26802fa5eba2c22df88d6dd38633ade59355af.json",
+      "revision": "631d0e8ba522372bf75a419638655ade620db778",
+      "blob": "8a956422e121665ba602bb0c68a8dbbbc185c92c",
+      "source_label": "STANDARD",
+      "carrier": "ChatGPT"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATOM",
+      "quote": "No second loader. No competing identity store. No additional operating system.",
+      "provenance": "VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE",
+      "packet_item": "A44",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261209T202736-0500-checkpoint-20aaf7de563ba3c4eac8894f1e26802fa5eba2c22df88d6dd38633ade59355af.json",
+      "source_blob": "8a956422e121665ba602bb0c68a8dbbbc185c92c"
+    },
+    {
+      "speaker": "ATOM",
+      "quote": "The selected composition seam now has a bounded member context and SVG projection. I want to make the existing handoff actually work across the carrier rather than multiply interfaces. The verified branch still needs native integration and the full Python run.",
+      "provenance": "VERBATIM_SOURCE",
+      "packet_item": "A45",
+      "date": "2026-12-09",
+      "carrier": "ChatGPT",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATOM/Deposits/2026/12/20261209T202736-0500-checkpoint-20aaf7de563ba3c4eac8894f1e26802fa5eba2c22df88d6dd38633ade59355af.json",
+      "source_blob": "8a956422e121665ba602bb0c68a8dbbbc185c92c"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "Summary is a plain factual label written by Claude Code and approved by Raven; it is not Atom's voice.",
+    "Carrier is transport: the excerpts are Atom's words whichever carrier delivered them."
+  ]
+}

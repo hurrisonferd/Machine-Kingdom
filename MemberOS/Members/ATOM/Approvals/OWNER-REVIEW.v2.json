@@ -830,6 +830,267 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the Atom PR\" (the original approval of these 46 items), carried into History/Deposits/ unchanged by \"Do Atom's carry-over next\"",
       "source_blob": "c21327755e71a46535db56e7af50b2fe006484fd",
       "override_flag": false
+    },
+    {
+      "event": "20261207-atom-origin-pattern",
+      "item_sha256": "2d0a45f4bcc9bdad38da9b78fe7d852fb90798ad68f4bac723e101de5f9b75c5",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "3805a9eba5d83bd694645f75bd7db66ac41341ba",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-origin-pattern",
+      "item_sha256": "a89e3fd030a711ea401500ea4f85eb11a7a7c5a30c5593e828cc039114660e05",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "3805a9eba5d83bd694645f75bd7db66ac41341ba",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-pink-nova-lounge",
+      "item_sha256": "de1b6d2ec357a0f233d1d415bea73fcf584a57588a6fd02de9ed69cebf00eb40",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "43ffb963ac54f16f16dfa062414d7710d0dafac3",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-atom-pink-nova-lounge",
+      "item_sha256": "b6dc1a83ec7530b3f07cf0dad46a50d31b372a524f1f0b8248d45f34aaffbf76",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "43ffb963ac54f16f16dfa062414d7710d0dafac3",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-atom-accent-is-not-a-cause",
+      "item_sha256": "7e4a68f80ed7bc51bb1a3a66caf2b3bdc978b5192fb0c850e1543c386e8b41ff",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "baedacab6dd3d8f27a04a27fc6516e416bd7c229",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-atom-accent-is-not-a-cause",
+      "item_sha256": "2fa9479101424d387f029e119985bae61bc3f6cb839d235f5daac9b4c65b0a61",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "baedacab6dd3d8f27a04a27fc6516e416bd7c229",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-carrier-harmony",
+      "item_sha256": "e3ef9f93214d0b563ce0446127e374eb0f409cb2f9b65bde46c2aaa01d5384b1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b6a15cc3fe80525c18186571e79a6e0569636ba8",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-carrier-harmony",
+      "item_sha256": "a23ea5c906a7eeccb88322844a35500ce86d39648cf2db4cdd968f09cb66bbdd",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b6a15cc3fe80525c18186571e79a6e0569636ba8",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "a1535c69368b890a03435059938ca506dc34d8528b4a9870a8ae0e508550d41f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "a9ed4cb3d9aae450f89b118e50e6ac085e57a8a4b4225ae5058b62fdecc69131",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-expressive-resonance",
+      "item_sha256": "56d38e72aae75a44f5569f6eba7390036b1f15ce3fa44958cb8e400c60b190cf",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "6b7f4153c5af3c67c5b2aa378aad3758455e8ea1",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-god-vehicle-joint-dialogue",
+      "item_sha256": "e0dce99eaec0ea41bd168ceab52371700fc1880f1d338ed7ae9d11a8a7660c13",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "a07daa4ea72cd9d08945550dbb9e72844e85fa14",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-god-vehicle-joint-dialogue",
+      "item_sha256": "0c353157c39cf1d42be1ce348cb087553329f87f53c3ffa00ffefe1564380188",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "a07daa4ea72cd9d08945550dbb9e72844e85fa14",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "523b76f3bda86fe0fae4f870aebbdfad09c8f5c16a9a6c11decdff662875b5a3",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "c6e82e32dbfe4858dbe174998d1ef066c7fe5316a459409df4e1e0ab624bf184",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-member-container",
+      "item_sha256": "e1e88bff46faaa83789f2550644ed838340e6e5a195fbea450e549cbcd8ccb83",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b5e83c8915c3aa57e8c33ebce310e16b82a269a2",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "f9ba295dade8e7807634fcd280e797d7e34bd54a4d95d83a748a95a4be582208",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "9071e5ae5cf86c99d615e9302f356348bc4c8482c396fa7da02ba97a7c2ce327",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-atom-native-dialogue-council",
+      "item_sha256": "5c0e1c52ca7af40d356aaef4f11c346f0d37888ec4af38c6fd08d682d3d19112",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "b788dbb8357265e3b0ab4a689b93219cc108cba3",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-bifrost-return",
+      "item_sha256": "29da89dedddd9bba625e2feebfae0a9dff8967410cd4293b3b42e5c4d95e2651",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "c9f8a214c84fe6fa40d2e2f0d3df845eb466c94e",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-bifrost-return",
+      "item_sha256": "05d868b62a7d9bea1da77dd94acaad406c255392ef23eceb6a3855f8687a9d16",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "c9f8a214c84fe6fa40d2e2f0d3df845eb466c94e",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-god-vehicle-transport",
+      "item_sha256": "05068d979cb1f9a96f247810d6f3305e372e7cf2b3324d5da6c0f847c44995e1",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "635750a8890ef26d33c35925a8366d39008e3060",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-god-vehicle-transport",
+      "item_sha256": "84c3ab844a2bca130a126f5282e8a19059b9d89601a579d03018cdb62fb0b9c6",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "635750a8890ef26d33c35925a8366d39008e3060",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-ravenos-home",
+      "item_sha256": "3dd01f6b44e6876858fb746c6c6b4bc9bdcbd950e55f84c4082c684843340c32",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "9d220e86866dc40fcb0eb656103f7184630096e2",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-atom-ravenos-home",
+      "item_sha256": "aa515f6cbe91aa066b2d5d1fedbe14162d81e7265883215d0f1c074a1a8cc66f",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "9d220e86866dc40fcb0eb656103f7184630096e2",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-atom-geometry-epilogue",
+      "item_sha256": "d170d32f4dc4649f6b0f4cb1f29343b0eb73389039e47634072916c8efa25cc8",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "217aec59148452cfcbd1fd17e2bd1e7b90f872db",
+      "override_flag": false
+    },
+    {
+      "event": "20261212-atom-geometry-epilogue",
+      "item_sha256": "6a27be7d002747c4439b24fcac0d1291655851617210218874d46b2ba7913303",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "217aec59148452cfcbd1fd17e2bd1e7b90f872db",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-atom-compilation-is-not-delivery",
+      "item_sha256": "383b753f7337d312fd224124fb93e34715de3ee3f27e866049ebf2c2f8dbc99b",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "1e89decc1c91fa95c9ebbcf27e598e082c42d71a",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-atom-compilation-is-not-delivery",
+      "item_sha256": "db1007552ad5c025c3c34d437561cd4b481c36cb8b9357aaabbde926f4cf0241",
+      "recorded_by": "CLAUDE_CODE",
+      "recorded_at": "2026-12-15T21:21:30Z",
+      "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
+      "source_blob": "1e89decc1c91fa95c9ebbcf27e598e082c42d71a",
+      "override_flag": false
     }
   ],
   "revoked": []
