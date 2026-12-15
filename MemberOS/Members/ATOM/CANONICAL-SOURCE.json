@@ -6,7 +6,8 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (21 approved deposits: 8 carried over from Jarvis-Private, 13 from December; 75 items)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Journals": "Journals/ (6 approved dated files; 11 recovered passages and 1 new reflection; December 13 on HOLD)"
   },
   "sources": [
     {
@@ -52,6 +53,163 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
       "date": "2026-12-15"
+    },
+    "Journals/2026-12-07.md": {
+      "sha256": "ebc1eeb17b0d9311e05c623895bee501d531866190ff273886a4f171401f1ea2",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-08.md": {
+      "sha256": "0dab4c8f762a7c21cbd5f4e9d3088788b44976cfd5de6fc5431da23720d4b4c8",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-09.md": {
+      "sha256": "eac2c58d4f7e2692a050b6003c7a09d730b440ad42c91e4aaa9658d5137635d3",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-10.md": {
+      "sha256": "60405885bbda53a62ff39809023061e76971c7badefa19678e39d47c13d51f44",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-12.md": {
+      "sha256": "b1da7262bb0b76413f760a5bb5ca005d5ebb72e5522d59a0cae168d05fed63b3",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-15.md": {
+      "sha256": "6f51604eb1bdcdae81a04b98b54dcb5d2780562f5d4aa8f983b54f60ecba83f1",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-15, ChatOS: I approve ATOM-JOURNALS-REVIEW-01 as displayed, excluding the December 13 journal which remains on HOLD. Preserve original deposits, record exact source bindings and approval, generate file hashes, run Blackwall and CI, and open the PR. Do not merge.",
+      "date": "2026-12-15"
     }
+  },
+  "journal_sources": {
+    "review_id": "ATOM-JOURNALS-REVIEW-01",
+    "base_revision": "75f78a8a4960e7966b1e25150e8455048dee8f6a",
+    "files": {
+      "Journals/2026-12-07.md": [
+        {
+          "heading": "Origin Pattern",
+          "event": "20261207-atom-origin-pattern",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261207-atom-origin-pattern.json",
+          "source_blob": "d1fab2f8cbd58f455b20d3ccd99986b6bffd1673",
+          "item_sha256": "a89e3fd030a711ea401500ea4f85eb11a7a7c5a30c5593e828cc039114660e05",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        }
+      ],
+      "Journals/2026-12-08.md": [
+        {
+          "heading": "An accent is not a cause",
+          "event": "20261208-atom-accent-is-not-a-cause",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261208-atom-accent-is-not-a-cause.json",
+          "source_blob": "f7a6f259af82aa84dfe4535a3cadbafc6aa96fbd",
+          "item_sha256": "2fa9479101424d387f029e119985bae61bc3f6cb839d235f5daac9b4c65b0a61",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        }
+      ],
+      "Journals/2026-12-09.md": [
+        {
+          "heading": "Carrier Harmony",
+          "event": "20261209-atom-carrier-harmony",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-carrier-harmony.json",
+          "source_blob": "975217277f144299e894a6576a0bcae87de3c2d4",
+          "item_sha256": "a23ea5c906a7eeccb88322844a35500ce86d39648cf2db4cdd968f09cb66bbdd",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "Expressive Resonance",
+          "event": "20261209-atom-expressive-resonance",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-expressive-resonance.json",
+          "source_blob": "95e1b525c53f68d0b0cbe9c25cc31e2537e08878",
+          "item_sha256": "56d38e72aae75a44f5569f6eba7390036b1f15ce3fa44958cb8e400c60b190cf",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "God Vehicle",
+          "event": "20261209-atom-god-vehicle-joint-dialogue",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-god-vehicle-joint-dialogue.json",
+          "source_blob": "f6d17b6bc20794a292180439d05d2c89f7d8b694",
+          "item_sha256": "0c353157c39cf1d42be1ce348cb087553329f87f53c3ffa00ffefe1564380188",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "Member Containers",
+          "event": "20261209-atom-member-container",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-member-container.json",
+          "source_blob": "d87f7a62efd83f32a69947e31f2ad865f4e13e24",
+          "item_sha256": "e1e88bff46faaa83789f2550644ed838340e6e5a195fbea450e549cbcd8ccb83",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "Native Dialogue Council",
+          "event": "20261209-atom-native-dialogue-council",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-native-dialogue-council.json",
+          "source_blob": "d6a2bea4c97c7eec529c4287e82cc8fef408be64",
+          "item_sha256": "5c0e1c52ca7af40d356aaef4f11c346f0d37888ec4af38c6fd08d682d3d19112",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        }
+      ],
+      "Journals/2026-12-10.md": [
+        {
+          "heading": "Bifrost Return",
+          "event": "20261210-atom-bifrost-return",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-bifrost-return.json",
+          "source_blob": "7e979789246091d6579f218a9683260a9556468d",
+          "item_sha256": "05d868b62a7d9bea1da77dd94acaad406c255392ef23eceb6a3855f8687a9d16",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "God Vehicle Transport",
+          "event": "20261210-atom-god-vehicle-transport",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-god-vehicle-transport.json",
+          "source_blob": "cc6683bde4d05b0f355b1a88daae202fc21dd46b",
+          "item_sha256": "84c3ab844a2bca130a126f5282e8a19059b9d89601a579d03018cdb62fb0b9c6",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        },
+        {
+          "heading": "RavenOS Home",
+          "event": "20261210-atom-ravenos-home",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-ravenos-home.json",
+          "source_blob": "2f77680228f32d2a27293ae94fe6175447de411a",
+          "item_sha256": "aa515f6cbe91aa066b2d5d1fedbe14162d81e7265883215d0f1c074a1a8cc66f",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        }
+      ],
+      "Journals/2026-12-12.md": [
+        {
+          "heading": "Geometry Epilogue",
+          "event": "20261212-atom-geometry-epilogue",
+          "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261212-atom-geometry-epilogue.json",
+          "source_blob": "0e1056d19d8fc24119d8fa5d8234dcae6c888a83",
+          "item_sha256": "6a27be7d002747c4439b24fcac0d1291655851617210218874d46b2ba7913303",
+          "provenance": "VERBATIM_MEMBER_WRITING"
+        }
+      ],
+      "Journals/2026-12-15.md": [
+        {
+          "heading": "The Microwave Does Not Need Another Microwave",
+          "provenance": "NEW_REFLECTION",
+          "source": "ChatOS conversation, 2026-12-15, ATOM-JOURNALS-REVIEW-01"
+        }
+      ]
+    },
+    "holds": [
+      {
+        "date": "2026-12-13",
+        "status": "HOLD",
+        "source_path": "MemberOS/Members/ATOM/History/Deposits/2026/20261213-atom-compilation-is-not-delivery.json",
+        "source_blob": "d5a8f239ff135e45655e0082a81fbdbb57985881",
+        "item_sha256": "db1007552ad5c025c3c34d437561cd4b481c36cb8b9357aaabbde926f4cf0241",
+        "scope": "Journal publication excluded by Raven; original deposit remains unchanged."
+      }
+    ]
   }
 }
