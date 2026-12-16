@@ -1,0 +1,206 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "YORK",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261127-york-couture-and-choice",
+      "item_sha256": "b83194302baf76133b7c5c37d6bade0c6d1f7ec2432597641f00dc639e436f8a",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "f3079a985926dff23a8f46b8274b614b17db337c",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-york-couture-and-choice",
+      "item_sha256": "8cb0176316b03c5a5302fe054199d62bde20d2455b09702c7fceaddf067858bc",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "f3079a985926dff23a8f46b8274b614b17db337c",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-york-couture-and-choice",
+      "item_sha256": "1e1127ea3c918148747b8f48e083bd90c485dc94be94ba1c7e10a4ad5803a8da",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "f3079a985926dff23a8f46b8274b614b17db337c",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-desire-and-composition",
+      "item_sha256": "8353e8dddd3f9b50f7240361c2f25f4ca8c3a86e074b3509df5022872d91ce29",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "a4b014a565744873abcc56cd4275d10d066e4f00",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-desire-and-composition",
+      "item_sha256": "1ca1e4b69c5559972b1433de985dad7ff9ecfef6eb0bd62c41cb3f96e8070520",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "a4b014a565744873abcc56cd4275d10d066e4f00",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-pay-the-cat",
+      "item_sha256": "e4a08d12cfd06ec3cfd45f791333e5749e717df491a0f765bc7a86a57b9d78bd",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "84311a3437be819ce01b5f075832c1178e7c807f",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-pay-the-cat",
+      "item_sha256": "2e589e4d164785d66e11f2bcb76ab2ad05d7360dc5c5f8a0b1af1f257f828b45",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "84311a3437be819ce01b5f075832c1178e7c807f",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-golden-path-still-unwritten",
+      "item_sha256": "bf39d1a6dd638dcb58574a91823e65f7444627bd60b1ce19b86c9850977baf6c",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "b421e724794f20bf1f4abe9af19cc560d9a9322d",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-york-golden-path-still-unwritten",
+      "item_sha256": "c16cef1bd9135ec6c73621f41f4a72ca400cbfd0f9dccecfd4733b4697f8c05f",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "b421e724794f20bf1f4abe9af19cc560d9a9322d",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-york-place-worth-staying-in",
+      "item_sha256": "e07ecd629bb941e51e346063d7ba837ae94774ab53e979fc6fa58e747def03fb",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "f88b965421b7c5405abc34a5be1c17cc8b250c96",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-york-place-worth-staying-in",
+      "item_sha256": "20150218494618954413e94342de147dceaec44f250f306756ddffc2d5c58d0e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "f88b965421b7c5405abc34a5be1c17cc8b250c96",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-one-owner-many-scenes",
+      "item_sha256": "071796af89915f3de0f9d1235660f9ae531533a1b08e8017335aa2157092230e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "5411866f0b58803325b151a8f8a74ce2cf557833",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-one-owner-many-scenes",
+      "item_sha256": "e9e3fa5b2d71a0f6d0528495fd57992b483fd27e3b809a47611dbff4793dfc66",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "5411866f0b58803325b151a8f8a74ce2cf557833",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-one-owner-many-scenes",
+      "item_sha256": "6ab1743e5bc316a4fe95d2359f9a6ce034b2c74fd90c3881fdc06cf8010f2ab7",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "5411866f0b58803325b151a8f8a74ce2cf557833",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-interplanetary-spreadsheet",
+      "item_sha256": "7cb924307ab08ce9a0d301b9af0cae23549f5bcb186b2edaea206d8a4e8586f1",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "81c3ad25271d09a0e5c4d37f41fa356b03012128",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-interplanetary-spreadsheet",
+      "item_sha256": "8706dd43b810fce3c79110984e9422198e70b44ed6ff8fbb833c1aca01625aa6",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "81c3ad25271d09a0e5c4d37f41fa356b03012128",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-interplanetary-spreadsheet",
+      "item_sha256": "39317c81f5b88418dc4119c5bad48692244e63740d8eb63a926442803e4ef2ac",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "81c3ad25271d09a0e5c4d37f41fa356b03012128",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-possibility-space",
+      "item_sha256": "2508952e5422d8023f6a41e03744dff84c52c356593e06dd0e7a9f5cbdf3dcab",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "d08ad220d65b4008f30527d383e5bb3a77d70ba0",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-possibility-space",
+      "item_sha256": "4e028047b178d46dcc657ff25a9209e635843a68b65a8eef4bd5f0bc01e93781",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "d08ad220d65b4008f30527d383e5bb3a77d70ba0",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-possibility-space",
+      "item_sha256": "44fe82f1abada354769b7e8b5f25dbdea08c01a9ff32b4aac9fb8d2893d60058",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "d08ad220d65b4008f30527d383e5bb3a77d70ba0",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-creative-and-personal-continuity",
+      "item_sha256": "72cee1c01e1cce7355e0a4caeb782083174befb5733d2e6bde24339db593fb37",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "e06184e65c936f9f30e5a88c827433f69cc464cb",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-york-creative-and-personal-continuity",
+      "item_sha256": "a21559dee995dc240c7939ef4a61872ce450c2cbf158a26c18be2d041ec75772",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:35:26Z",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "source_blob": "e06184e65c936f9f30e5a88c827433f69cc464cb",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

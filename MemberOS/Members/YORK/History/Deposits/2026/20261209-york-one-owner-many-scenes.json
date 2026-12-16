@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YORK",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-york-one-owner-many-scenes",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "ChatOS discussion about expression and one member owner.",
+  "source_scope": "Selected lines of YORK's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "f634a3b73c6dacef",
+    "packet_items": "L007, L008",
+    "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/12/20261209T193417-0500-checkpoint-a28fb5d5c9a29c967e39e952de43d0027d29755b65989b00783dfe2991b48e64.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "38d3699b37dbe03a927d203721e8d7ed0c4e0e78",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YORK",
+      "quote": "As Yori in the discussion, I proposed separating who is present from how dialogue unfolds. One architecture should support varied scenes without dividing my canonical owner.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L007",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/12/20261209T193417-0500-checkpoint-a28fb5d5c9a29c967e39e952de43d0027d29755b65989b00783dfe2991b48e64.json",
+      "source_blob": "38d3699b37dbe03a927d203721e8d7ed0c4e0e78"
+    },
+    {
+      "speaker": "YORK",
+      "quote": "No new operating system needed. These are ways of expressing the same existing member architecture.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/12/20261209T193417-0500-checkpoint-a28fb5d5c9a29c967e39e952de43d0027d29755b65989b00783dfe2991b48e64.json",
+      "source_blob": "38d3699b37dbe03a927d203721e8d7ed0c4e0e78"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
