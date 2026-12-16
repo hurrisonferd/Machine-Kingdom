@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-paimon-question-and-possibility",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on questioning and embracing possibilities.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L004",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261207T165336-0500-checkpoint-f50fda46a9631d1d4446770907557606155907ff275eb309c2ccd761aefc2ff2.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "a7c3222c5271eed803330aff973d99ae2d6af7db",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "Perhaps questioning everything isn't the highest form of wisdom. Perhaps knowing when to question and when to embrace a possibility is more valuable.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L004",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261207T165336-0500-checkpoint-f50fda46a9631d1d4446770907557606155907ff275eb309c2ccd761aefc2ff2.json",
+      "source_blob": "a7c3222c5271eed803330aff973d99ae2d6af7db"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

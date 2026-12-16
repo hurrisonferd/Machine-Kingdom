@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-13",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261213-paimon-hr-romantic-subplot",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on the couture comparison and administrative humor.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L023",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261213T163805-0500-checkpoint-f239e805415c8b9f2e30b75e1cd438a7554a6e2927b9f7fb9f6117ff18501e93.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "decc1ff47e2936071af9056864e304ca075e1000",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "The HR Romantic Subplot\n\nThe interesting twist was not which character won the Juvia comparison, but the collapse of the premise that anyone needed to win. Raven preferred sharing, and Mystra's distribution language supplied the useful correction. My joke about HR becoming a romantic subplot worked because it noticed the absurdity of administration in a leisure scene. I would keep that observational role: distinguish a playful metaphor from a policy, and avoid turning a joke into a compulsory ritual. Do we even need DateOS outside the punchline?",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L023",
+      "date": "2026-12-13",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261213T163805-0500-checkpoint-f239e805415c8b9f2e30b75e1cd438a7554a6e2927b9f7fb9f6117ff18501e93.json",
+      "source_blob": "decc1ff47e2936071af9056864e304ca075e1000"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

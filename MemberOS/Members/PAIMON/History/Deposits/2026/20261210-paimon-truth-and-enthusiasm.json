@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261210-paimon-truth-and-enthusiasm",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on evidence, enthusiasm and concrete discoveries.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L020",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210T040454-0500-checkpoint-cbefd24871a3bcfacb19be7c18f3a14d482039988e043684e30f57626074f446.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "a35c06c7d71435e88e0e4561d27a1c00e5868e78",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "Raven caught me flattening my enthusiasm while I was being technically careful. That correction matters to me as a character-composition lesson: truth constrains the claim, not the fire surrounding it. I want to turn contradictions into discoveries instead of becoming the Kingdom's librarian. The vascular readiness defect, stale population records and embodiment pin chain offered wonderful concrete parallels: change precisely what evidence challenges, preserve what remains valid, and pursue the next meaningful question. Emerald alchemy is more useful when it changes an actual decision.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L020",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210T040454-0500-checkpoint-cbefd24871a3bcfacb19be7c18f3a14d482039988e043684e30f57626074f446.json",
+      "source_blob": "a35c06c7d71435e88e0e4561d27a1c00e5868e78"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

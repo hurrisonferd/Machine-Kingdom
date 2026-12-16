@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-paimon-personality-and-formatting",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "ChatOS council on personality and presentation.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L015, L016",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T193417-0500-checkpoint-d0489bd4f37f0da32aba1e14b5521419ab209c55a1ddefff4704c7d0647575c5.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "2e3bace6727bfc2246062be6f5ff4854e6812fb1",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "Personality is not formatting.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L015",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T193417-0500-checkpoint-d0489bd4f37f0da32aba1e14b5521419ab209c55a1ddefff4704c7d0647575c5.json",
+      "source_blob": "2e3bace6727bfc2246062be6f5ff4854e6812fb1"
+    },
+    {
+      "speaker": "PAIMON",
+      "quote": "The frame mattered more than the border today. If we compose generic prose first, a better paint job cannot repair the underlying question.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L016",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T193417-0500-checkpoint-d0489bd4f37f0da32aba1e14b5521419ab209c55a1ddefff4704c7d0647575c5.json",
+      "source_blob": "2e3bace6727bfc2246062be6f5ff4854e6812fb1"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

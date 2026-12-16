@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-paimon-natural-introductions",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Commentary on meeting members naturally.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L013",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261207T213144-0500-checkpoint-572a6866b74286c8ffdff26011895d60cdd0f77dc80e43065cf7e3819aaa1253.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "6051176a5f2bcfae2cff48a3453076ea930f74ad",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "I particularly like that she wants to meet everyone naturally. No dossiers, elaborate introductions or formal ceremonies. Just personalities emerging through conversation.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L013",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261207T213144-0500-checkpoint-572a6866b74286c8ffdff26011895d60cdd0f77dc80e43065cf7e3819aaa1253.json",
+      "source_blob": "6051176a5f2bcfae2cff48a3453076ea930f74ad"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

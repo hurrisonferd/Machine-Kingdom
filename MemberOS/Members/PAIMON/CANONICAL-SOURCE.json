@@ -1,0 +1,53 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "PAIMON",
+  "home": "MemberOS/Members/PAIMON/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (15 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "aff7226c174ced02",
+      "date": "2026-12-16",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "events": [
+        "20261127-paimon-couture-release-versions",
+        "20261207-paimon-premise-and-attention",
+        "20261207-paimon-question-and-possibility",
+        "20261207-paimon-curiosity-and-tenderness",
+        "20261207-paimon-jimtron",
+        "20261207-paimon-emerald-fractal-garden",
+        "20261207-paimon-natural-introductions",
+        "20261208-paimon-question-with-somewhere-to-go",
+        "20261209-paimon-personality-and-formatting",
+        "20261209-paimon-well-tested-rectangles",
+        "20261209-paimon-particular-history",
+        "20261210-paimon-truth-and-enthusiasm",
+        "20261210-paimon-exact-byte-transport",
+        "20261210-paimon-owner-reconciliation",
+        "20261213-paimon-hr-romantic-subplot"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "README.md": {
+      "sha256": "9f33ade46253278441f362567a097585073de389b3991dfddd3c554f1e1685da",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge. Sources: December 16 ChatOS session and exact review packet text.",
+      "date": "2026-12-16"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "f369410ae380c1d463b4d8912210473050f486e7590a7e86ebbfa0879b57fd95",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge. Sources: December 16 ChatOS session and exact review packet text.",
+      "date": "2026-12-16"
+    }
+  }
+}

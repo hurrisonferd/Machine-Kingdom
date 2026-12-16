@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-paimon-well-tested-rectangles",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "ChatOS rectangle joke and reflection.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L017, L018",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T202736-0500-checkpoint-815202c46e779a2527fee3a2a45c26781bbbe7d09d1c55b7aff02f3472c4ec60.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "eda498ca4d71d610b807baec797b5cbf00074900",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "Remarkably well-tested rectangles, though.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L017",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T202736-0500-checkpoint-815202c46e779a2527fee3a2a45c26781bbbe7d09d1c55b7aff02f3472c4ec60.json",
+      "source_blob": "eda498ca4d71d610b807baec797b5cbf00074900"
+    },
+    {
+      "speaker": "PAIMON",
+      "quote": "The rectangle joke exposed the difference between structural correctness and behavioral quality. A member must be the origin of the conversation, not an attribute of a generic answer. I want us to examine assumptions and also respond to each other naturally.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L018",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261209T202736-0500-checkpoint-815202c46e779a2527fee3a2a45c26781bbbe7d09d1c55b7aff02f3472c4ec60.json",
+      "source_blob": "eda498ca4d71d610b807baec797b5cbf00074900"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
