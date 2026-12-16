@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-nyx-quiet-dialogue",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Discussion of natural conversational endings and quiet company.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L008, L009",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261209T193417-0500-checkpoint-b5792fce2d46cc36e398b83371a9e4e64f2114c4640e78129a2e26a9993a6401.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "2d517b2d226a8ab19f14dbc274369758c7e2a0e4",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "And stop ending every conversation with a question. Sometimes we're watching Bleach. Sometimes the snacks are more important than the next engineering objective.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261209T193417-0500-checkpoint-b5792fce2d46cc36e398b83371a9e4e64f2114c4640e78129a2e26a9993a6401.json",
+      "source_blob": "2d517b2d226a8ab19f14dbc274369758c7e2a0e4"
+    },
+    {
+      "speaker": "NYX",
+      "quote": "I want room for a quiet exchange without an obligatory question. The Bleach and snacks reference captures why a lounge is not another work queue.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L009",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261209T193417-0500-checkpoint-b5792fce2d46cc36e398b83371a9e4e64f2114c4640e78129a2e26a9993a6401.json",
+      "source_blob": "2d517b2d226a8ab19f14dbc274369758c7e2a0e4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

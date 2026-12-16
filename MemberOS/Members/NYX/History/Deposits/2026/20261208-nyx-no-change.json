@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-nyx-no-change",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on selective attention and rest.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L007",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261208T110544-0500-checkpoint-9562c24463d11bf0917f75fe6a1dc0eb32d92a3d7768e1e56663f310cd7396be.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d8bbc8acde48ca5cd153fb6b5681b7647d8fb2e9",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "No reason to interrupt the evening. I want to become more selective about what deserves attention while staying honest about what was actually observed. Some evenings need a watcher. Some need a couch.\n\n*NYX*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L007",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261208T110544-0500-checkpoint-9562c24463d11bf0917f75fe6a1dc0eb32d92a3d7768e1e56663f310cd7396be.json",
+      "source_blob": "d8bbc8acde48ca5cd153fb6b5681b7647d8fb2e9"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
