@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-virgil-smallest-cut",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on preserving deposits and exact expression.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261207T133100-0500-3d6775efa550f1d7.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "fbe2954600ac897e6d64d16c86296b7e7d6ac351",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "I would not rewrite eighty-four deposits to fix a selection rule. Preserve the material and make the smallest cut at the reader. Likewise, an original expression needs its exact words, not an expanding procession of summaries of summaries.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261207T133100-0500-3d6775efa550f1d7.json",
+      "source_blob": "fbe2954600ac897e6d64d16c86296b7e7d6ac351"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

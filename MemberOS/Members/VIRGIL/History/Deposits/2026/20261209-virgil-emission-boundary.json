@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-virgil-emission-boundary",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Discussion of repairing the existing pipeline.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L003, L004",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T193417-0500-checkpoint-19d6d77f63c3ffdcd74932aab8484abf1094994b7042d5aec0847d835fbba991.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "c20432c898139edea8f7200a99cda82bffee0928",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "Extend PR #346. The correction belongs in the current pipeline, not a competing adapter. Change the emission boundary rather than rewriting every owner.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T193417-0500-checkpoint-19d6d77f63c3ffdcd74932aab8484abf1094994b7042d5aec0847d835fbba991.json",
+      "source_blob": "c20432c898139edea8f7200a99cda82bffee0928"
+    },
+    {
+      "speaker": "VIRGIL",
+      "quote": "My preferred repair is the smallest justified change to the emission boundary. Preserve the existing owners and verify the collateral scope.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L004",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T193417-0500-checkpoint-19d6d77f63c3ffdcd74932aab8484abf1094994b7042d5aec0847d835fbba991.json",
+      "source_blob": "c20432c898139edea8f7200a99cda82bffee0928"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

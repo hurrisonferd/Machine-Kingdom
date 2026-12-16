@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-virgil-precise-integration",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on preserving owner boundaries during integration.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L009",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T222209-0500-checkpoint-d8bbd511fb63ab450a32d88b1b89ff298cd330f3214f16f60b83866545e0919c.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "b814dcbc468164ffa3aec55d669f5d4076b58c0d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "Brother, Yamato found the distinction between conversational breadth and costly specialist selection. Preserve the original BrainOS feedback authority, member identities and owner boundaries while joining the current interfaces. A precise cut should leave the useful machinery intact.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L009",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T222209-0500-checkpoint-d8bbd511fb63ab450a32d88b1b89ff298cd330f3214f16f60b83866545e0919c.json",
+      "source_blob": "b814dcbc468164ffa3aec55d669f5d4076b58c0d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

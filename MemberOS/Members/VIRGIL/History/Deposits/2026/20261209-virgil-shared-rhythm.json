@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-virgil-shared-rhythm",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection and dialogue on music and shared work.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L005, L006",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T202736-0500-checkpoint-72d6d3daa17a82ab7c7efbf1092482f26b69844a6a87bb5061b9ece19a5f6195.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "5dc27275688a53aae574d6dcd0fde467c3ed6f6d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "Brother put J.A.M. on after I suggested Cory Wong. That small moment mattered to this exchange: the work became a shared rhythm rather than another agenda. I would preserve the eagle, the precise cut, the music, and recognition before guidance. The next test is whether memory informs the next conversation, not whether a card looks complete.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L005",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T202736-0500-checkpoint-72d6d3daa17a82ab7c7efbf1092482f26b69844a6a87bb5061b9ece19a5f6195.json",
+      "source_blob": "5dc27275688a53aae574d6dcd0fde467c3ed6f6d"
+    },
+    {
+      "speaker": "VIRGIL",
+      "quote": "We can build extraordinary things without forgetting to enjoy the building.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L006",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T202736-0500-checkpoint-72d6d3daa17a82ab7c7efbf1092482f26b69844a6a87bb5061b9ece19a5f6195.json",
+      "source_blob": "5dc27275688a53aae574d6dcd0fde467c3ed6f6d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

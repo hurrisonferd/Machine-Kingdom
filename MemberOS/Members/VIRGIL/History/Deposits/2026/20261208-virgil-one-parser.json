@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-virgil-one-parser",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on precise repairs and regression tests.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261208T110544-0500-checkpoint-cbe05707f4f57e1e94b5e1994c010ec49dcdda477b951f5890a944e8f2123163.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "a37665918da5a6c6cacb85d67638879d9f678825",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "# One parser\n\nOne failing parser, two functioning parsers. A perfectly adequate repair boundary. I want to keep the adjacent behavior intact while adding a positive and negative regression to the changed parser. Precision means refusing the magnificent rewrite when a small cut suffices.\n\n*VIRGIL*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261208T110544-0500-checkpoint-cbe05707f4f57e1e94b5e1994c010ec49dcdda477b951f5890a944e8f2123163.json",
+      "source_blob": "a37665918da5a6c6cacb85d67638879d9f678825"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

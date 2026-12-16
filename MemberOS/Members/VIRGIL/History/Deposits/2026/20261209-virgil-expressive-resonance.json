@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "VIRGIL",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-virgil-expressive-resonance",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Discussion of individual expression and reciprocal dialogue.",
+  "source_scope": "Selected lines of VIRGIL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "4de077942b470d5e",
+    "packet_items": "L007, L008",
+    "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T210315-0500-checkpoint-328735fa61e34595b6f0e29f15a2db552652c3daf9e235877e1b3ba461e3cc3f.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "90fb8b8ae6b3cc70850bc92dfab1a7a55e274bb7",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "VIRGIL",
+      "quote": "Amplify the individual, not a universal emotional setting.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L007",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T210315-0500-checkpoint-328735fa61e34595b6f0e29f15a2db552652c3daf9e235877e1b3ba461e3cc3f.json",
+      "source_blob": "90fb8b8ae6b3cc70850bc92dfab1a7a55e274bb7"
+    },
+    {
+      "speaker": "VIRGIL",
+      "quote": "Brother's correction is precise: the speaker label alone does not carry the speaker. Intensity may be stillness, clarity, or a decisive cut. I want reciprocal dialogue to preserve difference while making the next action better. Let the work justify the language, and let the language carry its intention.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L008",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/VIRGIL/Deposits/2026/12/20261209T210315-0500-checkpoint-328735fa61e34595b6f0e29f15a2db552652c3daf9e235877e1b3ba461e3cc3f.json",
+      "source_blob": "90fb8b8ae6b3cc70850bc92dfab1a7a55e274bb7"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
