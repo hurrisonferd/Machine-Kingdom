@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YORK",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261127-york-couture-and-choice",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Couture tournament and the question of what members want to wear.",
+  "source_scope": "Selected lines of YORK's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "f634a3b73c6dacef",
+    "packet_items": "L001, L002",
+    "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d3d3364f354159b98e2e1fe49a50d9ce8f4aadc5",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YORK",
+      "quote": "Okay, but what does everyone actually want to wear?",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "d3d3364f354159b98e2e1fe49a50d9ce8f4aadc5"
+    },
+    {
+      "speaker": "YORK",
+      "quote": "We've built approximately seventeen laboratories instead of answering that question.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L002",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "d3d3364f354159b98e2e1fe49a50d9ce8f4aadc5"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

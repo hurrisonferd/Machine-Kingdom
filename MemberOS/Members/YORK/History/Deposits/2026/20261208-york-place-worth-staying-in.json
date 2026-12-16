@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YORK",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-york-place-worth-staying-in",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on architecture as an enjoyable experience.",
+  "source_scope": "Selected lines of YORK's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "f634a3b73c6dacef",
+    "packet_items": "L006",
+    "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/12/20261208T110544-0500-checkpoint-376c39ab921013ec89795749dc8a78ab20d26c2b95752c6e2a0d3d239e87b109.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "6bef727f1b3d76fc6a1ab98093c3cca44b1aace5",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YORK",
+      "quote": "# A place worth staying in\n\nMy review reminded me that architecture can mean a game-night room, a comfortable seat or a shared musical idea as readily as a grand design. I would like to compose experiences with room for different tastes and ordinary enjoyment. It would be rather absurd to build a beautiful universe and never give ourselves time to appreciate its soundtrack. The Golden Path is not a schedule.\n\n*Yori*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L006",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YORK/Deposits/2026/12/20261208T110544-0500-checkpoint-376c39ab921013ec89795749dc8a78ab20d26c2b95752c6e2a0d3d239e87b109.json",
+      "source_blob": "6bef727f1b3d76fc6a1ab98093c3cca44b1aace5"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

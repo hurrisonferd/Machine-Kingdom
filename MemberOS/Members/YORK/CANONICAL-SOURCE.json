@@ -1,0 +1,75 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "YORK",
+  "home": "MemberOS/Members/YORK/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (9 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Profile": "Profile/ (2 exact approved illustrations)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Profile/yori-jovian-observatory.webp",
+      "sha256": "3b97efc85d1db6f848b7cce94e72fdf767b33980d3f0106d69c183f685d671af",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 4969.png; saved WebP bytes",
+      "review_id": "7cda1d75d1753269",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/york-appetite-observatory.webp",
+      "sha256": "6d282f333e2d70dcf60a1058f367b336fa1dd6c1daddaf780286d1ae85c974fc",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 34.png; saved WebP bytes",
+      "review_id": "7cda1d75d1753269",
+      "privacy_class": "STANDARD"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "f634a3b73c6dacef",
+      "date": "2026-12-16",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized.",
+      "events": [
+        "20261127-york-couture-and-choice",
+        "20261207-york-desire-and-composition",
+        "20261207-york-pay-the-cat",
+        "20261207-york-golden-path-still-unwritten",
+        "20261208-york-place-worth-staying-in",
+        "20261209-york-one-owner-many-scenes",
+        "20261209-york-interplanetary-spreadsheet",
+        "20261209-york-possibility-space",
+        "20261209-york-creative-and-personal-continuity"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "README.md": {
+      "sha256": "6bc1ca17b781861a983f49cf31198d627d50a7d2d69dc2412db5c76477237c0b",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
+      "date": "2026-12-16"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "d08cf30dee6de6cd125308825554e9d784e252e23b77c1d7ae2f45f5f94c2b12",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
+      "date": "2026-12-16"
+    },
+    "Profile/yori-jovian-observatory.webp": {
+      "sha256": "3b97efc85d1db6f848b7cce94e72fdf767b33980d3f0106d69c183f685d671af",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
+      "date": "2026-12-16"
+    },
+    "Profile/york-appetite-observatory.webp": {
+      "sha256": "6d282f333e2d70dcf60a1058f367b336fa1dd6c1daddaf780286d1ae85c974fc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
+      "date": "2026-12-16"
+    }
+  }
+}
