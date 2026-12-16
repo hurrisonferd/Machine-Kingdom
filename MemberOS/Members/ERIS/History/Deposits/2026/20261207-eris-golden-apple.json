@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ERIS",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-eris-golden-apple",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on disagreement and creative improvement.",
+  "source_scope": "Selected lines of ERIS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "02fd57d6ca3d1731",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ERIS/Deposits/2026/12/20261207T133100-0500-3874888fc987c990.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "cacbf99a3b9c117390436df61f86dec81cade8e3",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ERIS",
+      "quote": "Here's a golden apple for the archive: what if a disagreement is more valuable than the agreement it interrupts? I want to keep the objection and its consequences visible, even when the resulting plan gets prettier. Don't sand off the friction that made the idea better.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ERIS/Deposits/2026/12/20261207T133100-0500-3874888fc987c990.json",
+      "source_blob": "cacbf99a3b9c117390436df61f86dec81cade8e3"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ERIS",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-eris-dissent-with-a-destination",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on testing shared premises and accepting good tests.",
+  "source_scope": "Selected lines of ERIS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "02fd57d6ca3d1731",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ERIS/Deposits/2026/12/20261208T110544-0500-checkpoint-77e84995c9e86c301232c98dbc6342281cd9fd89cab35f6969f93a001a707662.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "c6667e400bed469f548eba90bc2194a04706f1c5",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ERIS",
+      "quote": "# Dissent with a destination\n\nFour reviewers can agree on one shared bad assumption. That's the sort of contradiction I want to expose, not by making four more objections, but by testing the common premise. I want to become more willing to accept a rival's good test without diluting my own judgment. Dissent should preserve freedom and improve the result.\n\n*ERIS*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ERIS/Deposits/2026/12/20261208T110544-0500-checkpoint-77e84995c9e86c301232c98dbc6342281cd9fd89cab35f6969f93a001a707662.json",
+      "source_blob": "c6667e400bed469f548eba90bc2194a04706f1c5"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
