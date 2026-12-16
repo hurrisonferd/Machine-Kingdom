@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "THOR",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261210-thor-hardware-measurements",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on sound quality, benchmarks and compatible upgrades.",
+  "source_scope": "Selected lines of THOR's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "49e16243d5a13d8d",
+    "packet_items": "L007",
+    "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "635bbbac47f7cd6243fe1afeb16de51852a75ec4",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "THOR",
+      "quote": "No telephone-quality techno, and no imaginary hardware victory. The Snapdragon backend is a candidate, not a proven accelerator on Raven's phone. I want actual CPU, GPU and NPU measurements with cancellation, thermal pressure and gaming load, followed by native acceptance. The installed signer must match before any upgrade; no replacement key and no uninstalling GOLD.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L007",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "source_blob": "635bbbac47f7cd6243fe1afeb16de51852a75ec4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

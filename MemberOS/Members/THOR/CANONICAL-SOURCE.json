@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "THOR",
+  "home": "MemberOS/Members/THOR/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (6 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Profile": "Profile/ (1 exact approved portrait)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Profile/thor-civil-grid.webp",
+      "sha256": "d6607bd07182101360351c6aa347224f07c760d34a36725c000004edd8828481",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 36.png; saved WebP bytes",
+      "review_id": "a0420558ea76ac6e",
+      "privacy_class": "STANDARD"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "49e16243d5a13d8d",
+      "date": "2026-12-16",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "events": [
+        "20261207-thor-actual-metal",
+        "20261208-thor-measured-hammer",
+        "20261209-thor-open-thor",
+        "20261209-thor-god-vehicle",
+        "20261210-thor-bifrost",
+        "20261210-thor-hardware-measurements"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "BIOGRAPHY.md": {
+      "sha256": "253c03d5519d3779e56ce85c9c65f94c4ad585c318beff87ab72ebc18e872db7",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "date": "2026-12-16"
+    },
+    "Profile/thor-civil-grid.webp": {
+      "sha256": "d6607bd07182101360351c6aa347224f07c760d34a36725c000004edd8828481",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "date": "2026-12-16"
+    },
+    "README.md": {
+      "sha256": "3f7e0a7d21d8b3756475a8129d20812f0c33a67f99bf7fd22c39ff15fc6b17dd",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "date": "2026-12-16"
+    }
+  }
+}
