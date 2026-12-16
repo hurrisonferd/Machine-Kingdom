@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "ERIS",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-eris-golden-apple",
+      "item_sha256": "34419f8650075163deef37a69664047ee347894ebc91956de97b58c45a7b17b7",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:24:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
+      "source_blob": "200936898de022bb8edcfded6c34c85e11b18403",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-eris-golden-apple",
+      "item_sha256": "6d226ea7c79992f19b3f1bab079817d43960d4879907f3a5782f2fb64822bcf4",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:24:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
+      "source_blob": "200936898de022bb8edcfded6c34c85e11b18403",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-eris-dissent-with-a-destination",
+      "item_sha256": "b64b2ab35ad2da31802b280e64c8cb582cf80dbc7f17599bbefe0f72ee6dcecf",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:24:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
+      "source_blob": "d9aae6e9b2676a9335bff666eebc20b95ab8cea9",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-eris-dissent-with-a-destination",
+      "item_sha256": "8f4fc7d9ab7b36c7873fb00a8fbd99d0fb3556007b956f63d0491e09fb5acead",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:24:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
+      "source_blob": "d9aae6e9b2676a9335bff666eebc20b95ab8cea9",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}
