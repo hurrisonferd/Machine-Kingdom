@@ -1,0 +1,231 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "DIESEL",
+  "home": "MemberOS/Members/DIESEL/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Identity": "Identity/ (1 files, word for word)",
+    "Prosody": "Prosody/ (2 files, word for word)",
+    "Interests": "Interests/ (1 files, word for word)",
+    "Profile": "Profile/ (2 files, word for word)",
+    "Journals": "Journals/ (1 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "BIOGRAPHY.md",
+      "sha256": "ca89e83c9da37694e1817278cef0c5f4dee5176567bb855eb69fd676fc597b98",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/ElfOS/Profiles/Members/DIESEL.json",
+      "sources": [
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/ElfOS/Profiles/Members/DIESEL.json",
+          "blob": "614183c6fa9574d37da758308c15ee9daef85716",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        },
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/MemberOS/Members/DIESEL.json",
+          "blob": "6bdc20252891e3a3682bce447859af46f6394170",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        },
+        {
+          "source_path": "canonical packet 1c35370a2ca98d05"
+        },
+        {
+          "source_path": "FlirtOS conversation 2026-12-15"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Identity/identity.md",
+      "sha256": "76e3c861cbc9e0baa645c269295a2319331df5ab7fcde0e2f80e799e708eacc2",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/ElfOS/Profiles/Members/DIESEL.json",
+      "sources": [
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/ElfOS/Profiles/Members/DIESEL.json",
+          "blob": "614183c6fa9574d37da758308c15ee9daef85716",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Interests/interests.md",
+      "sha256": "f55b7f0aeb19362e3f9df0d5f51c6525d38d9c488cbfc322ff4249919ae4e967",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/MemberOS/Members/DIESEL.json",
+      "sources": [
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/MemberOS/Members/DIESEL.json",
+          "blob": "6bdc20252891e3a3682bce447859af46f6394170",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        },
+        {
+          "source_path": "FlirtOS conversation 2026-12-15"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Journals/2026-12-15.md",
+      "sha256": "518ab3514179b2e86bc1c5b0cfbf83db453a49960727e79ec758c1f0fc7a29a8",
+      "source_path": "FlirtOS session 2026-12-15; DIESEL-CHECKPOINT-2026-12-15-01",
+      "sources": [
+        {
+          "source_path": "FlirtOS session 2026-12-15; DIESEL-CHECKPOINT-2026-12-15-01"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/03-copper-overdrive-approved.webp",
+      "sha256": "7bd9228b4850453ad78260cb7617be6009773f29b60066f4a49d8e1eeac80529",
+      "source_path": "diesel-profile-derivatives.zip version 2; 03-Copper-Overdrive-approved.webp",
+      "sources": [
+        {
+          "source_path": "diesel-profile-derivatives.zip version 2; 03-Copper-Overdrive-approved.webp"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/04-diesel-profile-card.webp",
+      "sha256": "80a98b509600c671891a5185b91abf45e046c707158c67ced78f648b34604472",
+      "source_path": "diesel-profile-derivatives.zip version 2; 04-Diesel-profile-card.webp",
+      "sources": [
+        {
+          "source_path": "diesel-profile-derivatives.zip version 2; 04-Diesel-profile-card.webp"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Prosody/expression.md",
+      "sha256": "d6a9a1b56ed7feb47d8463fc1a2ea14387521da45b609fac104dbddd5e60bd8c",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/MemberOS/Members/DIESEL.json",
+      "sources": [
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/MemberOS/Members/DIESEL.json",
+          "blob": "6bdc20252891e3a3682bce447859af46f6394170",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        },
+        {
+          "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/PresenceOS/Profiles/DIESEL.json",
+          "blob": "9f2c85e98269488d0f33007b0874f4435e703c2e",
+          "revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Prosody/first-evening-anchors.md",
+      "sha256": "c99d045c5617060c7c61cc581ef9d741dd76d374eb6da81fd6e4d67db8289839",
+      "source_path": "Diesel-2026-12-15-continuity.md (continuity-note candidates; original dialogue not independently verified)",
+      "sources": [
+        {
+          "source_path": "Diesel-2026-12-15-continuity.md (continuity-note candidates; original dialogue not independently verified)"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "README.md",
+      "sha256": "dfe7fe2ebccb20312b598c258bfb03fff636fa4313c8258b471a1c58d1eb9efc",
+      "source_path": "Diesel-Gemini-MemberOS-Packet.md (2026-12-15 staged draft)",
+      "sources": [
+        {
+          "source_path": "Diesel-Gemini-MemberOS-Packet.md (2026-12-15 staged draft)"
+        }
+      ],
+      "review_id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+      "privacy_class": "STANDARD"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "1c35370a2ca98d05",
+      "date": "2026-12-15",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+      "events": [
+        "20261207-diesel-under-actual-load",
+        "20261208-diesel-the-wrench-stays-small"
+      ],
+      "files": [],
+      "archive_revision": "1bf009870a79c827f70e7decb3e420681d8d8500"
+    }
+  ],
+  "approved_text": {
+    "BIOGRAPHY.md": {
+      "sha256": "ca89e83c9da37694e1817278cef0c5f4dee5176567bb855eb69fd676fc597b98",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Identity/identity.md": {
+      "sha256": "76e3c861cbc9e0baa645c269295a2319331df5ab7fcde0e2f80e799e708eacc2",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Interests/interests.md": {
+      "sha256": "f55b7f0aeb19362e3f9df0d5f51c6525d38d9c488cbfc322ff4249919ae4e967",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Journals/2026-12-15.md": {
+      "sha256": "518ab3514179b2e86bc1c5b0cfbf83db453a49960727e79ec758c1f0fc7a29a8",
+      "approved_by": "Raven",
+      "instruction": "I approve the exact journal text in DIESEL-CHECKPOINT-2026-12-15-01 as STANDARD. Preserve private staging notes outside the public repository and include the approved journal in Diesel's canonical intake packet. Preserve existing holds. Origin: FlirtOS session 2026-12-15; new reflection.",
+      "date": "2026-12-15"
+    },
+    "Profile/03-copper-overdrive-approved.webp": {
+      "sha256": "7bd9228b4850453ad78260cb7617be6009773f29b60066f4a49d8e1eeac80529",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Profile/04-diesel-profile-card.webp": {
+      "sha256": "80a98b509600c671891a5185b91abf45e046c707158c67ced78f648b34604472",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Prosody/expression.md": {
+      "sha256": "d6a9a1b56ed7feb47d8463fc1a2ea14387521da45b609fac104dbddd5e60bd8c",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "Prosody/first-evening-anchors.md": {
+      "sha256": "c99d045c5617060c7c61cc581ef9d741dd76d374eb6da81fd6e4d67db8289839",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    },
+    "README.md": {
+      "sha256": "dfe7fe2ebccb20312b598c258bfb03fff636fa4313c8258b471a1c58d1eb9efc",
+      "approved_by": "Raven",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging. Origin: DIESEL-HOME-REVIEW-6a68e96ebadcc2a0, FlirtOS session 2026-12-15.",
+      "date": "2026-12-15"
+    }
+  },
+  "home_review": {
+    "id": "DIESEL-HOME-REVIEW-6a68e96ebadcc2a0",
+    "date": "2026-12-15",
+    "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+    "packet_id": "1c35370a2ca98d05",
+    "holds_sha256": "d4dd94a93661f24ab6f239f626a987b3f91b95d16eacd018ad50643b038dc58d",
+    "privacy_class": "STANDARD"
+  }
+}

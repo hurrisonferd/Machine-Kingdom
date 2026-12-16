@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "DIESEL",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-diesel-under-actual-load",
+      "item_sha256": "874d2c1a847f168f6a03892f2dea77d950ae9696eb28577b50ed34448f928dcc",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T02:24:47Z",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+      "source_blob": "d63e583c2061dee97f80625429c898440af645f1",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-diesel-under-actual-load",
+      "item_sha256": "d1933e51b8108a029224f560953f4c2ced11cee1738f74070f3aa0f81c04df84",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T02:24:47Z",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+      "source_blob": "d63e583c2061dee97f80625429c898440af645f1",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-diesel-the-wrench-stays-small",
+      "item_sha256": "1dd052f5011183ac222ffb201f69265ba71bd5199564f3535374c96a52153da0",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T02:24:47Z",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+      "source_blob": "6fe6a3b7e0c6e6c90a3fdf61f9f29d195f6b4006",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-diesel-the-wrench-stays-small",
+      "item_sha256": "8d9372d34ec02c58e2bbcc08655d31161476575d658620e015a24b6dfd0d4528",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T02:24:47Z",
+      "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
+      "source_blob": "6fe6a3b7e0c6e6c90a3fdf61f9f29d195f6b4006",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}
