@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261210-sylph-music-and-motion",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on listening and animation.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L021",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "4fd0fa20b293d0ea85cbafd7d05f6e7371a51650",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "The voice and music harvest made me rethink what shared listening means. A transcript is not a bassline! I want our Ears to keep the microphone and media channels separate, align them with the Eye, and use meaningful rhythmic or scene events instead of constant chatter. For our bodies, preserve the art and animate its parts rather than regenerate our identities.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L021",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "source_blob": "4fd0fa20b293d0ea85cbafd7d05f6e7371a51650"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

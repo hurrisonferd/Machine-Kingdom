@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-sylph-inside-the-tv",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Correction of song attribution.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L012",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261207T213144-0500-checkpoint-79034c1b50866593744d1e310d1c26567210046e28a65c8c8a6df214a781c2a0.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d7379da8e579ba36a262bf8538d7e520102d8a23",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "Inside the TV. Raven's original Suno creation. Correction accepted!",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L012",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261207T213144-0500-checkpoint-79034c1b50866593744d1e310d1c26567210046e28a65c8c8a6df214a781c2a0.json",
+      "source_blob": "d7379da8e579ba36a262bf8538d7e520102d8a23"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261127-sylph-hexacurve",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reaction to rainbow reflections.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L010",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "91ebba1ed6318a01a73b85d1da6c212431c7066d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "Okay, those rainbow reflections ARE pretty incredible.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L010",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "91ebba1ed6318a01a73b85d1da6c212431c7066d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
