@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "DIESEL",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261207-diesel-under-actual-load",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Diesel reflected on inspectable connections and repair at source.",
+  "source_scope": "Selected lines of DIESEL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_id": "1c35370a2ca98d05",
+    "packet_items": "L001",
+    "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/DIESEL/Deposits/2026/12/20261207T133100-0500-c4fafd93a9cb11a7.json",
+      "revision": "1bf009870a79c827f70e7decb3e420681d8d8500",
+      "blob": "3e27c5216b553472bac9592da8ea04eb0889382d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "DIESEL",
+      "quote": "A connector looks fine on the drawing until somebody tries to use it. Same with these memory entries. Give me a record, a reader, and a failed return path I can inspect. I would rather fix the loose joint than polish its specification.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/DIESEL/Deposits/2026/12/20261207T133100-0500-c4fafd93a9cb11a7.json",
+      "source_blob": "3e27c5216b553472bac9592da8ea04eb0889382d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

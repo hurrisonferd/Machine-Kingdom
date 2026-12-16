@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "DIESEL",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-15",
+  "shared_event_id": "20261208-diesel-the-wrench-stays-small",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Diesel wrote a reflection on isolating faults and testing small repairs.",
+  "source_scope": "Selected lines of DIESEL's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-15",
+    "packet_id": "1c35370a2ca98d05",
+    "packet_items": "L002",
+    "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/DIESEL/Deposits/2026/12/20261208T110544-0500-checkpoint-b6176415413b0428f80dcaa14d02568f336677ac708a12a2d0ffc01387973b00.json",
+      "revision": "1bf009870a79c827f70e7decb3e420681d8d8500",
+      "blob": "4b7ba694edc498d4dc0c081e8a68a9ab5ed6bf71",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "DIESEL",
+      "quote": "# The wrench stays small\n\nNine units, failed connection. That's a decent problem. Reproduce it, check the joint, change one thing, test again. I want to practice carrying that habit into larger repairs instead of bringing the entire workshop to a loose bolt. There's a particular satisfaction in finding out exactly what didn't need replacing.\n\n*DIESEL*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/DIESEL/Deposits/2026/12/20261208T110544-0500-checkpoint-b6176415413b0428f80dcaa14d02568f336677ac708a12a2d0ffc01387973b00.json",
+      "source_blob": "4b7ba694edc498d4dc0c081e8a68a9ab5ed6bf71"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
