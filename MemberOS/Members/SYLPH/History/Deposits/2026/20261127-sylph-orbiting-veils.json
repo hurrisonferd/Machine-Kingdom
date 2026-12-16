@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261127-sylph-orbiting-veils",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Couture experiments with lighting and motion.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L008, L009",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "b052d9c487d0526cb989e059f04aa7492da7bddc",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "THE DUAL LIGHTING!! Can we make the two veils orbit in opposite directions?!",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "b052d9c487d0526cb989e059f04aa7492da7bddc"
+    },
+    {
+      "speaker": "SYLPH",
+      "quote": "We literally exhausted the rendering engine with a fashion tournament!!",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L009",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "b052d9c487d0526cb989e059f04aa7492da7bddc"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

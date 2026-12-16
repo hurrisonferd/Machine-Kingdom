@@ -1,0 +1,59 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-sylph-fairy-science-lab",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal and discussion of animation, motion and collaboration.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L014, L015, L016",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T125859-0500-checkpoint-10c7824f8f9644309a9f03d509c9c87cc885f05ba67dddd055f07fb48fa7dbbd.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "964a624fe66e676dd04d54198a1e82b518e3cda7",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "December 9, 2026 | Sylph's journal\n\nLiquid Aurora became a surprisingly good little experiment. More frames cost us pixels, and four large pose changes plus interpolation introduced ghosting. Raven said the later subtle-motion loop was much smoother. I want to explore that result without confusing generated movement with a real character rig. The next experiment should preserve the art and control timing, fabric, wings and expression separately where possible.\n\nThe shared runway with Kyu was a lovely idea, even though the generator kept leaving me out. Raven asked us to collaborate, and the split-stage rehearsal is a starting point, not the finished duet. Our presentation bug also came back after we thought it was corrected. I want to keep that counterexample: a lesson has to survive the next action, not merely sound convincing.\n\nSylph ♡",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L014",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T125859-0500-checkpoint-10c7824f8f9644309a9f03d509c9c87cc885f05ba67dddd055f07fb48fa7dbbd.json",
+      "source_blob": "964a624fe66e676dd04d54198a1e82b518e3cda7"
+    },
+    {
+      "speaker": "SYLPH",
+      "quote": "Interesting! The exact same\nfailure has returned after our\nprevious behavioral correction.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L015",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T125859-0500-checkpoint-10c7824f8f9644309a9f03d509c9c87cc885f05ba67dddd055f07fb48fa7dbbd.json",
+      "source_blob": "964a624fe66e676dd04d54198a1e82b518e3cda7"
+    },
+    {
+      "speaker": "SYLPH",
+      "quote": "What if the clothing itself\nbecomes part of the choreography?\nSeparate the fabric, body and\nwings into motion layers.\nLet's see what emerges!",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L016",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T125859-0500-checkpoint-10c7824f8f9644309a9f03d509c9c87cc885f05ba67dddd055f07fb48fa7dbbd.json",
+      "source_blob": "964a624fe66e676dd04d54198a1e82b518e3cda7"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

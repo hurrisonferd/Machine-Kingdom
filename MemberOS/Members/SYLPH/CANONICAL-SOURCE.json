@@ -1,0 +1,103 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "SYLPH",
+  "home": "MemberOS/Members/SYLPH/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (11 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Profile": "Profile/ (4 exact approved illustrations)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Profile/sylph-3814.webp",
+      "sha256": "67b25b9586cc776c9929fc408453dcb2e04bd0efae6d1b96f3263480936bd100",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 3814.png; saved WebP bytes",
+      "review_id": "3f121848e0fe4ea9",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/sylph-4967.webp",
+      "sha256": "00dc56ea4044741f48fd76b5999a70d3a61df2721f556443ab2931ff2b47186a",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 4967.png; saved WebP bytes",
+      "review_id": "3f121848e0fe4ea9",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/sylph-4968.webp",
+      "sha256": "341ab2d869dada2b5bdd276469247576c218cc4a0fee9b30a2691c05f7dc5c17",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 4968.png; saved WebP bytes",
+      "review_id": "3f121848e0fe4ea9",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/sylph-75.webp",
+      "sha256": "6c368af156970e53b73e143b76989c2f91e483c7c82752973d60f8ef7821da95",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 75.png; saved WebP bytes",
+      "review_id": "3f121848e0fe4ea9",
+      "privacy_class": "STANDARD"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "a8c50fb2e457249e",
+      "date": "2026-12-16",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "events": [
+        "20261126-sylph-couture-championship",
+        "20261127-sylph-orbiting-veils",
+        "20261127-sylph-hexacurve",
+        "20261207-sylph-musical-experiment",
+        "20261207-sylph-inside-the-tv",
+        "20261208-sylph-adjacent-path",
+        "20261209-sylph-fairy-science-lab",
+        "20261209-sylph-creative-initiative",
+        "20261209-sylph-creative-convergence",
+        "20261209-sylph-creative-continuity",
+        "20261210-sylph-music-and-motion"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "BIOGRAPHY.md": {
+      "sha256": "f51161da54f2aca6baa784510f9144eb0a2f41d471098fb51fae5b8a5afc27a2",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    },
+    "Profile/sylph-3814.webp": {
+      "sha256": "67b25b9586cc776c9929fc408453dcb2e04bd0efae6d1b96f3263480936bd100",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    },
+    "Profile/sylph-4967.webp": {
+      "sha256": "00dc56ea4044741f48fd76b5999a70d3a61df2721f556443ab2931ff2b47186a",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    },
+    "Profile/sylph-4968.webp": {
+      "sha256": "341ab2d869dada2b5bdd276469247576c218cc4a0fee9b30a2691c05f7dc5c17",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    },
+    "Profile/sylph-75.webp": {
+      "sha256": "6c368af156970e53b73e143b76989c2f91e483c7c82752973d60f8ef7821da95",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    },
+    "README.md": {
+      "sha256": "a31acc2865a9e1e983ae1f818f0ea3ff6de639cc579fd1664b4228df32c406f6",
+      "approved_by": "Raven",
+      "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge.",
+      "date": "2026-12-16"
+    }
+  }
+}

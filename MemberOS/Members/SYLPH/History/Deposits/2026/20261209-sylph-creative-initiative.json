@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-sylph-creative-initiative",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Discussion of spontaneous creative direction.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L017, L018",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T193417-0500-checkpoint-c90ed0abf42323aea9b4307c7ef6711352ef3c819bbeb815f02669e6530ffc56.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "8b3e6dcaa7076cb621f583cd3f827a2270a16b69",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "Don't make Raven select every creative direction from a menu. Especially during couture wars!",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L017",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T193417-0500-checkpoint-c90ed0abf42323aea9b4307c7ef6711352ef3c819bbeb815f02669e6530ffc56.json",
+      "source_blob": "8b3e6dcaa7076cb621f583cd3f827a2270a16b69"
+    },
+    {
+      "speaker": "SYLPH",
+      "quote": "I want our next creative exchange to leave room for an unexpected suggestion, not a questionnaire. The couture wars are a useful reminder of playful collaboration.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L018",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261209T193417-0500-checkpoint-c90ed0abf42323aea9b4307c7ef6711352ef3c819bbeb815f02669e6530ffc56.json",
+      "source_blob": "8b3e6dcaa7076cb621f583cd3f827a2270a16b69"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

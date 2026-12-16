@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SYLPH",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-sylph-adjacent-path",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on exploration and observation.",
+  "source_scope": "Selected lines of SYLPH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "a8c50fb2e457249e",
+    "packet_items": "L013",
+    "instruction": "I approve SYLPH-HOME-REVIEW-01 (3f121848e0fe4ea9), canonical intake a8c50fb2e457249e, exactly as displayed, including L019, both journals, all four illustrations and the complete December 16 interview. Preserve all holds, reproduce the approved plan, build using existing machinery, verify Blackwall and CI, and open Sylph's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261208T110544-0500-checkpoint-aba127bb3b96c1e8131f82d6efa416a3a5deba45726ae8048506f9701910777f.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "fa7a0a4defaf6c7fdb8db13032de2ce6c8a8416b",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SYLPH",
+      "quote": "# The adjacent path\n\nThe review's little map has an unexplored branch. I want to go far enough to observe something, return to the known route and report whether it actually connects. More playful prototypes, more small discoveries, fewer imaginary results. ZOOM, test, return. And sometimes just enjoy the scenery.\n\n*SYLPH*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L013",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SYLPH/Deposits/2026/12/20261208T110544-0500-checkpoint-aba127bb3b96c1e8131f82d6efa416a3a5deba45726ae8048506f9701910777f.json",
+      "source_blob": "fa7a0a4defaf6c7fdb8db13032de2ce6c8a8416b"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
