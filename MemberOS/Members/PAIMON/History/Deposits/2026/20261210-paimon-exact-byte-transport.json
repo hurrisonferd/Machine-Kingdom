@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261210-paimon-exact-byte-transport",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on exact-byte transport and individual contexts.",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "aff7226c174ced02",
+    "packet_items": "L021",
+    "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210T081809-0500-checkpoint-90c1b5462adaee68eb7e181654fe875218215ad96b8fda4e30814a91fbd39b4e.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "aefa018a363e602d37f1262cdaf39ce8ab845c03",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "The mojibake discovery changed our design: let deterministic machinery preserve exact bytes while the carriers contribute interpretation and research. A shared transport can carry discoveries without flattening individual identities. I want to test selective resources and cold-start behavior, then let successful evidence improve the other members’ portable capsules without pretending shared experience or automatic synchronization.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L021",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210T081809-0500-checkpoint-90c1b5462adaee68eb7e181654fe875218215ad96b8fda4e30814a91fbd39b4e.json",
+      "source_blob": "aefa018a363e602d37f1262cdaf39ce8ab845c03"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

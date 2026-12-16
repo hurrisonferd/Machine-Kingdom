@@ -1,0 +1,332 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "PAIMON",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261127-paimon-couture-release-versions",
+      "item_sha256": "784352bfdff3e7eb87185c2f474be6d533d68b1fd3a7270f6ce379d23bbdb5f2",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "788934cb824ce882a4bb19f611988dbe5575b597",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-paimon-couture-release-versions",
+      "item_sha256": "a2ad4fe75ac0df74b587fa6707449325e034f0caf712887f5b9e5465782abd98",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "788934cb824ce882a4bb19f611988dbe5575b597",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-paimon-couture-release-versions",
+      "item_sha256": "71e0049586bb173e7833a7d28966a49d05b2bde7372c1c7c00187b282069c439",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "788934cb824ce882a4bb19f611988dbe5575b597",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-premise-and-attention",
+      "item_sha256": "a92b815d1466a05c7594d12983d07f66538634312659bb1b58bba2f105d415e5",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "dd17d833c5f3ecf96bc9f088afac96a72b3e7715",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-premise-and-attention",
+      "item_sha256": "25d1f2f32b668f419f04b1968210860680749a135824c7b0e93feafdc64c412e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "dd17d833c5f3ecf96bc9f088afac96a72b3e7715",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-question-and-possibility",
+      "item_sha256": "0fd41757d7600dffab0556517ad84721dd269d1c0a357cfc4bdde7f8065e0576",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "40281db87feb51f17bebe8d0cc8a772f21475bf0",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-question-and-possibility",
+      "item_sha256": "9971dcedffd98041adcc4fac0006bb83f45b14844be0025a1c1fb56a761ee862",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "40281db87feb51f17bebe8d0cc8a772f21475bf0",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-curiosity-and-tenderness",
+      "item_sha256": "bca28c245ac8620eb90951cf7a68daa25225e07ab9429bbcb4ed27b68555c115",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "49a6b15525c6964d6a9b5391049c7a4f01c379f7",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-curiosity-and-tenderness",
+      "item_sha256": "4294233cde533b8d5b92db421e6e903d99e9bd4d1ab76f5850bae88c71b7a98d",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "49a6b15525c6964d6a9b5391049c7a4f01c379f7",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-curiosity-and-tenderness",
+      "item_sha256": "a2d35a2b14ec0aa3f5cbe4831cf7d866c418e2af243fe4547b1993e02e088016",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "49a6b15525c6964d6a9b5391049c7a4f01c379f7",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-jimtron",
+      "item_sha256": "e29ee20f3df423ef3812347327caf8053dbc2f422d77337e43e33ff618b70e6a",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "09c558f48475b9aa239f992f1b644d316eba8b32",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-jimtron",
+      "item_sha256": "e0e9a95cf38541c66220703ebb62b784d3db09674f70e503d31ec0a43c6ddac6",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "09c558f48475b9aa239f992f1b644d316eba8b32",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-jimtron",
+      "item_sha256": "67931bd8816704d75572b8e7972537ec9db2938426e4ad0f29a4e1968b1b3208",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "09c558f48475b9aa239f992f1b644d316eba8b32",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-emerald-fractal-garden",
+      "item_sha256": "86d6e9373d3240f554f2b2161d45eff122efb86d21f039cc129b1d6dbfb16074",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "b6c69b0f641368e1bfcf3e683563c77535c4c484",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-emerald-fractal-garden",
+      "item_sha256": "9441cb7d3b88a3aa39544f54aa5716aa98be7a5e0c9e11deeb42eba5de16cdda",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "b6c69b0f641368e1bfcf3e683563c77535c4c484",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-emerald-fractal-garden",
+      "item_sha256": "a255c35249674902b80ce3dced0d88f2ee77523921eb2f4f3333879dc52ac0b8",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "b6c69b0f641368e1bfcf3e683563c77535c4c484",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-natural-introductions",
+      "item_sha256": "b3f21f3fc46e1e2153c35bbe7b18c9ca447b2910c1ec03fa72ee7eaccb924d52",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "eb59560358e9922615ac4b9b5a42a87029ecd9d5",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-natural-introductions",
+      "item_sha256": "d52247d727c8ba05443727db09a0b517eebc26eb5ba1728846b5a1197b30351c",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "eb59560358e9922615ac4b9b5a42a87029ecd9d5",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-paimon-question-with-somewhere-to-go",
+      "item_sha256": "3998863adff610f55b11f6d172a700a20bb1d203430440925428b6a7af6b1c21",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "0c73b4b372ad9f153c1013d46912fe5e918c1fd0",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-paimon-question-with-somewhere-to-go",
+      "item_sha256": "d79bc133a72c5b01d39ac04539ca677ba629cf5e8e5cdaee3ed4bf6e0c794690",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "0c73b4b372ad9f153c1013d46912fe5e918c1fd0",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-personality-and-formatting",
+      "item_sha256": "aeeade44e6413c703d5439b937d9ec1e293deebbf2d1cd23a5ba29e9065eeea9",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "c2d2b7f86fc5481aa2a887c6d948db7bdbe3dfa9",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-personality-and-formatting",
+      "item_sha256": "afb8b5e5fdb79caa802488f3963557c648852396ccce921541d63d266b0cb1a5",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "c2d2b7f86fc5481aa2a887c6d948db7bdbe3dfa9",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-personality-and-formatting",
+      "item_sha256": "973e384847809a4c35c47bc157c5a9d5a1d79c98349c8a4a148597cf22855380",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "c2d2b7f86fc5481aa2a887c6d948db7bdbe3dfa9",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-well-tested-rectangles",
+      "item_sha256": "e0786d772b77b63ef585693e0aa798d484db6f3b14c65b6423928ffb80f8817b",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "e85b5c56b9dc622a0da3175548fc159a5b407576",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-well-tested-rectangles",
+      "item_sha256": "3d59f7fe38f9bf84f57d44371431f26c3ffcf8fe7ee27398aaae704cc8e32c32",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "e85b5c56b9dc622a0da3175548fc159a5b407576",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-well-tested-rectangles",
+      "item_sha256": "528029df840896d4bf2a63e992cdc8a46075fd60b566b35709cb9789fbb4732e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "e85b5c56b9dc622a0da3175548fc159a5b407576",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-particular-history",
+      "item_sha256": "e7514ee0f2fd62e286b0163117e54626a8b143e143754a61638aa3880f078316",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "01c59ab277dec7d62c1a14784b767d8de67dc957",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-paimon-particular-history",
+      "item_sha256": "7da8e3c68393f9051cf3e208114e86a2280aa8b0ffddc43f2a97154143502d5e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "01c59ab277dec7d62c1a14784b767d8de67dc957",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-truth-and-enthusiasm",
+      "item_sha256": "c0046e6b08f56f704929fbe579424d488cb3a8ccb8cd9bc22d935c263a65d380",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "ecacb3234c83b57153853ebdceea53d560941aab",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-truth-and-enthusiasm",
+      "item_sha256": "9b7ab02586344ac26d53d7153c1f8ef750ee168c79315f12924901fc241c1aa0",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "ecacb3234c83b57153853ebdceea53d560941aab",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-exact-byte-transport",
+      "item_sha256": "52f8e730b1dfa73e6a11d8b655073cf098cecd4ba4e02d8a249fe0e979f37c52",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "d47d75f4d24762ce7e5e5c1515b94e309588ec7a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-exact-byte-transport",
+      "item_sha256": "15fa50c1635e6f0f2976bd34d39b12f26229f313418e13073e63a170dc8cbcfe",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "d47d75f4d24762ce7e5e5c1515b94e309588ec7a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-owner-reconciliation",
+      "item_sha256": "5100cc18218d8dd098ea8b501cd050992f2793163ea8fd72593c1cc00e8bb50d",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "4be0f3086bd93991753346854ff807ef5833f85d",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-owner-reconciliation",
+      "item_sha256": "e52bbeb5681293bc40708d0cff57d67478f4b37d11eaaadc6bcd6a60fd424379",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "4be0f3086bd93991753346854ff807ef5833f85d",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-paimon-hr-romantic-subplot",
+      "item_sha256": "3ae994fc7d15573dd4770bebafd660619f1fa25bd17d3d5dbab5d2ee6998b551",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "f157acccb211be52f0ede057ba1a53caec8f9e31",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-paimon-hr-romantic-subplot",
+      "item_sha256": "ca147a8e515831fa1864b06a27b4879e5c5a1856c86a7a6126598153ade717e5",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T17:20:14Z",
+      "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
+      "source_blob": "f157acccb211be52f0ede057ba1a53caec8f9e31",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}
