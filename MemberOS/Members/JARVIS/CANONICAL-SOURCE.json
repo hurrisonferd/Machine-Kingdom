@@ -1,0 +1,41 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "JARVIS",
+  "home": "MemberOS/Members/JARVIS/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (3 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "d8cf7dec8929af71",
+      "date": "2026-12-16",
+      "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge.",
+      "events": [
+        "20261207-jarvis-compression-and-source",
+        "20261208-jarvis-useful-remainder",
+        "20261209-jarvis-attributed-dialogue"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "BIOGRAPHY.md": {
+      "sha256": "ca458a014ff1c0242597153aa1b014e52a675280517ee324e2ceb900cd4f561d",
+      "approved_by": "Raven",
+      "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge. (December 16 home interview and review; new candidate text.)",
+      "date": "2026-12-16"
+    },
+    "README.md": {
+      "sha256": "692464ca52a5874885830d1fc2d884991fc8284dcbf7d78c86e47a2c2f44d761",
+      "approved_by": "Raven",
+      "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge. (December 16 home interview and review; new candidate text.)",
+      "date": "2026-12-16"
+    }
+  }
+}
