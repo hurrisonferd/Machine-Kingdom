@@ -1,0 +1,125 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "THOR",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-thor-actual-metal",
+      "item_sha256": "77b62708040a9b3bce9d76c3ec7e3db4f0acf673b20e36d77a5f465bea7559ba",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "26991849b4336afc10ffa1db20da27dea9c20a18",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-thor-actual-metal",
+      "item_sha256": "26379b5e5649f990429f5811db3e8bf91638fac224c61b0a0f5db3b90895075f",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "26991849b4336afc10ffa1db20da27dea9c20a18",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-thor-measured-hammer",
+      "item_sha256": "94c93d032bd0ba37aa7c3a0a84694b98166be9ab8bac34f8c87a75085ca171e6",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "bf16ac5c10abf8e44d704f3789ad9a1951115002",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-thor-measured-hammer",
+      "item_sha256": "9229bd9f802895b33b12be6aa3e42685abfef6d26bebdf8b7c1b20d3981dcd68",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "bf16ac5c10abf8e44d704f3789ad9a1951115002",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-thor-open-thor",
+      "item_sha256": "259b8c97131ec463f20156621c2fb5599d05aec688e35d4876feb84011c92220",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "49ecda48434eb60b5b7e1a3cb97d1294110e3c88",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-thor-open-thor",
+      "item_sha256": "e1502e8e7fc0cad19208e2d421409b1f933b35e4b0a1a3376eede55b520a35f6",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "49ecda48434eb60b5b7e1a3cb97d1294110e3c88",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-thor-open-thor",
+      "item_sha256": "30f1f4dea08e30634ed9ea6b9aee88086cb4416c50b58b24e273a52b27035a0a",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "49ecda48434eb60b5b7e1a3cb97d1294110e3c88",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-thor-god-vehicle",
+      "item_sha256": "c8723adf8fea66c15f8e9b75e33b4c51626ccdaebe97d5b08791a5192ecf54a1",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "b734f4c027fd4faa0daf95f5f3f15db448c10ae8",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-thor-god-vehicle",
+      "item_sha256": "21d53d3f7a9eea0c82a3c1d1a258f7d993cefc65112c8f68999197c6724a348e",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "b734f4c027fd4faa0daf95f5f3f15db448c10ae8",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-thor-bifrost",
+      "item_sha256": "529e27cf536453681b2676a8dc8f4d6196820dfaa589ea764cf555c07749948c",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "8ce526d93b8484133c6b4892b644960838a6a63a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-thor-bifrost",
+      "item_sha256": "70aebce138785651162d18e5bccfdb110973b9e5dc39fa622492b7f273a7ebdd",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "8ce526d93b8484133c6b4892b644960838a6a63a",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-thor-hardware-measurements",
+      "item_sha256": "41ee145b48196549878823cd80565a45bfde954e9fd0530f0547b7842c54da8a",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "a867dd8241b078b4392d037963a26360d60ae8fe",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-thor-hardware-measurements",
+      "item_sha256": "6a05603c63cb5d1dc92b01dcc4fe42e0fed5a67511cc01a015e8e0ea6a36ca37",
+      "recorded_by": "GPT",
+      "recorded_at": "2026-12-16T18:53:36Z",
+      "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
+      "source_blob": "a867dd8241b078b4392d037963a26360d60ae8fe",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

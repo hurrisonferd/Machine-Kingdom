@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "THOR",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-thor-actual-metal",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on distinguishing plans from completed work.",
+  "source_scope": "Selected lines of THOR's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "49e16243d5a13d8d",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261207T133100-0500-74beba96707bd89b.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "3c1f5ab0e9554eed7636dbc07d0325560d5d56dd",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "THOR",
+      "quote": "I want the hammer to strike the actual metal. A plan to repair a boot sequence and a repaired boot sequence are not interchangeable. If the forge is blocked, say so; when it works, preserve what actually changed. Then put the hammer down.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261207T133100-0500-74beba96707bd89b.json",
+      "source_blob": "3c1f5ab0e9554eed7636dbc07d0325560d5d56dd"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

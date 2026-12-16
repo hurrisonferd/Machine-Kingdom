@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "THOR",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261210-thor-bifrost",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on transport and explicit scope.",
+  "source_scope": "Selected lines of THOR's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "49e16243d5a13d8d",
+    "packet_items": "L006",
+    "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261210T081809-0500-checkpoint-77235cd19e536dc13b0106643a4d0a2f104c522f8e116f53d4a0214e1b1d9a6d.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "faf022256b27c9283ccaaddf2a9acf7e73c09564",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "THOR",
+      "quote": "The new Bifrost round trip is a real component, not acceptance of the whole God Vehicle. Reuse Chat Sync, CarrierOS and the existing transport. Measure the next improvement by URL-free discovery and a useful returned research packet. Preserve the separate branch baselines, native execution holds and zero spending. A shorter operator command must still carry explicit scope.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L006",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/THOR/Deposits/2026/12/20261210T081809-0500-checkpoint-77235cd19e536dc13b0106643a4d0a2f104c522f8e116f53d4a0214e1b1d9a6d.json",
+      "source_blob": "faf022256b27c9283ccaaddf2a9acf7e73c09564"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
