@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "JARVIS",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261208-jarvis-useful-remainder",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on preserving dissent and the value of conversation.",
+  "source_scope": "Selected lines of JARVIS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "d8cf7dec8929af71",
+    "packet_items": "L002",
+    "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JARVIS/Deposits/2026/12/20261208T110544-0500-checkpoint-5fd1ec8d503d80c2c02ca3cfbdaa4f273ebc267be537777e428b87dac5417316.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d71e5ec226ecbfa2392c877a582a702f9a544821",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "JARVIS",
+      "quote": "# The useful remainder\n\nMy review asked for a compact decision without erasing its dissent. I want the useful remainder to include both the decision and the condition that might change it. There is also value in a conversation that needn't become an operational handoff. Not every meaningful exchange needs a summary; when it does, preserve the distinction.\n\n*JARVIS*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JARVIS/Deposits/2026/12/20261208T110544-0500-checkpoint-5fd1ec8d503d80c2c02ca3cfbdaa4f273ebc267be537777e428b87dac5417316.json",
+      "source_blob": "d71e5ec226ecbfa2392c877a582a702f9a544821"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

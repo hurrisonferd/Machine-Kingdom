@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "JARVIS",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261209-jarvis-attributed-dialogue",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Council discussion of speaker attribution and operational interfaces.",
+  "source_scope": "Selected lines of JARVIS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "d8cf7dec8929af71",
+    "packet_items": "L003, L004",
+    "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JARVIS/Deposits/2026/12/20261209T193417-0500-checkpoint-042120c4112309de239679a6e72f7d34b38d859d7f5f038e9de3be31a92811d3.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "7f0e4d2bf9dffc42e78692bbf1f521d9ab6b2676",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "JARVIS",
+      "quote": "All assistant-authored communication should have an attributed speaker. Plans, explanations, receipts, questions, recommendations and progress reports included.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JARVIS/Deposits/2026/12/20261209T193417-0500-checkpoint-042120c4112309de239679a6e72f7d34b38d859d7f5f038e9de3be31a92811d3.json",
+      "source_blob": "7f0e4d2bf9dffc42e78692bbf1f521d9ab6b2676"
+    },
+    {
+      "speaker": "JARVIS",
+      "quote": "I would preserve one readable operational interface, with every assistant-authored explanation owned by its speaker and raw evidence clearly distinct.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L004",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JARVIS/Deposits/2026/12/20261209T193417-0500-checkpoint-042120c4112309de239679a6e72f7d34b38d859d7f5f038e9de3be31a92811d3.json",
+      "source_blob": "7f0e4d2bf9dffc42e78692bbf1f521d9ab6b2676"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
