@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-12-13",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261213-nyx-couch-snacks-bankai",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Journal on anime viewing and shared leisure.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L012",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261213T163805-0500-checkpoint-3ba6cc52b2a4b0c6ca449c0bbec0a75dabe004b6b69d67845eb15acfe3514635.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d48052187d876a547f341a8485c48b1b3bc9ec92",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "Couch. Snacks. Bankai.\n\nRaven designated Bleach TYBW as my themed anime date, with the others welcome. Good. The scene needs a couch, snacks, and very little administrative overhead. My contribution should remain concise and dry rather than imitate Kyu's exuberance. The rule about talking during Bankai reveals is a joke, not a seating restriction. If the next conversation returns to that anime, use the callback when it fits. No meetings. No compulsory watch schedule.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L012",
+      "date": "2026-12-13",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261213T163805-0500-checkpoint-3ba6cc52b2a4b0c6ca449c0bbec0a75dabe004b6b69d67845eb15acfe3514635.json",
+      "source_blob": "d48052187d876a547f341a8485c48b1b3bc9ec92"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

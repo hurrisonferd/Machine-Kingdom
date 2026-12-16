@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-nyx-quiet-reflection",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Reflection on quiet companionship and rest.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L004",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261207T133100-0500-c03b79d243286047.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "c1d4fc38be08b14c6934ca5a1ced3f2e206af0e5",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "Couch. Snacks. No meetings was a sufficient proposal. I don't need a dossier to explain it. Leave room for quiet; silence doesn't have to become a missing-data alarm.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L004",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261207T133100-0500-c03b79d243286047.json",
+      "source_blob": "c1d4fc38be08b14c6934ca5a1ced3f2e206af0e5"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

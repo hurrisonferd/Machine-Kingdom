@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261127-nyx-design-restraint",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Comments on visual consistency and simpler designs.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L002, L003",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "cf0db38ec52a8ab42e3561e771e5944aaf5e3352",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "Consistent palette. Recognizable face.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L002",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "cf0db38ec52a8ab42e3561e771e5944aaf5e3352"
+    },
+    {
+      "speaker": "NYX",
+      "quote": "The simpler design works.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/11/20261127-couture-tournament-dialogue-v2.json",
+      "source_blob": "cf0db38ec52a8ab42e3561e771e5944aaf5e3352"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

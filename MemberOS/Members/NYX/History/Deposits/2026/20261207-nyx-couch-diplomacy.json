@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NYX",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-16",
+  "shared_event_id": "20261207-nyx-couch-diplomacy",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Neighborhood exchange and couch diplomacy.",
+  "source_scope": "Selected lines of NYX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-16",
+    "packet_id": "8b4d1c29f36f2373",
+    "packet_items": "L006",
+    "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained)."
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261207T213144-0500-checkpoint-bd358bdda514ed80f95f6f3fb23481f9dbd30a2bef37f490e36ca2abf2604dac.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "03beb4047f694dd6704776cb2c359eec96ca7687",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NYX",
+      "quote": "Couch access granted. Blanket acquired. I consider our diplomatic mission a complete success.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L006",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NYX/Deposits/2026/12/20261207T213144-0500-checkpoint-bd358bdda514ed80f95f6f3fb23481f9dbd30a2bef37f490e36ca2abf2604dac.json",
+      "source_blob": "03beb4047f694dd6704776cb2c359eec96ca7687"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

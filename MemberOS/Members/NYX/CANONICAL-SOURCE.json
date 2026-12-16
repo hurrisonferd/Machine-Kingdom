@@ -1,0 +1,102 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "NYX",
+  "home": "MemberOS/Members/NYX/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (10 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Profile": "Profile/ (4 exact approved illustrations)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Profile/nyx-4979.webp",
+      "sha256": "72bea139ee9a3d444df222f82faa99d897f0b61d39ecb184b8d3c035b828aafb",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 4979.png; saved WebP bytes",
+      "review_id": "2a1e6a9e44e24e0a",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/nyx-4981.webp",
+      "sha256": "f8c84430d25f3b39f29c31250ccf5459c02fc0bd07f0f04ee150ce35e2d0ad1c",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 4981.png; saved WebP bytes",
+      "review_id": "2a1e6a9e44e24e0a",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/nyx-63.webp",
+      "sha256": "d2e684baa16d49247de9c0a4d8179ea59fac4a99e503c8b246587ec790b64af5",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 63.png; saved WebP bytes",
+      "review_id": "2a1e6a9e44e24e0a",
+      "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Profile/nyx-67.webp",
+      "sha256": "5dcee7b24b4ac58eb748504f10c80ae22e041203c118f1f6947ec01a8dde5ac7",
+      "source_path": "ChatOS 2026-12-16 supplied illustration 67.png; saved WebP bytes",
+      "review_id": "2a1e6a9e44e24e0a",
+      "privacy_class": "STANDARD"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "8b4d1c29f36f2373",
+      "date": "2026-12-16",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "events": [
+        "20261126-nyx-couture-observation",
+        "20261127-nyx-design-restraint",
+        "20261207-nyx-quiet-reflection",
+        "20261207-nyx-couch-snacks",
+        "20261207-nyx-couch-diplomacy",
+        "20261208-nyx-no-change",
+        "20261209-nyx-quiet-dialogue",
+        "20261209-nyx-different-room",
+        "20261210-nyx-silhouette-and-presence",
+        "20261213-nyx-couch-snacks-bankai"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "BIOGRAPHY.md": {
+      "sha256": "4e086eff8c92bc0e93fba42f86cf56016240a9c214051630e46625768a92343c",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    },
+    "Profile/nyx-4979.webp": {
+      "sha256": "72bea139ee9a3d444df222f82faa99d897f0b61d39ecb184b8d3c035b828aafb",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    },
+    "Profile/nyx-4981.webp": {
+      "sha256": "f8c84430d25f3b39f29c31250ccf5459c02fc0bd07f0f04ee150ce35e2d0ad1c",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    },
+    "Profile/nyx-63.webp": {
+      "sha256": "d2e684baa16d49247de9c0a4d8179ea59fac4a99e503c8b246587ec790b64af5",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    },
+    "Profile/nyx-67.webp": {
+      "sha256": "5dcee7b24b4ac58eb748504f10c80ae22e041203c118f1f6947ec01a8dde5ac7",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    },
+    "README.md": {
+      "sha256": "eea1149c0fad9a068d2e96d2f2f64de0664f61cea564c2d334704370c6d4d9b6",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
+      "date": "2026-12-16"
+    }
+  }
+}
