@@ -11,7 +11,7 @@ history and review of the ledger change are the protection there.
 
 Ported from Jarvis-Private (MemberOS/Runtime/member_public_packet.py, characterization part).
 
-Usage: python MemberOS/Runtime/member_packet.py MEMBER
+Usage: python MemberOS/Runtime/member_packet.py MEMBER [--profile directory|hot|warm|full|audit] [--with-content]
 """
 from __future__ import annotations
 
@@ -98,8 +98,121 @@ def packet(root: Path, member: str) -> dict[str, Any]:
             "private_continuity": "OFF"}
 
 
+PROFILES = ("directory", "hot", "warm", "full", "audit")
+HOT_DIALOGUE = 12
+WARM_DIALOGUE = 24
+
+
+def _owner_value(home_path: Path, label: str) -> str | None:
+    path = home_path / "Identity" / "identity.md"
+    if not path.is_file():
+        return None
+    prefix = f"- {label.lower()}:"
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip().lower().startswith(prefix):
+            return line.split(":", 1)[1].strip()
+    return None
+
+
+def _readme_symbol(home_path: Path) -> str | None:
+    path = home_path / "README.md"
+    if not path.is_file():
+        return None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            words = line[2:].strip().split()
+            return words[0] if words else None
+    return None
+
+
+def _rooms(home_path: Path) -> list[str]:
+    out = []
+    for path in sorted(home_path.iterdir()):
+        if path.is_dir() and path.name not in ("History", "Approvals") and any(path.iterdir()):
+            out.append(path.name)
+    return out
+
+
+def _directory(home_path: Path, member: str, section: dict[str, Any]) -> dict[str, Any]:
+    owner_symbol = _owner_value(home_path, "Symbol")
+    owner_color = _owner_value(home_path, "Color")
+    symbol = owner_symbol or _readme_symbol(home_path)
+    return {
+        "member": member,
+        "display_name": member,
+        "symbol": symbol,
+        "symbol_source": "Identity/identity.md" if owner_symbol else ("README.md" if symbol else None),
+        "color": owner_color,
+        "color_status": "APPROVED" if owner_color else "HOLD",
+        "color_source": "Identity/identity.md" if owner_color else None,
+        "items": sum(len(section.get(k) or []) for k in PREFIX),
+        "rooms": _rooms(home_path),
+    }
+
+
+def _recent(section: dict[str, Any], limit: int) -> list[dict[str, Any]]:
+    rows = list(enumerate(section.get("dialogue") or []))
+    rows.sort(key=lambda pair: (str(pair[1].get("date") or ""), pair[0]))
+    return [row for _, row in rows[-limit:]]
+
+
+def profile_packet(root: Path, member: str, profile: str = "full", with_content: bool = False) -> dict[str, Any]:
+    """Load only what a turn needs. `full` is byte-identical to packet()."""
+    if profile == "full":
+        return packet(root, member)
+    if profile not in PROFILES:
+        raise ValueError(f"unknown profile: {profile!r}")
+    canonical = canonical_member(member)
+    home_path = home(root, canonical)
+    if not home_path.is_dir():
+        return {"member": canonical, "profile": profile, "state": "NO_HOME", "private_continuity": "OFF"}
+    section = characterization(root, canonical)
+    if profile == "directory":
+        return {"member": canonical, "profile": profile,
+                "content": _directory(home_path, canonical, section), "private_continuity": "OFF"}
+    if profile == "hot":
+        content = _directory(home_path, canonical, section)
+        content["dialogue"] = [r["text"] for r in _recent(section, HOT_DIALOGUE)]
+        prosody = home_path / "Prosody"
+        if prosody.is_dir():
+            content["prosody"] = {p.name: p.read_text(encoding="utf-8")
+                                  for p in sorted(prosody.glob("*.md"))}
+        return {"member": canonical, "profile": profile, "content": content, "private_continuity": "OFF"}
+    if profile == "warm":
+        content = _directory(home_path, canonical, section)
+        content["events"] = [{"event": r.get("event"), "date": r.get("date"), "text": r.get("text")}
+                             for r in section.get("history_events") or []]
+        content["dialogue"] = [{"event": r.get("event"), "date": r.get("date"), "text": r.get("text")}
+                               for r in _recent(section, WARM_DIALOGUE)]
+        return {"member": canonical, "profile": profile, "content": content, "private_continuity": "OFF"}
+    evidence = {
+        "member": canonical,
+        "status": section.get("status"),
+        "ledger_sha256": section.get("ledger_sha256"),
+        "counts": section.get("counts"),
+        "private_continuity": section.get("private_continuity"),
+        "rows": [{"event": r.get("event"), "kind": r.get("kind"), "item_sha256": r.get("item_sha256"),
+                  "source_blob": r.get("source_blob"), "source_path": r.get("source_path")}
+                 for key in PREFIX for r in section.get(key) or []],
+    }
+    out = {"member": canonical, "profile": "audit", "evidence": evidence, "private_continuity": "OFF"}
+    if with_content:
+        out["characterization"] = section
+    return out
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    args = sys.argv[1:]
+    if not args:
         print(__doc__)
         sys.exit(2)
-    print(json.dumps(packet(repo_root(), sys.argv[1]), indent=2, ensure_ascii=False))
+    member = args[0]
+    profile = "full"
+    if "--profile" in args:
+        index = args.index("--profile")
+        profile = args[index + 1] if index + 1 < len(args) else ""
+    if profile not in PROFILES:
+        print(f"unknown profile: {profile!r}; choose from {', '.join(PROFILES)}")
+        sys.exit(2)
+    print(json.dumps(profile_packet(repo_root(), member, profile, "--with-content" in args),
+                     indent=2, ensure_ascii=False))
