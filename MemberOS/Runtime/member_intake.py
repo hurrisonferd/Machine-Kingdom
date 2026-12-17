@@ -112,6 +112,12 @@ def held_file(rel: str, holds: dict[str, Any]) -> bool:
     return any(Path(name).match(g) or Path(rel).match(g) for g in holds.get("held_files", []))
 
 
+def refuse_held(member: str, holds: dict[str, Any]) -> None:
+    """A held member is not surveyed. The reason stays in the private holds file."""
+    if member in (holds.get("held_members") or {}):
+        raise IntakeError(f"{member} is held: {holds['held_members'][member]}")
+
+
 def secrets(text: str) -> list[str]:
     """Blackwall's patterns, for text that is not yet a file."""
     found = [p.pattern[:24] for p in bw.CREDENTIAL_PATTERNS if p.search(text)]
@@ -204,8 +210,7 @@ def survey(member: str, archive: Path, out: Path, root: Path) -> dict[str, Any]:
     if out == root or root in out.parents:
         raise IntakeError("the work folder must be outside this repository: nothing unapproved is written here")
     holds = load_holds(archive)
-    if member in (holds.get("held_members") or {}):
-        raise IntakeError(f"{member} is held: {holds['held_members'][member]}")
+    refuse_held(member, holds)
     gate = _archive_gate(archive)
     ev = gate.evaluate(archive, member)
     lines = []
