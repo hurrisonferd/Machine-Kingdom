@@ -1,18 +1,18 @@
 # Steam library — known games
 
-Snapshot: 2026-12-17. Source: fifteen photographs of Raven's Steam Deck, numbered S01–S15 in capture order. Titles are transcribed from the Installed tab, with obvious cover-title capitalization normalized. Repeated tiles are counted once. Sizes are displayed install sizes, not download sizes.
+Snapshot: 2026-12-17. Source: sixteen photographs of Raven's Steam Deck, numbered S01–S16 in capture order, with Raven's follow-up title identifications and installation report. Titles are transcribed from the Installed tab, with obvious cover-title capitalization normalized. Repeated tiles are counted once. Sizes are displayed install sizes, not download sizes.
 
 | Steam interface count | Total |
 | --- | ---: |
 | All games | 424 |
 | Installed | 80 |
-| Favorites | 114 |
+| Favorites | 149 (S16; earlier S01–S15: 114) |
 | Great on Deck | 157 |
 | Collections | 3 |
 
-Coverage: 76 distinct visible tiles; 74 identified titles, 2 unidentified tiles. Four of the reported 80 installed entries are not visible. The remaining library and individual favorite status are not established by these photos.
+Coverage: 80 catalogue entries; 79 distinct visible tiles identified (Calico confirmed by Raven), plus Cyberpunk 2077, reported by Raven as installing and believed to be the remaining entry. Its installation and inclusion in the displayed count are not independently verified. The remaining library and individual favorite status are not established by these photos.
 
-## Identified installed titles
+## Identified installed titles and reported installation
 
 | Game | Displayed size | Source |
 | --- | --- | --- |
@@ -20,11 +20,14 @@ Coverage: 76 distinct visible tiles; 74 identified titles, 2 unidentified tiles.
 | Backpack Battles | 341.77 MB | S14 |
 | BALL x PIT | 605.93 MB | S12 |
 | Borderlands 2 | 12.1 GB | S03 |
+| Bot Vice | 61.3 MB | S16 |
+| Calico | 1,009.29 MB | S11; Raven confirmed title |
 | Caravan SandWitch | 3.04 GB | S08 |
 | Cassette Beasts | 1.05 GB | S11 |
 | Chained Echoes | 971.86 MB | S11 |
 | Chivalry 2 | 26.62 GB | S02 |
 | Cryptmaster | 1.88 GB | S09 |
+| Cyberpunk 2077 | Installing (reported); size not established | Raven (reported, not visible) |
 | Dead Estate | 771.69 MB | S11 |
 | Death Must Die | 2.58 GB | S08 |
 | DeathSpank: Thongs of Virtue | 1.38 GB | S10 |
@@ -45,12 +48,14 @@ Coverage: 76 distinct visible tiles; 74 identified titles, 2 unidentified tiles.
 | Kingdom of Night | 555.3 MB | S13 |
 | Lunacid | 1.44 GB | S09 |
 | Maneater | 17.53 GB | S03 |
+| Marble It Up! Ultra | 1.12 GB | S11 |
 | Mecha Chameleon | 3.47 GB | S06 |
 | Megabonk | 539.7 MB | S13 |
 | Mortal Sin | 3.32 GB | S07 |
 | My Card Is Better Than Your Card! | 1.98 GB | S08 |
 | Nightmare Kart | 624.64 MB | S12 |
 | Nitro Kid | 1.51 GB | S09 |
+| NO-SKIN | 72.77 MB | S16 |
 | Noita | 1.53 GB | S09 |
 | Nova Drift | 812.77 MB | S11 |
 | Party Animals | 11.64 GB | S04 |
@@ -71,9 +76,10 @@ Coverage: 76 distinct visible tiles; 74 identified titles, 2 unidentified tiles.
 | Sleeping Dogs | 16.51 GB | S03 |
 | Sonic Frontiers | 38.66 GB | S02 |
 | Stacklands | 690.88 MB | S12 |
-| Star of Providence | Not legible | S15 |
+| Star of Providence | 230.36 MB | S15–S16 |
 | SteamWorld Heist II | 3.76 GB | S06 |
 | SUPER DRAGON BALL HEROES WORLD MISSION | 3.27 GB | S07 |
+| Super Galaxy Squadron EX Turbo | 90.38 MB | S16 |
 | Superflight | 129.98 MB | S15 |
 | The Life and Suffering of Sir Brante | 3.26 GB | S07 |
 | Tiny Rogues | 606.16 MB | S12 |
@@ -90,13 +96,6 @@ Coverage: 76 distinct visible tiles; 74 identified titles, 2 unidentified tiles.
 | WARRIORS: Abyss | 3.42 GB | S06 |
 | WORLD OF HORROR | 827.93 MB | S11 |
 | Yakuza Kiwami 2 | 60.39 GB | S01 |
-
-## Unidentified visible entries
-
-| Source | Position | Displayed size | Note |
-| --- | --- | --- | --- |
-| S11 | Upper row, second tile | 1.12 GB | Multicolored cover, lettering includes ULTRA; exact title not confirmed. |
-| S11 | Upper row, fourth tile | 1,009.29 MB | Pastel illustration of two characters; title not visible. |
 
 Original photos are retained privately by Raven, not distributed in this repository. Source labels identify capture order only; they contain no account identifiers or private file links.
 
