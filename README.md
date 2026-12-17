@@ -15,7 +15,8 @@ Agents and AI models: start with [`AGENTS.md`](AGENTS.md).
 This repository is public. Every change passes the Blackwall publication gate
 (`RavenOS/BlackwallOS/`) before it reaches `main`.
 
-Status: wave 0, the skeleton. Elf homes arrive in reviewed waves from the private archive.
+Status: wave 2b. Member homes are live under [`MemberOS/Members/`](MemberOS/Members/); [`KINGDOM.json`](KINGDOM.json)
+carries the current pointer.
 
 Code is licensed under the Apache License 2.0 (see `LICENSE` and `NOTICE`). Elf content (`MemberOS/Members/`
 and `MemberOS/Events/`) is licensed CC BY-NC 4.0 (see `MemberOS/CONTENT-LICENSE.md`). Project home text
