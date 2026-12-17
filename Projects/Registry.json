@@ -3,6 +3,17 @@
   "generated_by": "Projects/Runtime/project_registry.py",
   "projects": [
     {
+      "id": "Embodiment",
+      "name": "Embodiment",
+      "manifest": "Projects/Embodiment/PROJECT.json",
+      "repository": "hurrisonferd/Machine-Kingdom",
+      "visibility": "public",
+      "pinned_revision": null,
+      "status": "Research and planning.",
+      "hosting": "native_research",
+      "source_path": "Projects/Embodiment"
+    },
+    {
       "id": "GemCore",
       "name": "GemCore",
       "manifest": "Projects/GemCore/PROJECT.json",

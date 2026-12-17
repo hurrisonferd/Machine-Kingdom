@@ -118,3 +118,11 @@ Recruit members naturally according to the task. The roster is not a mandatory r
 Preserve GOLD, Blackwall, ACPv4, Shinto Care Law, publication holds and zero additional spending. Carrier access does not grant authority to modify repositories, publish material or merge changes.
 
 Private continuity remains off unless authorized by Raven. Distinguish reported findings from independently verified results.
+
+## Native research projects
+
+As a narrow exception to independent project hosting, Raven may authorize research-only projects to reside natively within Machine Kingdom. Such projects use hosting: native_research, repository: hurrisonferd/Machine-Kingdom, visibility: public, source_path matching their project home, and pinned_revision: null. Their revision is established by the containing Machine Kingdom commit.
+
+Native research projects remain subject to exact-text publication approval, Blackwall, generated registry validation and existing ownership boundaries. This exception does not authorize application source, builds, private material or unapproved assets. Independent implementation repositories may be established later with Raven's authorization.
+
+Embodiment is the initial native research project under this exception.

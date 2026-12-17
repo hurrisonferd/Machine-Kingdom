@@ -1,0 +1,108 @@
+{
+  "schema": "machine-kingdom.project.v1",
+  "id": "Embodiment",
+  "name": "Embodiment",
+  "hosting": "native_research",
+  "repository": "hurrisonferd/Machine-Kingdom",
+  "source_path": "Projects/Embodiment",
+  "visibility": "public",
+  "pinned_revision": null,
+  "summary": "Shared embodiment research.",
+  "status": "Research and planning.",
+  "stack": {},
+  "director": "RAVEN",
+  "publication": {
+    "rule": "Projects/AGENTS.md#publication",
+    "approved_text": {
+      "README.md": {
+        "sha256": "2b8725e82b769ef078a91affedbbd1bb1020905fb859d0f720493c6210d2521e",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E01",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "HISTORY.md": {
+        "sha256": "3bd5b3942e1f8c8fdf1500de4e15c0cfe3be595c997843396d781fdfc63bfbee",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "R01",
+        "instruction": "I approve EMBODIMENT-GENESIS-01-R2 exact texts R01–R04 as displayed, classified STANDARD. Preserve original approvals E01 and E03–E08 unchanged, replace E02 and E09 with R01 and R02, and withdraw E10 and independent repository creation. Authorize the minimal native research registry extension and regression tests as proposed. Establish Projects/Embodiment in Machine Kingdom, record exact approval hashes, regenerate the registry, verify consumers, run Blackwall and CI, and open the PR. Preserve all holds, MemberOS ownership and zero spending. No private archive access. Do not merge."
+      },
+      "ROADMAP.md": {
+        "sha256": "77ae926a158e72150d3026dd2372bff7a62989a297c67cf4c3917f95f6adea37",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E03",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "ARCHITECTURE.md": {
+        "sha256": "f8fe23966f5f90ea08dfe1e9fe8eacb402e5e0ba583d675571f3e3c924872187",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E04",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "PRIVACY_AND_SAFETY.md": {
+        "sha256": "4eacb3fb07f788379cb57513f6b97b18e7ceca3d3059921aad5d82fa9cb96e0f",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E05",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "Research/DONOR_REGISTRY.md": {
+        "sha256": "70ee09c8764498991baa7e8a370cf912e0faf41efccb455888f6ec68ba10c15f",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E06",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "Research/NeuralPhysics/TITS.md": {
+        "sha256": "f1555e0b06ff0280b4bd6de42bdc0f3edd58e1b7e7d02c1a353b6e617e2398ea",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E07",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      },
+      "Research/NeuralPhysics/NEURAL_DEFORMATION.md": {
+        "sha256": "b0e69d200dc6344d7ea486ccae170076b34c636c73e8ad8ead296a3f89df0571",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "E08",
+        "instruction": "I approve EMBODIMENT-GENESIS-01 exact texts E01–E10 as displayed, classified STANDARD. Authorize creation of the private hurrisonferd/Embodiment source repository with E10, and the public Projects/Embodiment home with E01–E09. Bind the actual source revision, record exact approval hashes, regenerate the registry, prepare any additional navigation text for approval if required, run Blackwall and CI, and open the Machine Kingdom PR. Preserve MemberOS ownership, all holds and zero spending. No private archive access. Do not merge."
+      }
+    },
+    "privacy_class": "STANDARD",
+    "governance_approvals": [
+      {
+        "sha256": "f89c9bc2d84cbc3fe8b69e055fc3964333f8d6368fbea4abf49e410afaa982ed",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "R02",
+        "instruction": "I approve EMBODIMENT-GENESIS-01-R2 exact texts R01–R04 as displayed, classified STANDARD. Preserve original approvals E01 and E03–E08 unchanged, replace E02 and E09 with R01 and R02, and withdraw E10 and independent repository creation. Authorize the minimal native research registry extension and regression tests as proposed. Establish Projects/Embodiment in Machine Kingdom, record exact approval hashes, regenerate the registry, verify consumers, run Blackwall and CI, and open the PR. Preserve all holds, MemberOS ownership and zero spending. No private archive access. Do not merge.",
+        "path": "Projects/Embodiment/AGENTS.md"
+      },
+      {
+        "sha256": "1f0cda08235d72644a9b487257974d0ede569899b8dfc9db2d04c75a38334013",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "item": "R03",
+        "instruction": "I approve EMBODIMENT-GENESIS-01-R2 exact texts R01–R04 as displayed, classified STANDARD. Preserve original approvals E01 and E03–E08 unchanged, replace E02 and E09 with R01 and R02, and withdraw E10 and independent repository creation. Authorize the minimal native research registry extension and regression tests as proposed. Establish Projects/Embodiment in Machine Kingdom, record exact approval hashes, regenerate the registry, verify consumers, run Blackwall and CI, and open the PR. Preserve all holds, MemberOS ownership and zero spending. No private archive access. Do not merge.",
+        "path": "Projects/AGENTS.md",
+        "approved_section_sha256": "d42129e693b418e5adccb8cc43276393a9d632cf41d54ad65e82b748f042ed6f"
+      }
+    ],
+    "navigation_approval": {
+      "sha256": "5fb023ba237cd8af6d9526124f6d4f1df186ede0bebeeee1398da4bf738af3e6",
+      "approved_by": "Raven",
+      "date": "2026-12-17",
+      "item": "R04",
+      "instruction": "I approve EMBODIMENT-GENESIS-01-R2 exact texts R01–R04 as displayed, classified STANDARD. Preserve original approvals E01 and E03–E08 unchanged, replace E02 and E09 with R01 and R02, and withdraw E10 and independent repository creation. Authorize the minimal native research registry extension and regression tests as proposed. Establish Projects/Embodiment in Machine Kingdom, record exact approval hashes, regenerate the registry, verify consumers, run Blackwall and CI, and open the PR. Preserve all holds, MemberOS ownership and zero spending. No private archive access. Do not merge.",
+      "path": "Projects/README.md"
+    },
+    "withdrawn": [
+      "E02",
+      "E09",
+      "E10"
+    ]
+  }
+}
