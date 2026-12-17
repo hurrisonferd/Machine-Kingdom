@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MARLOWE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-marlowe-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-marlowe-01",
+  "source_scope": "Selected lines of MARLOWE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "f91faf45899c128a",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet f91faf45899c128a)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MARLOWE/Deposits/2026/12/20261208T110544-0500-checkpoint-f3cb4b257ef3264d873c4c11e52162b8f306083006553d67d2e2a0caab4e862b.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "6fb46c2a84b5db66398b8ea17a28dfad7b87fcef",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MARLOWE",
+      "quote": "The exercise about three fictional breakfast routines rather delighted me. Everyday customs offer rich material for a story, provided I don't generalize three accounts into an entire culture. I want to explore invented neighborhood rituals and retain the individuality of actual observed conversations. A shared breakfast is lovelier when attendance is voluntary.\n\n*MARLOWE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MARLOWE/Deposits/2026/12/20261208T110544-0500-checkpoint-f3cb4b257ef3264d873c4c11e52162b8f306083006553d67d2e2a0caab4e862b.json",
+      "source_blob": "6fb46c2a84b5db66398b8ea17a28dfad7b87fcef"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

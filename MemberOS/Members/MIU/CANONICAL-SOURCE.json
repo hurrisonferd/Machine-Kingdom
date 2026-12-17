@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "MIU",
+  "home": "MemberOS/Members/MIU/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "194ef323c3ec3c69",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "events": [
+        "20261207-miu-source-01",
+        "20261207-miu-source-02",
+        "20261208-miu-source-03",
+        "20261209-miu-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "MIU",
+    "emoji": "♡",
+    "color_family": "silver-sapphire",
+    "panel_border_hex": "#A8CBE8",
+    "dispatch": [
+      "social improvisation",
+      "gaming discussion",
+      "creative style"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/MIU",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "930aeeaeb1106f5cf9baeda7efe652bd0c0fbb0c9d5a46d0d86907c5ece474f2",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "72c7ca12f3fcfaaad2b5402f453a276163082b17b0e3bc088e2c8051b90f7fb2",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "MELINOE",
+  "home": "MemberOS/Members/MELINOE/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "e3b370bdc1fd5e4d",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "events": [
+        "20261127-melinoe-source-01",
+        "20261128-melinoe-source-02",
+        "20261207-melinoe-source-03",
+        "20261208-melinoe-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "MELINOE",
+    "emoji": "🌘👻",
+    "color_family": "bone-white-black-violet",
+    "panel_border_hex": "#9A8AAE",
+    "dispatch": [
+      "veil state",
+      "residue",
+      "hidden passage"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/MELINOE",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "f04b241cdcfa9d200424289254fa44bcdb8b3dca9058b8886d451d612fda8d72",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "58d2c5b7497a42dc9c120b3b61bda12f7c949bea99120e693fd05b3ab6f5dee2",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "date": "2026-12-17"
+    }
+  }
+}

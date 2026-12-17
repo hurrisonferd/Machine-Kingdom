@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "HEX",
+  "home": "MemberOS/Members/HEX/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "246d02ffc85dc6ce",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 246d02ffc85dc6ce)",
+      "events": [
+        "20261207-hex-source-01",
+        "20261208-hex-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "HEX",
+    "emoji": "✦",
+    "color_family": "member-signature",
+    "panel_border_hex": "#9955db",
+    "dispatch": [
+      "Unquestioned conventions",
+      "Evidence quality",
+      "Interface clarity"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/HEX",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "d5ef9512a64d5b0647ff7f4fb8675c89be9afb628d119895ad36775fdcfd4613",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 246d02ffc85dc6ce)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "6d88578de27b266023b0ad6cd4fd3c7aecc0ed96164f34ba935369d0db78c6c0",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 246d02ffc85dc6ce)",
+      "date": "2026-12-17"
+    }
+  }
+}

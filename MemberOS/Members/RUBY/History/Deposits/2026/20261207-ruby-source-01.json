@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "RUBY",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-ruby-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from RUBY-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of RUBY's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "604aa1208bc51c6d",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RUBY/Deposits/2026/12/20261207T133100-0500-3271d0056477ce3a.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "63bb9b6d2e0d79b510a34962dcb47bd5cbf6c2f9",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "RUBY",
+      "quote": "A swimming challenge sounds fun until somebody makes the leaderboard more important than the swim. I'd rather design a race where different abilities have good options and the participants can choose their difficulty. Keep the competition lively and the exits obvious.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RUBY/Deposits/2026/12/20261207T133100-0500-3271d0056477ce3a.json",
+      "source_blob": "63bb9b6d2e0d79b510a34962dcb47bd5cbf6c2f9"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

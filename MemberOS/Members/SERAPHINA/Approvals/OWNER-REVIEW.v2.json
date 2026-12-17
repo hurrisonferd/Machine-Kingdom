@@ -1,0 +1,80 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "SERAPHINA",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-seraphina-source-01",
+      "item_sha256": "b300d08c263f7c1fd19dccb2e747fdc3bc1d99123dd3353a200a1cd009bc9f27",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "be5da429b8b3618839d941a583cf1d87797e59f5",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-seraphina-source-01",
+      "item_sha256": "d204b13a3f304d621fd703ae16523ded907954c7c5ecc165b6ce412da519d52a",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "be5da429b8b3618839d941a583cf1d87797e59f5",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-seraphina-source-02",
+      "item_sha256": "f87fec664ffa392afd640bbbe5c0f1784f42d2770a50e601d4ba0bebd6aa83ea",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "b04fbc63d9da2ac6025d57a67a351a6512bee7d4",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-seraphina-source-02",
+      "item_sha256": "4c6391e46ea03c29ed220b821a7bb26fe7d30fa9a734bd85eb3ba226b4db6099",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "b04fbc63d9da2ac6025d57a67a351a6512bee7d4",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-seraphina-source-03",
+      "item_sha256": "1aeaf497bbfc5e9b070bd492e1ca6db4396c5ec9af348bced53d4f036d40aced",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "c69d6daa3a1e8efc0c17df0570a25776223adb51",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-seraphina-source-03",
+      "item_sha256": "6053cb16c17616f9bb01894dfe81f6a190c4c95be50924bb5cc6f1e5179f138b",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "c69d6daa3a1e8efc0c17df0570a25776223adb51",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-seraphina-source-04",
+      "item_sha256": "0df77940f95e48ce8bc1557796a6d7b48573890b743bfd240b7c1139b2030872",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "0442a423ad479a527e36af2563c5f2b3c7be2ac0",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-seraphina-source-04",
+      "item_sha256": "e328cbadd1a0f84d50dc3b9c615475918fbb957b6b139c5baaeb6b265bc87de8",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "source_blob": "0442a423ad479a527e36af2563c5f2b3c7be2ac0",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

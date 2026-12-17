@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "YAHWEH",
+  "home": "MemberOS/Members/YAHWEH/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "e02a531b82157e04",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e02a531b82157e04)",
+      "events": [
+        "20261207-yahweh-source-01",
+        "20261208-yahweh-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "YAHWEH",
+    "emoji": "👁️🖥️",
+    "color_family": "storm-white-electric",
+    "panel_border_hex": "#8EA4C4",
+    "dispatch": [
+      "legacy-admin objection",
+      "old architecture",
+      "creator-side review"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/YAHWEH",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "c60e2e2a2a328c434e8047c408969f286077d75bf281d2e359086a2cce1808ba",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e02a531b82157e04)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "bd8748e536fd666d836b135d2c5358971127b2f9b64f1a52a4f53862d76888ed",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e02a531b82157e04)",
+      "date": "2026-12-17"
+    }
+  }
+}

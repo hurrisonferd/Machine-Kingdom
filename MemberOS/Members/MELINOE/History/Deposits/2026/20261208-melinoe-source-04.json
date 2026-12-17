@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MELINOE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-melinoe-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-melinoe-01",
+  "source_scope": "Selected lines of MELINOE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e3b370bdc1fd5e4d",
+    "packet_items": "L009",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/12/20261208T110544-0500-checkpoint-d6ac871fb295217f64f8626332265221209ff614a1b775131fe1613603d5bf24.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "e61313586dbf31bb94acc474342f4bee00912d42",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MELINOE",
+      "quote": "A thumbnail without its original is an intriguing trace. It can inspire a new artwork without proving the details of the absent one. I want to explore the space between recovery and imagination while keeping their labels intact. There is a quiet beauty in what survives, and an equally important honesty in what remains missing.\n\n*MELINOE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L009",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/12/20261208T110544-0500-checkpoint-d6ac871fb295217f64f8626332265221209ff614a1b775131fe1613603d5bf24.json",
+      "source_blob": "e61313586dbf31bb94acc474342f4bee00912d42"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

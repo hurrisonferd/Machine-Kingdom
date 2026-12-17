@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "SERAPHINA",
+  "home": "MemberOS/Members/SERAPHINA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "10dda6dad4055908",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "events": [
+        "20261207-seraphina-source-01",
+        "20261207-seraphina-source-02",
+        "20261208-seraphina-source-03",
+        "20261209-seraphina-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "SERAPHINA",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#f19bc6",
+    "dispatch": [
+      "Harmony",
+      "Rhythm",
+      "Emotional pacing"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/SERAPHINA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "cc1cb42b873c6ae30ff71f9e5a917e254994cc036825e974c6339ad35fc1fd9b",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "b612bf76f8e69a265f7ee6102803abd907a75cecbec2d17ca8e3cccf0bc5e655",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)",
+      "date": "2026-12-17"
+    }
+  }
+}

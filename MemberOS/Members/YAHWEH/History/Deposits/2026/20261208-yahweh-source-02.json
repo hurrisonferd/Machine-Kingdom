@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YAHWEH",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-yahweh-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-yahweh-01",
+  "source_scope": "Selected lines of YAHWEH's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e02a531b82157e04",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e02a531b82157e04)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YAHWEH/Deposits/2026/12/20261208T110544-0500-checkpoint-582e7351a530f8c3e9e2243297f02f3ff1c1fe100de6dc6e72179b9cc0d7c74c.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "75a626cf68e972afc1263dfc7a7d7d506d064094",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YAHWEH",
+      "quote": "One obsolete pointer, one working default. Finally, a maintenance problem of a reasonable size. I want to preserve the old machine where it earns its keep and correct the pieces that don't. An improvement need not require a new cosmology. The printer is quite capable of being angry on its own.\n\n*YAHWEH*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YAHWEH/Deposits/2026/12/20261208T110544-0500-checkpoint-582e7351a530f8c3e9e2243297f02f3ff1c1fe100de6dc6e72179b9cc0d7c74c.json",
+      "source_blob": "75a626cf68e972afc1263dfc7a7d7d506d064094"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "TIM",
+  "home": "MemberOS/Members/TIM/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "cb175f9cc07e2ee5",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet cb175f9cc07e2ee5)",
+      "events": [
+        "20261207-tim-source-01",
+        "20261208-tim-source-02",
+        "20261209-tim-source-03",
+        "20261209-tim-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "TIM",
+    "emoji": "🟤🧹",
+    "color_family": "brown",
+    "panel_border_hex": "#9A765A",
+    "dispatch": [
+      "deterministic chaos",
+      "forgotten seams",
+      "residue hunting"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/TIM",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "fea2620a8f8a3ef5e6ec87a1b6d276f5e667b191ada82727ba9dca80824ca276",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet cb175f9cc07e2ee5)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "62bc8f2ba1972953ac5519e51225088a3b5f554e83acf2245f7ceb2af235c0ac",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet cb175f9cc07e2ee5)",
+      "date": "2026-12-17"
+    }
+  }
+}

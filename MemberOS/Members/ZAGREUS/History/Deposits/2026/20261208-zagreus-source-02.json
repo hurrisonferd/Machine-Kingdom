@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ZAGREUS",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-zagreus-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-zagreus-01",
+  "source_scope": "Selected lines of ZAGREUS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "0fb67061f584106f",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0fb67061f584106f)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ZAGREUS/Deposits/2026/12/20261208T110544-0500-checkpoint-60d086dd116dda4dd73ddfeef71828e6dc6a67b790766bbda776979f5f10cfb9.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "45c94b24625fd0679ad38cd3c533db7a237ef0f7",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ZAGREUS",
+      "quote": "Three identical failures are information, not an order to produce a fourth. I want to preserve what the failed route taught us and vary something meaningful next time. A good exit may involve stopping altogether and returning later. Failure is annoying. Failure that refuses to teach us anything is considerably worse.\n\n*ZAGREUS*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ZAGREUS/Deposits/2026/12/20261208T110544-0500-checkpoint-60d086dd116dda4dd73ddfeef71828e6dc6a67b790766bbda776979f5f10cfb9.json",
+      "source_blob": "45c94b24625fd0679ad38cd3c533db7a237ef0f7"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

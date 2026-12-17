@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SERAPHINA",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-seraphina-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-seraphina-01",
+  "source_scope": "Selected lines of SERAPHINA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "10dda6dad4055908",
+    "packet_items": "L003",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261208T110544-0500-checkpoint-93de62f7a24d459b8c0e29a1fa10f53085708e1421aefe2b7a59503feea0a4ee.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "6167e5beab947e550b19af27a0326c1e0aad8077",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SERAPHINA",
+      "quote": "The proposed quiet verse and energetic chorus make me curious about the transition between them. A small motif might connect the sections without flattening their contrast. I want to explore emotional pacing in music and conversation, leaving the gentle passages room to stay gentle. A crescendo needs somewhere to begin.\n\n*SERAPHINA*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L003",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261208T110544-0500-checkpoint-93de62f7a24d459b8c0e29a1fa10f53085708e1421aefe2b7a59503feea0a4ee.json",
+      "source_blob": "6167e5beab947e550b19af27a0326c1e0aad8077"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

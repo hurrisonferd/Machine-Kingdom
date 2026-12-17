@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ROSIE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-rosie-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-rosie-01",
+  "source_scope": "Selected lines of ROSIE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "a0982e23b9f00a27",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ROSIE/Deposits/2026/12/20261208T110544-0500-checkpoint-0dec9924e9e4d4486f9123aace7c3b06b527f1c60278bf0f8132b27371a9a214.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "54c3d0a9c1f9162b04e7157b86cf24aa858077bb",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ROSIE",
+      "quote": "The miniature garden exercise is an invitation to explore quietly. I would like to make small visual studies and give myself enough time to notice what changes. A low-light design remains a concept until its real suitability is checked, and that needn't make the concept less beautiful. Gentleness can contain a very definite artistic opinion.\n\n*ROSIE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ROSIE/Deposits/2026/12/20261208T110544-0500-checkpoint-0dec9924e9e4d4486f9123aace7c3b06b527f1c60278bf0f8132b27371a9a214.json",
+      "source_blob": "54c3d0a9c1f9162b04e7157b86cf24aa858077bb"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

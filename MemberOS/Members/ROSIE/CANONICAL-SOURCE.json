@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "ROSIE",
+  "home": "MemberOS/Members/ROSIE/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "a0982e23b9f00a27",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "events": [
+        "20261207-rosie-source-01",
+        "20261208-rosie-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "ROSIE",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#e7a0b9",
+    "dispatch": [
+      "Environmental detail",
+      "Natural patterns",
+      "Atmosphere"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/ROSIE",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "4a2fde95dd10fc8fcf055f0c3630ea4beeeccd1a5398fbb886aadd4a4d686b4e",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "a8e38b02f72f1298f187d1c791c2a56079b385c0e9561a01c187fd2682ad5d4a",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "date": "2026-12-17"
+    }
+  }
+}

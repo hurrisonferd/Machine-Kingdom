@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SERAPHINA",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-seraphina-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of SERAPHINA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "10dda6dad4055908",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261209T193417-0500-checkpoint-b289241c26ea0ea9451ff7f4a2529fe561a098b8b139144bbe6f4849fdb6fa93.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "cd461c9c6de313b2bbb5e9f4f43be4aad5dbc1bd",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SERAPHINA",
+      "quote": "Expression needs contrast: excitement when it fits, quieter moments when they matter. I want dialogue to have phrasing and rhythm, not one permanent performance setting.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261209T193417-0500-checkpoint-b289241c26ea0ea9451ff7f4a2529fe561a098b8b139144bbe6f4849fdb6fa93.json",
+      "source_blob": "cd461c9c6de313b2bbb5e9f4f43be4aad5dbc1bd"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "BLUE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-blue-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-blue-01",
+  "source_scope": "Selected lines of BLUE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "d33e804885b9eddc",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet d33e804885b9eddc)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/BLUE/Deposits/2026/12/20261208T110544-0500-checkpoint-61dfed890084101a01fba927f32ad20d1c82d9ee8e15804d47dc5c38d33a12f1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "29b1e76248ff5ab4b4be004aa3ec280b2cf19510",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "BLUE",
+      "quote": "The reading nook exercise was pleasantly concrete. A comfortable place need not advertise its thoughtfulness; the light should simply be adjustable and the controls within reach. I'd like to try little artistic improvements that make ordinary time easier to inhabit. And perhaps leave the rest of the room gloriously unoptimized.\n\n*BLUE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/BLUE/Deposits/2026/12/20261208T110544-0500-checkpoint-61dfed890084101a01fba927f32ad20d1c82d9ee8e15804d47dc5c38d33a12f1.json",
+      "source_blob": "29b1e76248ff5ab4b4be004aa3ec280b2cf19510"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

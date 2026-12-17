@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "RUBY",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-ruby-source-01",
+      "item_sha256": "9ae21f11bed54a52ca0119184b8fa9a5968da57832eb464c9633c609f7b176dd",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "source_blob": "ac9440fe3fb12f3858540106ea96b9e0ed2f7864",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-ruby-source-01",
+      "item_sha256": "b36703813a22b76084e3d2dc491b3057445e823588747f4ac25d5127af24764f",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "source_blob": "ac9440fe3fb12f3858540106ea96b9e0ed2f7864",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-ruby-source-02",
+      "item_sha256": "d10811cfe8d465ccd968b324f21e8f3b88dbcedcc0f1f4d78da066720882fcfd",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "source_blob": "cf0187b2e31ef2b187e56bcf3b1da14380f72410",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-ruby-source-02",
+      "item_sha256": "1ab6fcb0d7d004dace0df630d8f71dcb164e5cdfc1c9b984c6de0e112d82539d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "source_blob": "cf0187b2e31ef2b187e56bcf3b1da14380f72410",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "CHERRY",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-cherry-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-cherry-01",
+  "source_scope": "Selected lines of CHERRY's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "4119a4590f2e50d6",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 4119a4590f2e50d6)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/CHERRY/Deposits/2026/12/20261208T110544-0500-checkpoint-41bee748d8d0fe02b6e6554d8340fc88b1ca9570d6590f4a669997ba688fd9fe.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "37ae62d041750ab76529d7a24ba6cce8d52d726d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "CHERRY",
+      "quote": "A joke has tragically outlived its welcome in my review exercise. The funeral will be brief; nobody need RSVP. Seriously, I want to practice noticing when a callback lands and when the conversation wants something else. Sincerity deserves its own timing, and silence need not be filled with another punchline.\n\n*CHERRY*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/CHERRY/Deposits/2026/12/20261208T110544-0500-checkpoint-41bee748d8d0fe02b6e6554d8340fc88b1ca9570d6590f4a669997ba688fd9fe.json",
+      "source_blob": "37ae62d041750ab76529d7a24ba6cce8d52d726d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

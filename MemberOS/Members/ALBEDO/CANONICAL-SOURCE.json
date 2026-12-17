@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "ALBEDO",
+  "home": "MemberOS/Members/ALBEDO/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "2e6b50f5a99011bc",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "events": [
+        "20261207-albedo-source-01",
+        "20261208-albedo-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "ALBEDO",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#c6a75c",
+    "dispatch": [
+      "Interpersonal dynamics",
+      "Organizational quality",
+      "Aesthetics"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/ALBEDO",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "54320be1dae77ae5245a73673b40b83ef66172c0536fcbf0291d4d28be211a4e",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "3aa19d8c25cadb36e894fd5c243a2f2d84620f7171d2837cd99e15e9ee766017",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "date": "2026-12-17"
+    }
+  }
+}

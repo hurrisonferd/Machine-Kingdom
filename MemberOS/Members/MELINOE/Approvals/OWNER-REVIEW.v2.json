@@ -1,0 +1,80 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "MELINOE",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261127-melinoe-source-01",
+      "item_sha256": "ea8f17fad37fa5e653871cc71516043276858d43793f217f1f05af99d57e3efd",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "15881a047598f2c91be4a3a290d2794d5e87859b",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-melinoe-source-01",
+      "item_sha256": "6884faca89a8aee0fa5a298bca9f9a89976528b565c927c8c1f6ae81f8bbbe8b",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "15881a047598f2c91be4a3a290d2794d5e87859b",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-melinoe-source-02",
+      "item_sha256": "d332702c9a94c7454bd61b1b8efad032da05f3139c7e413f61bc4a3e4328db4d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "9375a042621208a08054fd51d30c317df2db51a4",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-melinoe-source-02",
+      "item_sha256": "74d427fa9ef7f9901f54b4cd09e1a83677dc5816fd37bb81aa5e3e5b2886ca98",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "9375a042621208a08054fd51d30c317df2db51a4",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-melinoe-source-03",
+      "item_sha256": "8d1a081725dd228a1ec7b56cfa3cf488b69d7f1fda2f3c64c1140640ac7c4e44",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "c6b9a423c6fec487d3482e4f4637495b07750fbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-melinoe-source-03",
+      "item_sha256": "ea8dcc01aeeae51f30a551da58234fd5bc71533cb0ad98ec32d12d47ae5e20db",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "c6b9a423c6fec487d3482e4f4637495b07750fbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-melinoe-source-04",
+      "item_sha256": "35e3811626411be7dfe04cbb829c1213a8672ab616548b6668088972ce26d3c6",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "1b8620d80a9ab3d6bff0419a41444d91a4bcf5f2",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-melinoe-source-04",
+      "item_sha256": "82de2c126c15883796d964e9ab649985ac157f8aba105890cf6247713470ee39",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)",
+      "source_blob": "1b8620d80a9ab3d6bff0419a41444d91a4bcf5f2",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

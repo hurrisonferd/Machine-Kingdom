@@ -326,6 +326,96 @@
       "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge.",
       "source_blob": "f157acccb211be52f0ede057ba1a53caec8f9e31",
       "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-01",
+      "item_sha256": "02915e0dce72ff36a7972d74a28ddf72824849996e63243af0a59a2a56b5065f",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "71c2c77a09e2df8afadaf95cb2e73e7902d2411f",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-01",
+      "item_sha256": "6e79d3229fd3ea14cd04d84655baf82df6a11a4c1f519ea60718b307351715f1",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "71c2c77a09e2df8afadaf95cb2e73e7902d2411f",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-02",
+      "item_sha256": "9130ebeb15b1ffd400e89ed465e2b25a9fb3b4ef9f6404b4892d8c92917a5742",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "5dfdd6bd3b5dfacd81bba7367e524214782e92a9",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-02",
+      "item_sha256": "9774c8f13cfc871dd5278b8b32a7f20ca552ab9827d3885705282054470d04a8",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "5dfdd6bd3b5dfacd81bba7367e524214782e92a9",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-03",
+      "item_sha256": "5fc5bba2008bae1619148ec0ff5a7bd446d37fa308b8136e418af1e99450934d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "e971619177699d6fbadad3e799c13d3b65b88a49",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-03",
+      "item_sha256": "3d97e77621b983a6956c0a534bbc4629ac0b17a8c85c2442589670325af62bc5",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "e971619177699d6fbadad3e799c13d3b65b88a49",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-04",
+      "item_sha256": "73f94a9a070d9f4a3e36afd40cf8c466ca81a8e3f3972329a9e9d14a95e51cb2",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "313bf4513a8749974c6c29f03e330b8a623fd445",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-paimon-extract-04",
+      "item_sha256": "ceba6773917dee76dfe1d79c5fbdfa29c701b88d902aee7744339c321ccbf1fa",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "313bf4513a8749974c6c29f03e330b8a623fd445",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-extract-05",
+      "item_sha256": "2e7c5a8c18b895b80677edf18f26e646ab9030f599ed3c520f6b4ee2c62d2113",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "4ef904989a2a932a0029faf59e6a2eadb5131ff9",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-paimon-extract-05",
+      "item_sha256": "598198b9aedb22ce1b9a6e5baa5870cc77d25599d646b59d4c21a82335bb9fea",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)",
+      "source_blob": "4ef904989a2a932a0029faf59e6a2eadb5131ff9",
+      "override_flag": false
     }
   ],
   "revoked": []

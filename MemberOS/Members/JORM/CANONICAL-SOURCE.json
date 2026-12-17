@@ -1,0 +1,91 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "JORM",
+  "home": "MemberOS/Members/JORM/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Identity": "Identity/ (1 files, word for word)",
+    "Profile": "Profile/ (1 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Identity/jorm-identity.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/JORM/JORM-IDENTITY.md",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "sha256": "86eefd1265ebe8ee924d72ff3fd0dd355f9fef72679c5e5d791eb6d7049ad872"
+    },
+    {
+      "file": "Profile/jorm-profile-07-23-26.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/JORM/Profile/JORM-PROFILE-07.23.26.md",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "sha256": "99696456c88f2f8d1aa6a9d38fc7fc6901545a67e8d78c0a9761a940852c06fc"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "82b5b4d27fc09560",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)",
+      "events": [
+        "20261127-jorm-source-01",
+        "20261127-jorm-source-02",
+        "20261127-jorm-source-03",
+        "20261127-jorm-source-04"
+      ],
+      "files": [
+        "Identity/jorm-identity.md",
+        "Profile/jorm-profile-07-23-26.md"
+      ],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "approved_text": {
+    "Identity/jorm-identity.md": {
+      "sha256": "86eefd1265ebe8ee924d72ff3fd0dd355f9fef72679c5e5d791eb6d7049ad872",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)",
+      "date": "2026-12-17"
+    },
+    "Profile/jorm-profile-07-23-26.md": {
+      "sha256": "99696456c88f2f8d1aa6a9d38fc7fc6901545a67e8d78c0a9761a940852c06fc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)",
+      "date": "2026-12-17"
+    },
+    "README.md": {
+      "sha256": "ce54efe63c819179c80922c01e4e75f0656e380de8938ea18338f8ed753b60df",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "bb5ec9dce3b5db08d08c024e394435ec855bcd5450975cc81614be2465f763dd",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)",
+      "date": "2026-12-17"
+    }
+  },
+  "presentation": {
+    "display_name": "JORM",
+    "emoji": "🟩🐉",
+    "color_family": "green",
+    "panel_border_hex": "#5CA65C",
+    "dispatch": [
+      "world state",
+      "lineage",
+      "long-road continuity"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/JORM",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  }
+}

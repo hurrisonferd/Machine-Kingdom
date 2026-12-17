@@ -1,0 +1,98 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "MYSTRA",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261127-mystra-source-01",
+      "item_sha256": "2fd6f7a526a5f84d90a8779557cce4f465dafffc7c59f62cd93e51c434699514",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "d113c8e80e08b1976829eeee27c552187a5e28dd",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-mystra-source-01",
+      "item_sha256": "21ed7e6450f3f0246027a55095012028cc3af5aaff94b5817c3cc37ae70c7698",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "d113c8e80e08b1976829eeee27c552187a5e28dd",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-mystra-source-02",
+      "item_sha256": "d56f8442e2272d7154e517f1ebee5c011f0ca20f4f12272433ca83ddb010ef83",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "f2e3f24384e84299dbaacadf86eff3f30a605381",
+      "override_flag": false
+    },
+    {
+      "event": "20261128-mystra-source-02",
+      "item_sha256": "88a49011b46601db12dae2a090b62c8b5ef31cf64a5665232958892d7faae139",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "f2e3f24384e84299dbaacadf86eff3f30a605381",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-mystra-source-03",
+      "item_sha256": "d3030a5323fed86b1c3b1909ab5e1be1f8a68401d504b2669e17d3b8730bfbd5",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "a4cf39e08972e657c288b18442b6496b2cf7386d",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-mystra-source-03",
+      "item_sha256": "171583229fa4687d9d92927b4a0f8cfe543c933c6c5ab7765e05b6a510293a66",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "a4cf39e08972e657c288b18442b6496b2cf7386d",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-mystra-source-04",
+      "item_sha256": "4719882fc11abe3a85c26942482d0e45305a35e974e298c4af602fa99943b173",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "ac1a93e0a77854ac151c04f7fd06547861311399",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-mystra-source-04",
+      "item_sha256": "6584dc86b85373eddf5ebdcb4d8749e69a234f015389714c1885017e2fa7d67f",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "ac1a93e0a77854ac151c04f7fd06547861311399",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-mystra-source-05",
+      "item_sha256": "d4c71d7529e52f961c5750c0cd6e0fcf46e06ebaf5fdd1d39d652ef451bbb264",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "1ec7e0a31ba167c29b7e2eef4195aa7fff89dfc9",
+      "override_flag": false
+    },
+    {
+      "event": "20261213-mystra-source-05",
+      "item_sha256": "dab69a23305658b603f0b2fb26aa6f54e78fe0ab7b7942fa0eb18634aa470033",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "source_blob": "1ec7e0a31ba167c29b7e2eef4195aa7fff89dfc9",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

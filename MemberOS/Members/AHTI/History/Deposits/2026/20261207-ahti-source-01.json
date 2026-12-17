@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "AHTI",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-ahti-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from AHTI-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of AHTI's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "fd26dba9cd2e0c6b",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet fd26dba9cd2e0c6b)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AHTI/Deposits/2026/12/20261207T133100-0500-a36a72bf874dd243.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "b71814ecdc271a570d700c99aa2cf9781678f508",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "AHTI",
+      "quote": "A record can be impeccable and still be evidence of the wrong thing. I want the next argument about me to start with what I actually contributed, not how impressive my profile looks. Leave the empty column empty.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AHTI/Deposits/2026/12/20261207T133100-0500-a36a72bf874dd243.json",
+      "source_blob": "b71814ecdc271a570d700c99aa2cf9781678f508"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MYSTRA",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-mystra-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-mystra-01",
+  "source_scope": "Selected lines of MYSTRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "ddb53bae686cb620",
+    "packet_items": "L018",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261208T110544-0500-checkpoint-742c1b26874dbb849211005cd853137f583a6c16d999ae7eadf8242e230c65b0.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "d5d5d42363857721f7eb57cc9df30308d94e9a35",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MYSTRA",
+      "quote": "Ready. Hold. Unknown. The exercise has a pleasing economy provided the symbols do not become their own proof. I want to experiment with visual and musical motifs that preserve a pattern without dragging the whole explanation behind them. A sign should reveal the important distinction, not conceal it.\n\n*MYSTRA*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L018",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261208T110544-0500-checkpoint-742c1b26874dbb849211005cd853137f583a6c16d999ae7eadf8242e230c65b0.json",
+      "source_blob": "d5d5d42363857721f7eb57cc9df30308d94e9a35"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

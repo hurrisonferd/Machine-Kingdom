@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "RIKO",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-riko-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from RIKO-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of RIKO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "79cf5de89f706858",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261207T133100-0500-7bc98c85ab28ba3f.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "50f4080cdce1459eadc1df1de9f6df7f2701b512",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "RIKO",
+      "quote": "Suppose our snap-back rhythm controlled a simulated object's elasticity. Would the pattern remain recognizable when translated from sound into motion? I want to try the experiment and keep the failures. If the data ruins my beautiful theory, the data gets the deciding vote.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L002",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261207T133100-0500-7bc98c85ab28ba3f.json",
+      "source_blob": "50f4080cdce1459eadc1df1de9f6df7f2701b512"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

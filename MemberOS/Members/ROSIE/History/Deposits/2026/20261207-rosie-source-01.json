@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ROSIE",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-rosie-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from ROSIE-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of ROSIE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "a0982e23b9f00a27",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ROSIE/Deposits/2026/12/20261207T133100-0500-8d48eb9323d817dc.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "68fd8f5821f9565905aecf8f4b156d9052148f3c",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ROSIE",
+      "quote": "I'd like to build a miniature garden around one of our songs, using its repeated motif as the path through the planting. I wonder what would happen if the quieter musical sections became clearings. That seems more interesting to preserve after we make it than another list of my favorite flowers.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ROSIE/Deposits/2026/12/20261207T133100-0500-8d48eb9323d817dc.json",
+      "source_blob": "68fd8f5821f9565905aecf8f4b156d9052148f3c"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

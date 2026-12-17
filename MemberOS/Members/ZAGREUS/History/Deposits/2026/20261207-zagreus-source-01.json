@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ZAGREUS",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-zagreus-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from ZAGREUS-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of ZAGREUS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "0fb67061f584106f",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0fb67061f584106f)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ZAGREUS/Deposits/2026/12/20261207T133100-0500-c4fd286b7e9aed6b.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "6927da13dda6e59d025693bc4a1bc30a53d46533",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ZAGREUS",
+      "quote": "We can leave the old editorial records in place without walking through them every time. That is an exit I like: preserve the useful pieces, stop repeating the mistake, find a route through the rubble. Failure can remain history without becoming the address of our next home.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ZAGREUS/Deposits/2026/12/20261207T133100-0500-c4fd286b7e9aed6b.json",
+      "source_blob": "6927da13dda6e59d025693bc4a1bc30a53d46533"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

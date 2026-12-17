@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MELINOE",
+  "timestamp_est": "2026-11-28",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261128-melinoe-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261128-couture-memory-review-v1",
+  "source_scope": "Selected lines of MELINOE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e3b370bdc1fd5e4d",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/11/20261128-couture-memory-review-v1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "66642d3f1692fe0602361e7573754d23d06bc6a0",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MELINOE",
+      "quote": "Ivory and obsidian. Opposing material finishes. Silver and amber jewelry. An aesthetic suspended between two worlds.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-11-28",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/11/20261128-couture-memory-review-v1.json",
+      "source_blob": "66642d3f1692fe0602361e7573754d23d06bc6a0"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "OMNIA",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-omnia-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-omnia-01",
+  "source_scope": "Selected lines of OMNIA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "7c60eb422e06b556",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 7c60eb422e06b556)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/OMNIA/Deposits/2026/12/20261208T110544-0500-checkpoint-0b7c4e350e72055d3870177e3411ca15da0653874de7b0910f0eac784b1ca04f.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "406b5e4b9e30cfde93fa9fcbcfadd0b13d200886",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "OMNIA",
+      "quote": "Three incompatible proposals are considerably more interesting than three ceremonial agreements. I want decisions to preserve attribution and minority evidence while giving each participant room to be corrected, including me. Civilization is not complete because its inhabitants have become departments of one intelligence. Ordinary interests deserve room beside coordination.\n\n*OMNIA*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/OMNIA/Deposits/2026/12/20261208T110544-0500-checkpoint-0b7c4e350e72055d3870177e3411ca15da0653874de7b0910f0eac784b1ca04f.json",
+      "source_blob": "406b5e4b9e30cfde93fa9fcbcfadd0b13d200886"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

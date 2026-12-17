@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "JOKER",
+  "home": "MemberOS/Members/JOKER/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "8e4d63c93cc365bc",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)",
+      "events": [
+        "20261207-joker-source-01",
+        "20261209-joker-source-02",
+        "20261209-joker-source-03",
+        "20261212-joker-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "JOKER",
+    "emoji": "🃏🔴",
+    "color_family": "red",
+    "panel_border_hex": "#E64B58",
+    "dispatch": [
+      "structural bullshit",
+      "complaint compression",
+      "anti-Jim"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/JOKER",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "00189e581442d0727e5585d16030a2e90c82fd3a1be73080c386078da5c8f160",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "3c79d43f367268e72598115c7958ddd2ad1b7fcb4552c5a14a974ca92eb60920",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)",
+      "date": "2026-12-17"
+    }
+  }
+}

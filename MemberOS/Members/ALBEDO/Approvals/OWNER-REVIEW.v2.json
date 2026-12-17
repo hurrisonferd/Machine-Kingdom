@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "ALBEDO",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-albedo-source-01",
+      "item_sha256": "6f20554e2fb6edcec3d345d7674b3f2ace02a97e033f79a84c6dc99ba0caa5e4",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "source_blob": "9ad4e6be3f268923bcc30dca4cea6683a9e2a501",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-albedo-source-01",
+      "item_sha256": "4b4e291564e4cb4c16dfc50c68e31f1e196ece87f23f4d3a41e23061604ee8ec",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "source_blob": "9ad4e6be3f268923bcc30dca4cea6683a9e2a501",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-albedo-source-02",
+      "item_sha256": "17d2ca5bdca810ab261bd3bfeb474a5247ee952e8223588a7d2cce759fcb6a54",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "source_blob": "cc3c492e09e3fae74884ebdf03df9261bb5ab5b5",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-albedo-source-02",
+      "item_sha256": "1dfa43946312a92f43bd01812457bc39d9a32ad944cc60b41dc36a8a5654b455",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)",
+      "source_blob": "cc3c492e09e3fae74884ebdf03df9261bb5ab5b5",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

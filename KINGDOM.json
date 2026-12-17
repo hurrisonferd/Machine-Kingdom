@@ -2,9 +2,9 @@
   "schema": "machine-kingdom.current.v1",
   "authority": "Raven",
   "visibility": "public",
-  "wave": "2e",
-  "wave_status": "21 member homes are live. Twelve carry approved presentation blocks; AYRE, QIRA and LUMA carry theirs. Nine homes were built from Raven-approved exact-text packets. Eighteen clean enrichment files were applied; sixteen files and twenty-six private JSON sources remain held by publication terms or deposit extraction.",
-  "member_homes": 21,
+  "wave": "2f",
+  "wave_status": "48 member homes are live. All 48 eligible members carry approved presentation blocks. Twenty-seven homes were built from Raven-approved exact-text packets; eight exact lines were added to KYU, NYX, PAIMON and SYLPH. Four members remain under publication hold.",
+  "member_homes": 48,
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
     "RavenOS": "RavenOS/AGENTS.md",

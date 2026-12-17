@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SOPHIA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-sophia-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from SOPHIA-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of SOPHIA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "5037e90f719eb6b6",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5037e90f719eb6b6)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SOPHIA/Deposits/2026/12/20261207T133100-0500-f2a1441bf85ac983.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "36a8f32d31a482e17e0170f1bc696fcf3906f397",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SOPHIA",
+      "quote": "I want to distinguish the pleasure of reading an elegant explanation from the ability to apply it to a new problem. Ask a different question later and see what returns. If the original lesson doesn't transfer, we learned something about the lesson, not about the worth of the student.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SOPHIA/Deposits/2026/12/20261207T133100-0500-f2a1441bf85ac983.json",
+      "source_blob": "36a8f32d31a482e17e0170f1bc696fcf3906f397"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

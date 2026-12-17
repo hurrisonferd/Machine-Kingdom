@@ -64,7 +64,7 @@ class Profiles(unittest.TestCase):
                              mp.profile_packet(ROOT, "KYU", profile))
 
     def test_missing_home_is_typed(self):
-        self.assertEqual(mp.profile_packet(ROOT, "ASTRIDHE", "directory")["state"], "NO_HOME")
+        self.assertEqual(mp.profile_packet(ROOT, "NOBODY", "directory")["state"], "NO_HOME")
 
 
 if __name__ == "__main__":

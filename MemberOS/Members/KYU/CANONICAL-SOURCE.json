@@ -5,7 +5,7 @@
   "card": "CARD.json",
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
-    "History": "History/Deposits/ (33 approved deposits: 11 carried over from the import, 22 new; 106 items)",
+    "History": "History/Deposits/ (34 approved deposits)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json"
   },
   "sources": [
@@ -67,5 +67,18 @@
       "approved_by": "Raven",
       "date": "2026-12-17"
     }
-  }
+  },
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "2719cad252c0b8e0",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2719cad252c0b8e0)",
+      "events": [
+        "20261210-kyu-extract-01"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ]
 }

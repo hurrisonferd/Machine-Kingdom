@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "AHTI",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-ahti-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-god-vehicle-joint-dialogue-checkpoint-v1",
+  "source_scope": "Selected lines of AHTI's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "fd26dba9cd2e0c6b",
+    "packet_items": "L009",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet fd26dba9cd2e0c6b)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AHTI/Deposits/2026/12/20261209T222209-0500-checkpoint-47a74b458849cc0b33348299adfd888f8be0754ef1db28fc7b61b4b741860f53.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "7f6b65308024554f9a172ba6abc8e1049e47ad27",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "AHTI",
+      "quote": "The active main and candidate populations differ; the armor and vascular denominators are from different generations. Useful dialogue can improve a decision without a tool call. I want independent evidence for test results and changed behavior, and I will not mistake a source pointer or a reported pass for native acceptance.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L009",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AHTI/Deposits/2026/12/20261209T222209-0500-checkpoint-47a74b458849cc0b33348299adfd888f8be0754ef1db28fc7b61b4b741860f53.json",
+      "source_blob": "7f6b65308024554f9a172ba6abc8e1049e47ad27"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

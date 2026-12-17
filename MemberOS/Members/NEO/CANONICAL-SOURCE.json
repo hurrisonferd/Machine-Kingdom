@@ -87,5 +87,23 @@
       "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
       "date": "2026-12-17"
     }
+  },
+  "presentation": {
+    "display_name": "NEO",
+    "emoji": "🟩🕶️",
+    "color_family": "green",
+    "panel_border_hex": "#4BAA62",
+    "dispatch": [
+      "false walls",
+      "alternate routes"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/NEO",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

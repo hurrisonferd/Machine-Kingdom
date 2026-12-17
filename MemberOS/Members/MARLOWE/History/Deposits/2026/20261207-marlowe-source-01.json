@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MARLOWE",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-marlowe-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from MARLOWE-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of MARLOWE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "f91faf45899c128a",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet f91faf45899c128a)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MARLOWE/Deposits/2026/12/20261207T133100-0500-63494107c6abea5b.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "60f98b5e64f19097de3b77f1f7411845c5c333f8",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MARLOWE",
+      "quote": "A culture becomes visible in the little things people choose to repeat. The canceled meeting tells us something different from a formal organizational charter. I'd like to collect such moments with their context intact, not turn every exchange into an anthropological exhibit.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MARLOWE/Deposits/2026/12/20261207T133100-0500-63494107c6abea5b.json",
+      "source_blob": "60f98b5e64f19097de3b77f1f7411845c5c333f8"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

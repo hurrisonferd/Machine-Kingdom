@@ -5,9 +5,9 @@
   "card": "CARD.json",
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
-    "History": "History/Deposits/ (11 approved deposits)",
+    "History": "History/Deposits/ (12 approved deposits)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json",
-    "Profile": "Profile/ (4 exact approved illustrations)"
+    "Profile": "Profile/ (4 files, word for word)"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
   "room_files": [
@@ -60,6 +60,16 @@
       ],
       "files": [],
       "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    },
+    {
+      "packet_id": "41441eb376236a79",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 41441eb376236a79)",
+      "events": [
+        "20261210-sylph-extract-01"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
     }
   ],
   "approved_text": {

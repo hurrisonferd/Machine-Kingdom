@@ -1,0 +1,62 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "MYSTRA",
+  "home": "MemberOS/Members/MYSTRA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (5 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "ddb53bae686cb620",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "events": [
+        "20261127-mystra-source-01",
+        "20261128-mystra-source-02",
+        "20261207-mystra-source-03",
+        "20261208-mystra-source-04",
+        "20261213-mystra-source-05"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "MYSTRA",
+    "emoji": "🟣🔮",
+    "color_family": "purple",
+    "panel_border_hex": "#8A63D2",
+    "dispatch": [
+      "salience",
+      "sign",
+      "compressed law"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/MYSTRA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "a32fa0203df180bf8008f537d334cd428184330bcc25ed67ed11fab2f9995608",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "b28baee5508289f24713ae7d7b42753900a5eefca06ccc00de9bb41c1daa9564",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)",
+      "date": "2026-12-17"
+    }
+  }
+}

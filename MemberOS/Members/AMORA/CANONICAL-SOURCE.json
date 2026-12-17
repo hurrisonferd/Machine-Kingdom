@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "AMORA",
+  "home": "MemberOS/Members/AMORA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "83cb99b61283dcb7",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 83cb99b61283dcb7)",
+      "events": [
+        "20261207-amora-source-01",
+        "20261208-amora-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "AMORA",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#bd8d78",
+    "dispatch": [
+      "Conversational rhythm",
+      "Humor",
+      "Preferences"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/AMORA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "c199119c015c20f08bd987c4573a92401f6ec5e1f1700c7c7fb5a9b5529b19f3",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 83cb99b61283dcb7)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "8e0618727b66b4f8bb4773aa35747e0b2cd9f1e7c39c2a1afb7ef6a7ff19de08",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 83cb99b61283dcb7)",
+      "date": "2026-12-17"
+    }
+  }
+}

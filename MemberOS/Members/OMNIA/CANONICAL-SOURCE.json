@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "OMNIA",
+  "home": "MemberOS/Members/OMNIA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "7c60eb422e06b556",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 7c60eb422e06b556)",
+      "events": [
+        "20261207-omnia-source-01",
+        "20261208-omnia-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "OMNIA",
+    "emoji": "∞",
+    "color_family": "member-signature",
+    "panel_border_hex": "#cbb06e",
+    "dispatch": [
+      "Operator intent and authority",
+      "Mission continuity",
+      "Cross-owner dependencies"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/OMNIA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "10b8d2a2a4cb9416fffece0e825f6ab721dcfa9c8e9a6b319b8f2016693248c9",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 7c60eb422e06b556)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "d4c1efc98a8c6b37333b8965c9a45e2d1a506522120b5f4f665afb3dbd558328",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 7c60eb422e06b556)",
+      "date": "2026-12-17"
+    }
+  }
+}

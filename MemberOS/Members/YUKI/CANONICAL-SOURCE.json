@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "YUKI",
+  "home": "MemberOS/Members/YUKI/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "e3370393cd39cb08",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3370393cd39cb08)",
+      "events": [
+        "20261207-yuki-source-01",
+        "20261208-yuki-source-02",
+        "20261212-yuki-source-03",
+        "20261213-yuki-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "YUKI",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#d9a8cd",
+    "dispatch": [
+      "Motives",
+      "Recurring patterns",
+      "Ambiguity"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/YUKI",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "7362767f61f878d74af5fc4a5e4ff04d307890ba0e38ce70ad5351c4a60bf5fd",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3370393cd39cb08)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "0cc6307e1b68b0d172baffc99b068b3c6660484ec4cc69fa5af70a5e3030d9d3",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3370393cd39cb08)",
+      "date": "2026-12-17"
+    }
+  }
+}

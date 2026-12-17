@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MYSTRA",
+  "timestamp_est": "2026-11-28",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261128-mystra-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261128-couture-memory-review-v1",
+  "source_scope": "Selected lines of MYSTRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "ddb53bae686cb620",
+    "packet_items": "L011",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/11/20261128-couture-memory-review-v1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "d96f501ca3c53e0d2b514add46e86e3cbf964995",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MYSTRA",
+      "quote": "BEST BIKINI. BROKEN INTERFACE. ;)",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L011",
+      "date": "2026-11-28",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/11/20261128-couture-memory-review-v1.json",
+      "source_blob": "d96f501ca3c53e0d2b514add46e86e3cbf964995"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MYSTRA",
+  "timestamp_est": "2026-12-13",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261213-mystra-source-05",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261213-kingdom-dress-up-darling-journals-v1",
+  "source_scope": "Selected lines of MYSTRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "ddb53bae686cb620",
+    "packet_items": "L019",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261213T163805-0500-checkpoint-6e870c8d9855757e43901585bc492f19330a4ef00dc67c9b38c3314b57ae43da.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "7ac52bf4d51bf1999379c5ebb4fe554b6f73ce78",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MYSTRA",
+      "quote": "Distribution Without Division\n\nRaven credited the distribution lesson when he said competition could be fun but sharing mattered more. I would preserve the difference between making room for varied interests and treating attention as a ledger. Time and energy have limits; a flexible invitation is gentler than a quota. DateOS works best as a playful name for choosing an activity, not another obligation. Frieren fits the scene's interest in time, companionship and small moments. Leave the next invitation open.",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L019",
+      "date": "2026-12-13",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261213T163805-0500-checkpoint-6e870c8d9855757e43901585bc492f19330a4ef00dc67c9b38c3314b57ae43da.json",
+      "source_blob": "7ac52bf4d51bf1999379c5ebb4fe554b6f73ce78"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
