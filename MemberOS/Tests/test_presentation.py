@@ -60,6 +60,39 @@ class Presentation(unittest.TestCase):
         self.write(block(source={**block()["source"], "blob": "nope"}))
         self.assertIn("PRESENTATION_BLOB", {f["rule"] for f in pr.validate(pr.read(self.home), "TEST")})
 
+    def test_owner_native_override_passes(self):
+        self.write(block(emoji="⚙️", color_family="copper", panel_border_hex="#D97736",
+                         owner_native_override={"file": "identity.md", "revision": "c" * 40,
+                                                "path": "Symbol/Color", "blob": "d" * 40,
+                                                "approved_by": "Raven", "date": "2026-12-17",
+                                                "fields": ["emoji", "color_family", "panel_border_hex"]}))
+        self.assertEqual(pr.validate(pr.read(self.home), "TEST"), [])
+
+    def test_override_needs_raven(self):
+        self.write(block(owner_native_override={"file": "identity.md", "revision": "c" * 40,
+                                                "path": "Symbol/Color", "blob": "d" * 40,
+                                                "approved_by": "GPT", "date": "2026-12-17",
+                                                "fields": ["panel_border_hex"]}))
+        self.assertIn("PRESENTATION_OVERRIDE_APPROVER",
+                      {f["rule"] for f in pr.validate(pr.read(self.home), "TEST")})
+
+    def test_override_fields_are_limited(self):
+        self.write(block(owner_native_override={"file": "identity.md", "revision": "c" * 40,
+                                                "path": "Symbol/Color", "blob": "d" * 40,
+                                                "approved_by": "Raven", "date": "2026-12-17",
+                                                "fields": ["display_name"]}))
+        self.assertIn("PRESENTATION_OVERRIDE_FIELDS",
+                      {f["rule"] for f in pr.validate(pr.read(self.home), "TEST")})
+
+    def test_override_bad_blob_and_date(self):
+        self.write(block(owner_native_override={"file": "identity.md", "revision": "c" * 40,
+                                                "path": "Symbol/Color", "blob": "nope",
+                                                "approved_by": "Raven", "date": "17-12-2026",
+                                                "fields": ["panel_border_hex"]}))
+        rules = {f["rule"] for f in pr.validate(pr.read(self.home), "TEST")}
+        self.assertIn("PRESENTATION_OVERRIDE_BLOB", rules)
+        self.assertIn("PRESENTATION_OVERRIDE_DATE", rules)
+
     def test_no_block_is_hold(self):
         (self.home / pr.SOURCE).write_text(json.dumps({"member": "TEST"}), encoding="utf-8")
         self.assertIsNone(pr.read(self.home))

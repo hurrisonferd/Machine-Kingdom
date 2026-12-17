@@ -28,6 +28,7 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BLOB = re.compile(r"^[0-9a-f]{40}$")
 REQUIRED = ("display_name", "emoji", "color_family", "panel_border_hex", "dispatch", "source")
 SOURCE_REQUIRED = ("file", "revision", "path", "approved_by", "date")
+OVERRIDE_FIELDS = {"emoji", "color_family", "panel_border_hex"}
 
 
 def read(home_dir: Path) -> dict[str, Any] | None:
@@ -70,6 +71,26 @@ def validate(block: Any, member: str) -> list[dict[str, Any]]:
         add("PRESENTATION_DATE", value=source["date"])
     if "blob" in source and (not isinstance(source["blob"], str) or not BLOB.fullmatch(source["blob"])):
         add("PRESENTATION_BLOB", value=source.get("blob"))
+    override = block.get("owner_native_override")
+    if override is not None:
+        if not isinstance(override, dict):
+            add("PRESENTATION_OVERRIDE")
+        else:
+            fields = override.get("fields")
+            if (not isinstance(fields, list) or not fields
+                    or not all(isinstance(f, str) and f in OVERRIDE_FIELDS for f in fields)
+                    or len(set(fields)) != len(fields)):
+                add("PRESENTATION_OVERRIDE_FIELDS")
+            for key in SOURCE_REQUIRED:
+                if not isinstance(override.get(key), str) or not override[key].strip():
+                    add("PRESENTATION_OVERRIDE_SOURCE_FIELD", field=key)
+            if override.get("approved_by") != "Raven":
+                add("PRESENTATION_OVERRIDE_APPROVER", value=override.get("approved_by"))
+            if isinstance(override.get("date"), str) and not DATE.fullmatch(override["date"]):
+                add("PRESENTATION_OVERRIDE_DATE", value=override["date"])
+            if "blob" in override and (not isinstance(override["blob"], str)
+                                       or not BLOB.fullmatch(override["blob"])):
+                add("PRESENTATION_OVERRIDE_BLOB", value=override.get("blob"))
     return found
 
 

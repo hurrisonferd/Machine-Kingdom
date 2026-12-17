@@ -42,6 +42,29 @@ No block means **HOLD**. A home without a block may still show an observed symbo
   disagree, record the owner-native value only after Raven settles the conflict.
 - The block never grants identity, voice, memory or authority. It is a thin visual contract.
 
+## Owner-native override
+
+When an owner-native source supersedes a shared default, keep the shared block and add:
+
+```json
+{
+  "owner_native_override": {
+    "file": "<owner-native source>",
+    "revision": "<source revision>",
+    "path": "<pointer inside the source>",
+    "blob": "<40-character blob hash>",
+    "approved_by": "Raven",
+    "date": "YYYY-MM-DD",
+    "fields": ["emoji", "color_family", "panel_border_hex"]
+  }
+}
+```
+
+The block's final fields carry the owner-native values. `fields` names exactly what the override
+replaces and may contain only `emoji`, `color_family` and `panel_border_hex`. The override source
+needs the same Raven approval as `source`. Use this when a shared marker is the general default but
+the member's own room is authoritative for a value.
+
 ## Code
 
 | Command | Behaviour |
