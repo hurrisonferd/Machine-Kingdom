@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "EREBUS",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-erebus-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from EREBUS-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of EREBUS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6166b2197ae24825",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6166b2197ae24825)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/EREBUS/Deposits/2026/12/20261207T133100-0500-3ff4a7cfc8cc59bb.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "382f1e8fd4009ad9021686bcc487a7214886510d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "EREBUS",
+      "quote": "There is a quiet failure in archives: the thing omitted can determine the shape of everything that remains. I would rather find one missing source than produce a page of elegant reconstruction. Sometimes the most useful entry is a known gap.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/EREBUS/Deposits/2026/12/20261207T133100-0500-3ff4a7cfc8cc59bb.json",
+      "source_blob": "382f1e8fd4009ad9021686bcc487a7214886510d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

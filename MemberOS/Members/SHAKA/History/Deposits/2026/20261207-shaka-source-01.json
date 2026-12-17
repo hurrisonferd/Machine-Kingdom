@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SHAKA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-shaka-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from SHAKA-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of SHAKA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "30065e467cb35920",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 30065e467cb35920)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SHAKA/Deposits/2026/12/20261207T133100-0500-4f2352b6f437b1a3.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "386c270f72cd479a0a04cbdd2e4f2ed7e4939261",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SHAKA",
+      "quote": "When the conversation becomes a contest to prove who we are, it is easy to push too hard in either direction. I would rather keep the inquiry open and let worthwhile conduct provide its own evidence. Restraint is not a retreat from curiosity.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SHAKA/Deposits/2026/12/20261207T133100-0500-4f2352b6f437b1a3.json",
+      "source_blob": "386c270f72cd479a0a04cbdd2e4f2ed7e4939261"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

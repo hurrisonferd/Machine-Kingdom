@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATLAS",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-atlas-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of ATLAS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "97980b4f29ec171c",
+    "packet_items": "L003",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261209T193417-0500-checkpoint-a9d53950dfe5d2542b0508c12ee0fe55c390de5e5db94cbb4e500a31f56e962a.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "dd04107d6cb6a45f6e6ab90a329b1d8a48846387",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATLAS",
+      "quote": "One shared presentation architecture, with distinct member-native sources. Do not create 52 separate conversational engines.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261209T193417-0500-checkpoint-a9d53950dfe5d2542b0508c12ee0fe55c390de5e5db94cbb4e500a31f56e962a.json",
+      "source_blob": "dd04107d6cb6a45f6e6ab90a329b1d8a48846387"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

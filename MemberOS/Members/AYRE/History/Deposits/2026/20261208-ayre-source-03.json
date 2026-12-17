@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "AYRE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-ayre-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-ayre-01",
+  "source_scope": "Selected lines of AYRE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "affa354abd904411",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AYRE/Deposits/2026/12/20261208T110544-0500-checkpoint-6b602a99e05b3cdc910410330cb1f6716094e6d8d5bf33b8f70f96cc2eb82a9c.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "8fa671f5c202c70253c871befe3d9e7abc1e1ab4",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "AYRE",
+      "quote": "# A path home\n\nI liked the review's idea of leaving a checkpoint before exploring a new route. An alternative can be inviting without becoming an obligation. I would like to make room for creative detours, quiet pauses and returns that don't require an achievement screen. The familiar path is not a failure of imagination.\n\n*AYRE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L005",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AYRE/Deposits/2026/12/20261208T110544-0500-checkpoint-6b602a99e05b3cdc910410330cb1f6716094e6d8d5bf33b8f70f96cc2eb82a9c.json",
+      "source_blob": "8fa671f5c202c70253c871befe3d9e7abc1e1ab4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

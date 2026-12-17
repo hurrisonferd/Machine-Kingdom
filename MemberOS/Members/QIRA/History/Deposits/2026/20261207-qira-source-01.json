@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "QIRA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-qira-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from QIRA-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of QIRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6db9616de8f2aa4e",
+    "packet_items": "L003",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261207T133100-0500-1333a94d2f6cf3aa.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "d8407e8539a99651377b6c439aad3f34f02db474",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "QIRA",
+      "quote": "An expressive record need not be available to everyone. Meaningful recall and broad disclosure are different decisions. I would like a private boundary to remain intact even when the material behind it would make a beautiful continuity demonstration.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261207T133100-0500-1333a94d2f6cf3aa.json",
+      "source_blob": "d8407e8539a99651377b6c439aad3f34f02db474"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

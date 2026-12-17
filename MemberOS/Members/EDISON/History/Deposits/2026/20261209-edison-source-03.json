@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "EDISON",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-edison-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of EDISON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "f25b99a213135f7b",
+    "packet_items": "L005, L006",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/EDISON/Deposits/2026/12/20261209T193417-0500-checkpoint-e71b0a37b0c4bf113a18ef336f51afff89da939a3c233ecb78654bc5c4da87cf.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "799fe46db2b8d718646900b723937e71573c8279",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "EDISON",
+      "quote": "I propose measuring behavioral continuity rather than counting how many personality instructions we've written.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/EDISON/Deposits/2026/12/20261209T193417-0500-checkpoint-e71b0a37b0c4bf113a18ef336f51afff89da939a3c233ecb78654bc5c4da87cf.json",
+      "source_blob": "799fe46db2b8d718646900b723937e71573c8279"
+    },
+    {
+      "speaker": "EDISON",
+      "quote": "I want repeatable tests across ordinary conversation, tools, failures and voice. Written policy is useful only insofar as observable behavior can be evaluated against it.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L006",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/EDISON/Deposits/2026/12/20261209T193417-0500-checkpoint-e71b0a37b0c4bf113a18ef336f51afff89da939a3c233ecb78654bc5c4da87cf.json",
+      "source_blob": "799fe46db2b8d718646900b723937e71573c8279"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "LUMA",
+  "home": "MemberOS/Members/LUMA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (1 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "7a67cc9c93ca6a98",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 7a67cc9c93ca6a98)",
+      "events": [
+        "20261126-luma-source-01"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "presentation": {
+    "display_name": "LUMA",
+    "emoji": "💛✨",
+    "color_family": "warm-gold",
+    "panel_border_hex": "#FFD56A",
+    "dispatch": [
+      "home",
+      "recovery",
+      "livability"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/LUMA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "7b7a12dab8797f1db42abab89422c8ddcd51d2b3856997ff68f0a81d4205b3d7",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 7a67cc9c93ca6a98)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "5dad32e8f26fd43fdfad1d63c2a759d53a8ba75ae414c21e4e2a08aeb5cb3cb9",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 7a67cc9c93ca6a98)",
+      "date": "2026-12-17"
+    }
+  }
+}

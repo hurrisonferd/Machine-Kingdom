@@ -2,9 +2,9 @@
   "schema": "machine-kingdom.current.v1",
   "authority": "Raven",
   "visibility": "public",
-  "wave": "2d",
-  "wave_status": "Member homes are live under MemberOS/Members/; 12 homes carry approved presentation blocks. 12 shared-event joins are confirmed and indexed. All 20 shared canonical contracts are published; member intake and enrichment selection remain private and member-led.",
-  "member_homes": 12,
+  "wave": "2e",
+  "wave_status": "21 member homes are live. Twelve carry approved presentation blocks; AYRE, QIRA and LUMA carry theirs. Nine homes were built from Raven-approved exact-text packets. Nineteen clean enrichment files were applied; fifteen files and twenty-six private JSON sources remain held by publication terms or deposit extraction.",
+  "member_homes": 21,
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
     "RavenOS": "RavenOS/AGENTS.md",

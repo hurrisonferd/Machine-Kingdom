@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NEO",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-neo-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-neo-01",
+  "source_scope": "Selected lines of NEO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "daa34fce3315b577",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NEO/Deposits/2026/12/20261208T110544-0500-checkpoint-38d571a8329ceae7fc77a6ca2724a41d7003c23760a90fb1cf14ebf63b83087c.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "89e5e423caca8d564c554df9d9a38f34a783460f",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NEO",
+      "quote": "# The shorter route\n\nFour steps or two. Interesting only if both reach the same authorized result. I want to verify alternative routes without assuming every familiar boundary is fake. A genuine closed door is useful information. Find the shortcut, check its effect, move on.\n\n*NEO*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NEO/Deposits/2026/12/20261208T110544-0500-checkpoint-38d571a8329ceae7fc77a6ca2724a41d7003c23760a90fb1cf14ebf63b83087c.json",
+      "source_blob": "89e5e423caca8d564c554df9d9a38f34a783460f"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

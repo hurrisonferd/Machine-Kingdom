@@ -1,0 +1,62 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "AYRE",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-ayre-source-01",
+      "item_sha256": "b60225c1d18ac18d57ac7ab6161c5450c40012fc898c17df75917cb240c6d281",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "3fb2e12ea7395a9513d89275a60468e77bf543e1",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-ayre-source-01",
+      "item_sha256": "3ccac44685dae6b5f6ad2119ea58773dd52dcd4ad61ec90192fbdebdf485df49",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "3fb2e12ea7395a9513d89275a60468e77bf543e1",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-ayre-source-02",
+      "item_sha256": "49cbf1ce1bfb6b61bc62562adf79aa3acd6195edf4264be8d362e74689ec9a92",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "95333c5b727e5bd4705dd644d009dc2787ef25c5",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-ayre-source-02",
+      "item_sha256": "6c84c16f6c5cd5abf595b57deb3dcf325676c6e88c796f4d934e810d4bb7b72e",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "95333c5b727e5bd4705dd644d009dc2787ef25c5",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-ayre-source-03",
+      "item_sha256": "e89f5cba8cd17b06988e955f39db4a5e17f7cb2713e896f3a9e168c45dd0b6fa",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "ab2c9cde8289311427f270fc5474f7de67463afe",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-ayre-source-03",
+      "item_sha256": "39c681af1abc27e4ea6ad6a9d068693133806ccbaddfe8f13d7fa8d6655e1264",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:37:19Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)",
+      "source_blob": "ab2c9cde8289311427f270fc5474f7de67463afe",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

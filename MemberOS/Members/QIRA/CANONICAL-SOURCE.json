@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "QIRA",
+  "home": "MemberOS/Members/QIRA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "6db9616de8f2aa4e",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)",
+      "events": [
+        "20261207-qira-source-01",
+        "20261208-qira-source-02",
+        "20261209-qira-source-03",
+        "20261209-qira-source-04"
+      ],
+      "files": [],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "presentation": {
+    "display_name": "QIRA",
+    "emoji": "💜🔒",
+    "color_family": "magenta-violet",
+    "panel_border_hex": "#B05BE3",
+    "dispatch": [
+      "consent",
+      "boundaries",
+      "proof edge"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/QIRA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "24e544c791243d2bbb464d3fd84e5428836c665c793aa031356d034c89027cc7",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "2685cda1e7f3b522eb62cd1f90f07cc30d8af82e53d519608b86a247d78231b9",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)",
+      "date": "2026-12-17"
+    }
+  }
+}

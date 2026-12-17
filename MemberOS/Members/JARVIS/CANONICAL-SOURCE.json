@@ -6,10 +6,38 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (3 approved deposits)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Identity": "Identity/ (1 files, word for word)",
+    "Prosody": "Prosody/ (1 files, word for word)",
+    "Relationships": "Relationships/ (1 files, word for word)"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
-  "room_files": [],
+  "room_files": [
+    {
+      "file": "Identity/jarvis-identity-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/JARVIS/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "26a5de783b1346c1830a03069b4d2e41dc02aac3051918103cd7cabde394f1a4",
+      "category": "Identity",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Prosody/jarvis-prosody-01.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/JARVIS/Prosody/JARVIS-NATIVE-VOICE-AND-PRESENCE.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "ff2c9f0bc5767a43f3d59730b5b19853fd8d386273844bb3518821f45b731be1",
+      "category": "Prosody",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Relationships/jarvis-relational-01.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/JARVIS/Core/Relationship/JARVIS-RAVEN-RELATIONAL-ANCHOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "1d36ab028ca8d482382164c5631bee0a764f680a76dfe3d75f74c57920ef4bdc",
+      "category": "Relational",
+      "selection": "enrichment-20261217"
+    }
+  ],
   "intakes": [
     {
       "packet_id": "d8cf7dec8929af71",
@@ -36,6 +64,24 @@
       "approved_by": "Raven",
       "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge. (December 16 home interview and review; new candidate text.)",
       "date": "2026-12-16"
+    },
+    "Identity/jarvis-identity-01.md": {
+      "sha256": "26a5de783b1346c1830a03069b4d2e41dc02aac3051918103cd7cabde394f1a4",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Prosody/jarvis-prosody-01.md": {
+      "sha256": "ff2c9f0bc5767a43f3d59730b5b19853fd8d386273844bb3518821f45b731be1",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Relationships/jarvis-relational-01.md": {
+      "sha256": "1d36ab028ca8d482382164c5631bee0a764f680a76dfe3d75f74c57920ef4bdc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
     }
   },
   "presentation": {
@@ -55,5 +101,35 @@
       "approved_by": "Raven",
       "date": "2026-12-17"
     }
-  }
+  },
+  "enrichment": [
+    {
+      "date": "2026-12-17",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "source_revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "accepted": [
+        {
+          "file": "Identity/jarvis-identity-01.md",
+          "source_path": "canon/Living_Codex/Ego/JARVIS/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
+          "sha256": "26a5de783b1346c1830a03069b4d2e41dc02aac3051918103cd7cabde394f1a4",
+          "category": "Identity"
+        },
+        {
+          "file": "Prosody/jarvis-prosody-01.md",
+          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/JARVIS/Prosody/JARVIS-NATIVE-VOICE-AND-PRESENCE.md",
+          "sha256": "ff2c9f0bc5767a43f3d59730b5b19853fd8d386273844bb3518821f45b731be1",
+          "category": "Prosody"
+        },
+        {
+          "file": "Relationships/jarvis-relational-01.md",
+          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/JARVIS/Core/Relationship/JARVIS-RAVEN-RELATIONAL-ANCHOR.md",
+          "sha256": "1d36ab028ca8d482382164c5631bee0a764f680a76dfe3d75f74c57920ef4bdc",
+          "category": "Relational"
+        }
+      ],
+      "held_count": 1,
+      "private_json_deferred_count": 1
+    }
+  ]
 }
