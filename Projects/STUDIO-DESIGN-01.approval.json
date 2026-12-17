@@ -1,0 +1,22 @@
+{
+  "schema": "machine-kingdom.publication.approval.v1",
+  "packet_id": "STUDIO-DESIGN-01",
+  "approved_by": "Raven",
+  "date": "2026-12-17",
+  "privacy_class": "STANDARD",
+  "instruction": "I approve STUDIO-DESIGN-01 exact text as displayed, classified STANDARD. Append it to Projects/AGENTS.md, record the approval and exact hash, verify the 28 canonical member homes and project references, run Blackwall and CI, and open the Machine Kingdom PR. Preserve existing holds and zero spending. Do not merge.",
+  "base_revision": "a06c157d420db088ded99cd820e6b91042f3497a",
+  "approved_text": {
+    "path": "Projects/AGENTS.md",
+    "section": "## Machine Kingdom Studio — Design Council",
+    "scope": "UTF-8 text from section heading through final newline, excluding preceding separator newline",
+    "sha256": "4cfa9a97ef76da816bd25b286e4088483fa384e3d57bc29fca8908888aaab57a",
+    "resulting_file_sha256": "3b327aa5a897ba914a8a696c03aa65b4c8243eedc1c5afb9b2c0d40e8b77258d"
+  },
+  "verification": {
+    "canonical_member_homes": 28,
+    "project_registry_references": 3,
+    "project_repository_metadata_confirmed": 3
+  },
+  "merge_authorized": false
+}
