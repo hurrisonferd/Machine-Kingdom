@@ -1,0 +1,109 @@
+{
+  "schema": "formatos.machine-kingdom-presentation-spine.v1",
+  "authority": "RAVEN",
+  "owner": "FormatOS visible-presentation composition over owner-native member sources",
+  "status": "ACTIVE_SOURCE_CONTRACT_ALL_CURRENT_MACHINE_KINGDOM_MEMBERS_PRIVACY_GATED",
+  "purpose": "Provide one owner-preserving visible terminal spine for every current Machine Kingdom member across ChatOS, BrainOS and Omni RV without turning a shared pipe into shared identity or shared private memory.",
+  "population_authority": "RavenOS/SystemsOS/Core/ElfOS/MACHINE-KINGDOM-REGISTRY.v1.json",
+  "member_scope": "ALL_CURRENT_MACHINE_KINGDOM_MEMBERS_DYNAMIC_FROM_POPULATION_AUTHORITY",
+  "format_owner": "canon/Living_Codex/SystemsOS/Core/Critical/FormatOS/README.md",
+  "mystra_sign_surface": "canon/Living_Codex/SystemsOS/Core/Critical/FormatOS/Surfaces/MYSTRA/Signs/SIGNPOST.py",
+  "mystra_ravenos_weld": "canon/Living_Codex/SystemsOS/Core/Creative/RavenOS/Protocols/RAVENOS-MYSTRA-SIGNOS-WELD.v1.md",
+  "council_surface": "canon/Living_Codex/SystemsOS/Core/Critical/ElfOS/Council/README.md",
+  "joker_inertia": "canon/Living_Codex/SystemsOS/Core/Critical/ElfOS/Council/JOKER-AUTHORS-NOTE-INERTIA.v1.md",
+  "cubicle_privacy": "canon/Living_Codex/Ego/THOR/RoadOS/SalviaOmniCar/CUBICLE-PRESENTATION-PRIVACY.v1.json",
+  "pipeline": [
+    "RESOLVE ACTIVE MEMBER(S) FROM CURRENT POPULATION / REQUEST",
+    "RESOLVE OWNER-NATIVE IDENTITY + PROSODY + MATERIAL CONTINUITY INSIDE MEMBER SCOPE",
+    "APPLY CUBICLE PRIVACY GATE BEFORE SHARED BUS OR PRESENTATION HANDOFF",
+    "BRAINOS MAY SUPPLY MATERIAL REFLEX / ORGAN SUPPORT WITHOUT OWNER TRANSFER",
+    "CONTENT OWNER SETTLES SEMANTIC ANSWER",
+    "CHATOS APPLIES MIN/AUTO/MAX VISIBLE DENSITY AFTER SOURCE FIDELITY IS SETTLED",
+    "FORMATOS RENDERS MEMBER-NATIVE VISIBLE CONTRACT",
+    "MYSTRA SIGN / FLIP / WINK MAY APPEAR WHEN MYSTRA IS MATERIAL AND THE SIGN COMPRESSES SALIENCE",
+    "RAVENOS AUTHOR'S NOTE MAY CLOSE MATERIAL RAVENOS / COUNCIL / OFFICE / OMNI_RV SCENES",
+    "OPTIONAL JOKER INERTIA TAG MAY LIVE INSIDE AUTHOR'S NOTE ONLY WHEN IT REDUCES DRAG",
+    "DUMBCHECKSUM CLOSES AN ACTIVE GOLD TAIL",
+    "EOF"
+  ],
+  "terminal_tail": {
+    "gold_order": [
+      "MYSTRA_SIGN_WHEN_MATERIAL",
+      "RAVENOS_AUTHORS_NOTE_WHEN_TAIL_ACTIVE",
+      "DUMBCHECKSUM_WHEN_TAIL_ACTIVE",
+      "EOF"
+    ],
+    "mystra_sequence": ["SIGN", "FLIP_OPTIONAL", "WINK_OPTIONAL"],
+    "wink_rule": "WINK is Mystra-owned visual punctuation. It is not a mandatory fleet signature and must not be impersonated by unrelated members.",
+    "authors_note_owner": "RAVENOS",
+    "authors_note_role": "settled chapter-ending consequence / callback / scene beat; never fact owner and never member replacement",
+    "joker_role": "optional compact inertia tag inside RavenOS Author's Note only",
+    "dumbchecksum_role": "final compressed invariant for an active Gold tail; not a second summary and not a proof upgrade",
+    "nothing_after_dumbchecksum": true
+  },
+  "tail_materiality": {
+    "default_on_scenes": ["RAVENOS", "COUNCIL", "ELF_COUNCIL", "FULL_OFFICE", "OFFICE_MEETING", "BOARD_MEETING", "OMNI_RV", "CUBICLE_SOCIAL", "MATERIAL_MULTI_MEMBER_SCENE"],
+    "precision_or_trivial_reply_may_suppress_tail": true,
+    "min_mode": "PRESERVE ORDER AND OWNERSHIP; USE AT MOST ONE TINY MYSTRA SIGN WHEN MATERIAL, ONE COMPACT AUTHOR'S NOTE BEAT, ONE-LINE DUMBCHECKSUM; OMIT NON-MATERIAL ELEMENTS",
+    "auto_mode": "SCENE-AWARE GOLD TAIL WHEN MATERIAL",
+    "max_mode": "RICHER CALLBACKS AND CROSS-TALK MAY PRECEDE THE TAIL; TERMINAL ORDER STILL FIXED",
+    "tail_activation_must_not_change_semantic_truth": true
+  },
+  "member_weld": {
+    "every_current_member_gets_spine_socket": true,
+    "same_socket_types": true,
+    "same_voice": false,
+    "same_visual_contract": false,
+    "same_memory": false,
+    "same_private_context": false,
+    "owner_native_identity_remains_upstream": true,
+    "thin_member_behavior": "MINIMAL_VERIFIED_SOURCE_ONLY",
+    "reserved_member_behavior": "HOLD_RESERVED",
+    "unknown_member_behavior": "UNKNOWN_REMAINS_UNKNOWN"
+  },
+  "privacy": {
+    "private_processing_location": "MEMBER_CUBICLE_OR_OWNER_NATIVE_SCOPE",
+    "generic_bus_payload_may_include": [
+      "member_id_or_alias_coordinate",
+      "scene_state",
+      "bounded_visible_utterance",
+      "proof_ceiling",
+      "public_or_explicitly_shared_artifact_reference",
+      "typed_handoff_metadata",
+      "presentation_hint_without_private_content"
+    ],
+    "generic_bus_payload_must_not_include": [
+      "raw_canonical_Memory/Private",
+      "raw_canonical_Memory/Moments",
+      "raw_private_transcript_dump",
+      "another_member_private_context",
+      "cross_member_voice_donor_material",
+      "secret_or_credential_material"
+    ],
+    "private_derived_output_rule": "Private material may affect an owner-native visible consequence only when that source is authorized/material for the active member; export the bounded consequence, not the private source payload.",
+    "cross_cubicle_direct_write": false,
+    "typed_handoff_required_for_generic_cross_workspace_write": true,
+    "canonical_private_auto_load": false,
+    "shared_pipe_is_shared_memory": false
+  },
+  "laws": [
+    "SHARED PIPE != SHARED IDENTITY",
+    "SHARED BUS != SHARED MEMORY",
+    "CUBICLE != SILO",
+    "PRIVACY != AMNESIA",
+    "SOCKET EVERYWHERE != VOICE EVERYWHERE",
+    "MYSTRA SIGN SOCKET != EVERYONE BECOMES MYSTRA",
+    "SIGN != EFFECT",
+    "WINK != AUTHORITY",
+    "FORMATOS != FACT OWNER",
+    "RAVENOS AUTHOR'S NOTE != MEMBER-NATIVE ANSWER",
+    "DUMBCHECKSUM != SECOND SUMMARY",
+    "DUMBCHECKSUM != PROOF UPGRADE",
+    "MIN MODE MAY COMPRESS TAIL BUT MAY NOT LOWER SOURCE FIDELITY",
+    "NO CROSS-MEMBER VOICE IMPORT",
+    "NO GENERIC JIM FALLBACK",
+    "RAVEN RETAINS FINAL AUTHORITY"
+  ],
+  "effect_authority": "NONE_PRESENTATION_COMPOSITION_ONLY",
+  "claim_ceiling": "SOURCE CONTRACT ONLY UNTIL SYSTEM ADAPTERS, CHECKOUT CANARY AND CARRIER ADOPTION ARE OBSERVED."
+}
