@@ -12,6 +12,9 @@ For each MemberOS/Members/<NAME>/:
   TEXT_CHANGED    one of those files differs from the exact bytes Raven approved.
   IMAGE_TOO_LARGE a Profile/ image is over 2 MB.
   UNKNOWN_FILE    a file outside the home's fixed files, History/Deposits/ and its rooms.
+  MANIFEST_*      CANONICAL-SOURCE.json is missing, malformed, names another member/home, declares an
+                  unknown, missing or empty room, leaves a room undeclared, or lists a room file whose
+                  bytes do not match its sha256.
 
 A home holds only: README.md, BIOGRAPHY.md, AGENTS.md, CANONICAL-SOURCE.json, CARD.json,
 Approvals/OWNER-REVIEW.v2.json, History/Deposits/<year>/*.json, and files directly inside the
@@ -59,6 +62,7 @@ IMAGE_ROOMS = ("Profile",)
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp")
 MAX_IMAGE = 2 * 1024 * 1024
 SOURCE = "CANONICAL-SOURCE.json"
+MANIFEST_SCHEMA = "memberos.canonical-source.v1"
 FIXED = {"AGENTS.md", SOURCE, "CARD.json", "Approvals/OWNER-REVIEW.v2.json"}
 DEPOSIT_LABELS = ("summary", "source_scope", "limitations")
 DEPOSIT_FIELDS = {"schema", "member", "timestamp_est", "harvested", "shared_event_id", "privacy_class", "provenance",
@@ -202,9 +206,65 @@ def check_deposits(root: Path, home: Path, member: str) -> list[dict[str, Any]]:
     return found
 
 
+def check_manifest(home: Path) -> list[dict[str, Any]]:
+    """CANONICAL-SOURCE.json must describe this home, its rooms and its listed room files exactly."""
+    member = home.name
+    path = home / SOURCE
+    if not path.is_file():
+        return [{"member": member, "rule": "MANIFEST_MISSING"}]
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError:
+        return [{"member": member, "rule": "MANIFEST_INVALID", "detail": "not JSON"}]
+    if not isinstance(data, dict):
+        return [{"member": member, "rule": "MANIFEST_INVALID", "detail": "not an object"}]
+    found: list[dict[str, Any]] = []
+    if data.get("schema") != MANIFEST_SCHEMA:
+        found.append({"member": member, "rule": "MANIFEST_SCHEMA", "value": data.get("schema")})
+    if data.get("member") != member:
+        found.append({"member": member, "rule": "MANIFEST_MEMBER", "value": data.get("member")})
+    expected_home = f"MemberOS/Members/{member}/"
+    if data.get("home") != expected_home:
+        found.append({"member": member, "rule": "MANIFEST_HOME", "value": data.get("home")})
+    rooms = data.get("rooms")
+    if not isinstance(rooms, dict):
+        found.append({"member": member, "rule": "MANIFEST_ROOMS", "detail": "rooms must be an object"})
+        rooms = {}
+    allowed = set(ROOMS) | {"History", "Approvals"}
+    for room in sorted(rooms):
+        if room not in allowed:
+            found.append({"member": member, "rule": "MANIFEST_ROOM_UNKNOWN", "room": room})
+            continue
+        if room in ("History", "Approvals"):
+            continue
+        room_path = home / room
+        if not room_path.is_dir():
+            found.append({"member": member, "rule": "MANIFEST_ROOM_MISSING", "room": room})
+        elif not any(p.is_file() for p in room_path.iterdir()):
+            found.append({"member": member, "rule": "MANIFEST_ROOM_EMPTY", "room": room})
+    for room_path in sorted(p for p in home.iterdir() if p.is_dir()):
+        if room_path.name not in ("History", "Approvals") and room_path.name not in rooms:
+            found.append({"member": member, "rule": "MANIFEST_ROOM_UNDECLARED", "room": room_path.name})
+    for entry in data.get("room_files") or []:
+        if not isinstance(entry, dict):
+            found.append({"member": member, "rule": "MANIFEST_ROOM_FILE", "detail": "not an object"})
+            continue
+        name, sha = entry.get("file"), entry.get("sha256")
+        if not isinstance(name, str) or not isinstance(sha, str):
+            found.append({"member": member, "rule": "MANIFEST_ROOM_FILE", "file": name})
+            continue
+        target = home / name
+        if not target.is_file():
+            found.append({"member": member, "rule": "MANIFEST_ROOM_FILE_MISSING", "file": name})
+        elif hashlib.sha256(target.read_bytes()).hexdigest() != sha:
+            found.append({"member": member, "rule": "MANIFEST_ROOM_FILE_CHANGED", "file": name})
+    return found
+
+
 def check_home(root: Path, home: Path) -> list[dict[str, Any]]:
     member = home.name
-    found: list[dict[str, Any]] = check_deposits(root, home, member)
+    found: list[dict[str, Any]] = check_manifest(home)
+    found += check_deposits(root, home, member)
     card = home / "CARD.json"
     if card.is_file():
         try:

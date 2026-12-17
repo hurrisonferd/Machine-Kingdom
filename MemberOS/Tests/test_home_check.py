@@ -37,6 +37,9 @@ class HomeCheck(unittest.TestCase):
         dep.write_text(json.dumps({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD",
                                    "summary": "Trophy night.",
                                    "dialogue_excerpts": [{"speaker": "KYU", "quote": "Another trophy?!"}]}))
+        (self.home / hc.SOURCE).write_text(json.dumps({
+            "schema": hc.MANIFEST_SCHEMA, "member": "KYU", "home": "MemberOS/Members/KYU/",
+            "rooms": {"History": {}, "Approvals": {}}}), encoding="utf-8")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -71,10 +74,16 @@ class HomeCheck(unittest.TestCase):
         (self.home / "CARD.json").write_text(json.dumps(data))
         self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_ROW"])
 
-    def approve_text(self, name):
+    def declare(self, room):
         source = self.home / hc.SOURCE
-        if not source.is_file():
-            source.write_text(json.dumps({"member": "KYU"}))
+        doc = json.loads(source.read_text(encoding="utf-8"))
+        doc.setdefault("rooms", {}).setdefault(room, {})
+        source.write_text(json.dumps(doc), encoding="utf-8")
+
+    def approve_text(self, name):
+        room = name.split("/")[0]
+        if "/" in name and room in hc.ROOMS:
+            self.declare(room)
         return hc.record_text_approval(self.home, name, "Raven", "test approval", "2026-12-15")
 
     def test_carrier_text_in_front_door_fails(self):
@@ -120,6 +129,7 @@ class HomeCheck(unittest.TestCase):
     def test_writings_need_exact_approval(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / hc.WRITINGS).mkdir()
+        self.declare("Writings")
         (self.home / "Writings/POEM.md").write_text("# Poem\n\nPulse.\n")
         self.assertEqual(hc.check(self.root), [{"member": "KYU", "rule": "UNAPPROVED_TEXT", "file": "Writings/POEM.md"}])
         self.approve_text("Writings/POEM.md")
@@ -130,6 +140,7 @@ class HomeCheck(unittest.TestCase):
     def test_writings_hold_only_markdown(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "Writings/notes").mkdir(parents=True)
+        self.declare("Writings")
         (self.home / "Writings/notes/a.md").write_text("x\n")
         (self.home / "Writings/b.txt").write_text("x\n")
         self.assertEqual(sorted(f["file"] for f in hc.check(self.root)), ["Writings/b.txt", "Writings/notes/a.md"])
@@ -154,6 +165,7 @@ class HomeCheck(unittest.TestCase):
     def test_every_room_file_needs_exact_approval(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "Attractors").mkdir()
+        self.declare("Attractors")
         (self.home / "Attractors/core-attractor.md").write_text("I hold the thread.\n")
         self.assertEqual([f["rule"] for f in hc.check(self.root)], ["UNAPPROVED_TEXT"])
         self.approve_text("Attractors/core-attractor.md")
@@ -198,6 +210,9 @@ class HomeDeposits(unittest.TestCase):
         self.write({"member": "KYU", "shared_event_id": "ev-1", "privacy_class": "STANDARD", "summary": "Trophy night.",
                     "dialogue_excerpts": [{"speaker": "KYU", "quote": "Another trophy?!"},
                                           {"speaker": "KYU", "quote": "Bunny out."}]})
+        (self.root / "MemberOS/Members/KYU" / hc.SOURCE).write_text(json.dumps({
+            "schema": hc.MANIFEST_SCHEMA, "member": "KYU", "home": "MemberOS/Members/KYU/",
+            "rooms": {"History": {}, "Approvals": {}}}), encoding="utf-8")
 
     def tearDown(self):
         self.tmp.cleanup()

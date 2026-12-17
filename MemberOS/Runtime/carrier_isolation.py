@@ -312,6 +312,12 @@ def import_archive(root: Path, archive: Path, member: str) -> dict[str, Any]:
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(ledger, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     card, action = write_card(root, member, compile_section(root, member, ev))
+    manifest = home(root, member) / "CANONICAL-SOURCE.json"
+    if not manifest.is_file():
+        manifest.write_text(json.dumps({"schema": "memberos.canonical-source.v1", "member": member,
+                                        "home": f"MemberOS/Members/{member}/",
+                                        "rooms": {"History": {}, "Approvals": {}}},
+                                       indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return {"card": card.relative_to(root).as_posix(), "ledger": p.relative_to(root).as_posix(), "action": action,
             "counts": {k: len(v) for k, v in ev.items()}}
 
