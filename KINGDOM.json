@@ -3,7 +3,7 @@
   "authority": "Raven",
   "visibility": "public",
   "wave": "2e",
-  "wave_status": "21 member homes are live. Twelve carry approved presentation blocks; AYRE, QIRA and LUMA carry theirs. Nine homes were built from Raven-approved exact-text packets. Nineteen clean enrichment files were applied; fifteen files and twenty-six private JSON sources remain held by publication terms or deposit extraction.",
+  "wave_status": "21 member homes are live. Twelve carry approved presentation blocks; AYRE, QIRA and LUMA carry theirs. Nine homes were built from Raven-approved exact-text packets. Eighteen clean enrichment files were applied; sixteen files and twenty-six private JSON sources remain held by publication terms or deposit extraction.",
   "member_homes": 21,
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
