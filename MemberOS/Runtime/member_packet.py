@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from members import canonical_member, home, repo_root  # noqa: E402
+from members import canonical_member, home, repo_root, resolve  # noqa: E402
 
 SECTION_SCHEMA = "memberos.carrier-isolation.v2"
 LEDGER_SCHEMA = "memberos.owner-review.v2"
@@ -94,7 +94,11 @@ def characterization(root: Path, member: str) -> dict[str, Any]:
 
 
 def packet(root: Path, member: str) -> dict[str, Any]:
-    return {"member": canonical_member(member), "characterization": characterization(root, member),
+    found = resolve(member, root=root)
+    if found["state"] != "AVAILABLE":
+        return {"member": found["member"], "state": found["state"],
+                "characterization": {"status": found["state"]}, "private_continuity": "OFF"}
+    return {"member": found["member"], "characterization": characterization(root, found["member"]),
             "private_continuity": "OFF"}
 
 

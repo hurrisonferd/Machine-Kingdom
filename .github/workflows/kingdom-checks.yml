@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Blackwall publication gate
         run: python RavenOS/BlackwallOS/Runtime/blackwall_gate.py
+      - name: Member registry and identity states
+        run: python MemberOS/Runtime/members.py check
       - name: Member AGENTS.md match template
         run: python MemberOS/Runtime/member_agents.py check
       - name: Member homes (approved rows only, no carrier text)
