@@ -1,0 +1,81 @@
+{
+  "schema": "machine-kingdom.project.v1",
+  "id": "HeartTech",
+  "name": "HeartTech",
+  "repository": "hurrisonferd/HeartTech",
+  "visibility": "private",
+  "pinned_revision": "ee4334dc5aababd6211c6a2063bcb3cb66a4bdb0",
+  "summary": "Personal AI character creation, expressive conversation and user-controlled portability.",
+  "status": "Concept and business planning; prototype and validation pending.",
+  "stack": {},
+  "director": "RAVEN",
+  "publication": {
+    "rule": "Projects/AGENTS.md#publication",
+    "approved_text": {
+      "ARCHITECTURE.md": {
+        "sha256": "d35b36091e542a39fb87a0aa82cbf54ddaf6b64f75a3843015e7de08e4496ba3",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "BUSINESS_PLAN.md": {
+        "sha256": "6c13a064aad538fc795276481b1fcf0f8d24fa4a5f7c05a0323bb332290b5161",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "HISTORY.md": {
+        "sha256": "46fc88e2fdd7963b6ab81772a0f004f9d324e11d17a5f2d20a6b043c62dcbdf4",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "PRIVACY_CHARTER.md": {
+        "sha256": "c799c1f10947fa24a27c097a7eaa1f7228aaf66e2f78e63db246a1fbccba7d46",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "PRODUCT_VISION.md": {
+        "sha256": "bb431cb3a41c7465530c398b6223329893579214de2645e3085f3ed006a7fec4",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "README.md": {
+        "sha256": "72d916d2582eb68ef44c18d0b553b372c9906b5fdebdd381d5155562e6d2d1aa",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "ROADMAP.md": {
+        "sha256": "1f477718812153bfa951fff304c3eaf7310f39aea48e654198ccd319e9b7d149",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      },
+      "Research/MARKET_RESEARCH_PLAN.md": {
+        "sha256": "639680ad574c4afb39fdd87a6040cb319cbea811aed70b5b891f8cce27acfd48",
+        "approved_by": "Raven",
+        "date": "2026-12-16",
+        "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+      }
+    },
+    "privacy_class": "STANDARD",
+    "navigation_approval": {
+      "path": "Projects/README.md",
+      "sha256": "89b75a255d1b4b4e850073de9ce158125c72cb5aa295eee8b98959ec57850393",
+      "approved_by": "Raven",
+      "date": "2026-12-16",
+      "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+    },
+    "source_introduction_approval": {
+      "path": "README.md",
+      "sha256": "ad781b725cd0d7745fc48f9f8fbeb2c4c17e50c4aad07459e2fc243983c807af",
+      "revision": "ee4334dc5aababd6211c6a2063bcb3cb66a4bdb0",
+      "approved_by": "Raven",
+      "date": "2026-12-16",
+      "instruction": "I approve HEARTTECH-GENESIS-01-R2 exact texts H01–H11 and STANDARD publication classification as presented. Authorize a private hurrisonferd/HeartTech source repository and its approved introduction. Bind the actual revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Preserve zero spending and all existing holds. Do not merge."
+    }
+  }
+}
