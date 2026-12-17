@@ -1,0 +1,53 @@
+{
+  "schema": "machine-kingdom.project.v1",
+  "id": "GemCore",
+  "name": "GemCore",
+  "repository": "hurrisonferd/GemCore",
+  "visibility": "private",
+  "pinned_revision": "72d1537d482fc6ccba4a1312eb477d9df8449afd",
+  "summary": "Original layered gem puzzle game.",
+  "status": "Concept and planning; prototype pending.",
+  "stack": {},
+  "director": "RAVEN",
+  "publication": {
+    "rule": "Projects/AGENTS.md#publication",
+    "approved_text": {
+      "README.md": {
+        "sha256": "d76b23c3eb77e9599a216b91d7f5ed978fbdebfe14090526add3a09ce433f7bc",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "instruction": "I approve GEMCORE-GENESIS-01 exact texts G01–G05 as presented, with STANDARD classification for G01–G03 only. Authorize a private hurrisonferd/GemCore source repository and its approved introduction/design. Bind its actual commit revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Do not merge. No spending or private archive search is authorized."
+      },
+      "HISTORY.md": {
+        "sha256": "54bf7ca199bf8f02551e1526e5cb2deddeebce8c3cc95b69dbc53cc655f9881a",
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "instruction": "I approve GEMCORE-GENESIS-01 exact texts G01–G05 as presented, with STANDARD classification for G01–G03 only. Authorize a private hurrisonferd/GemCore source repository and its approved introduction/design. Bind its actual commit revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Do not merge. No spending or private archive search is authorized."
+      }
+    },
+    "privacy_class": "STANDARD",
+    "navigation_approval": {
+      "path": "Projects/README.md",
+      "sha256": "8015e78abb3fbc6c6f0e9535483e788bf54d866a010ca3dd98f4b23786f09740",
+      "approved_by": "Raven",
+      "date": "2026-12-17",
+      "instruction": "I approve GEMCORE-GENESIS-01 exact texts G01–G05 as presented, with STANDARD classification for G01–G03 only. Authorize a private hurrisonferd/GemCore source repository and its approved introduction/design. Bind its actual commit revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Do not merge. No spending or private archive search is authorized."
+    },
+    "source_introduction_approval": {
+      "path": "README.md",
+      "revision": "72d1537d482fc6ccba4a1312eb477d9df8449afd",
+      "sha256": "338bf62fa6cad32d0510f5070e1a5dff6469545f769b7a680bffb7366e7047e5",
+      "approved_by": "Raven",
+      "date": "2026-12-17",
+      "instruction": "I approve GEMCORE-GENESIS-01 exact texts G01–G05 as presented, with STANDARD classification for G01–G03 only. Authorize a private hurrisonferd/GemCore source repository and its approved introduction/design. Bind its actual commit revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Do not merge. No spending or private archive search is authorized."
+    },
+    "source_design_approval": {
+      "path": "DESIGN_CANDIDATE.md",
+      "revision": "72d1537d482fc6ccba4a1312eb477d9df8449afd",
+      "sha256": "4239c49d46582b103b8071bd844b317fa4ec3dd04d3fb2fb267e5b2eb008beab",
+      "approved_by": "Raven",
+      "date": "2026-12-17",
+      "instruction": "I approve GEMCORE-GENESIS-01 exact texts G01–G05 as presented, with STANDARD classification for G01–G03 only. Authorize a private hurrisonferd/GemCore source repository and its approved introduction/design. Bind its actual commit revision, record approval hashes, regenerate project navigation, run Blackwall and CI, and open the Machine Kingdom PR. Do not merge. No spending or private archive search is authorized."
+    }
+  }
+}
