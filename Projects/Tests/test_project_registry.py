@@ -156,6 +156,58 @@ class Homes(unittest.TestCase):
         self.assertEqual(entry["verified_revision"]["revision"], REV)
         self.assertEqual(entry["adopted_revision"]["revision"], REV)
 
+    def native(self):
+        self.manifest.update(hosting="native_research", repository=pr.NATIVE_REPOSITORY,
+                             visibility="public", source_path="Projects/Game", pinned_revision=None)
+        self.save()
+
+    def test_native_research_registry_is_deterministic(self):
+        self.native()
+        self.assertEqual(self.ok(), [])
+        first = (self.root / pr.REGISTRY).read_bytes()
+        self.assertEqual(self.ok(), [])
+        self.assertEqual(first, (self.root / pr.REGISTRY).read_bytes())
+        entry = json.loads(first)["projects"][0]
+        self.assertEqual(entry["hosting"], "native_research")
+        self.assertEqual(entry["source_path"], "Projects/Game")
+        self.assertIsNone(entry["pinned_revision"])
+
+    def test_native_research_rejects_invalid_bindings(self):
+        for key, value in (("repository", "owner/game"), ("visibility", "private"),
+                           ("source_path", "Projects/Other"), ("pinned_revision", REV)):
+            with self.subTest(key=key):
+                self.native()
+                self.manifest[key] = value
+                self.save()
+                self.assertTrue(any(key in p for p in self.ok()))
+        self.native()
+        del self.manifest["pinned_revision"]
+        self.save()
+        self.assertTrue(any("pinned_revision" in p for p in self.ok()))
+
+    def test_native_research_rejects_revision_claims_and_needs_approval(self):
+        self.native()
+        self.revision("verified_revision", method="source inspection")
+        self.assertTrue(any("must not declare verified_revision" in p for p in self.ok()))
+        del self.manifest["verified_revision"]
+        self.save()
+        (self.home / "HISTORY.md").write_text("Unapproved research.\n", encoding="utf-8")
+        self.assertTrue(any("UNAPPROVED_TEXT" in p for p in self.ok()))
+
+    def test_independent_pins_and_unknown_hosting(self):
+        self.manifest["pinned_revision"] = None
+        self.save()
+        self.assertTrue(any("40-character" in p for p in self.ok()))
+        self.manifest.update(hosting="unexpected", pinned_revision=REV)
+        self.save()
+        self.assertTrue(any("unknown hosting" in p for p in self.ok()))
+        del self.manifest["hosting"]
+        self.save()
+        self.assertEqual(self.ok(), [])
+        entry = json.loads((self.root / pr.REGISTRY).read_text())["projects"][0]
+        self.assertNotIn("hosting", entry)
+        self.assertNotIn("source_path", entry)
+
 
 if __name__ == "__main__":
     unittest.main()

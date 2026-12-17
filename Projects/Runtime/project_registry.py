@@ -32,6 +32,7 @@ NO_APPROVAL_NEEDED = {MANIFEST, "AGENTS.md"}
 REQUIRED_FILES = (MANIFEST, "README.md")
 REQUIRED_TEXT = ("name", "summary", "status")
 VISIBILITY = {"public", "private"}
+NATIVE_REPOSITORY = "hurrisonferd/Machine-Kingdom"
 SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
 REPOSITORY = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 REVISION = re.compile(r"^[0-9a-f]{40}$")
@@ -103,8 +104,26 @@ def home_problems(home: Path) -> list[str]:
         found.append(f"{name}: repository must be owner/name")
     if doc.get("visibility") not in VISIBILITY:
         found.append(f"{name}: visibility must be public or private")
-    if not REVISION.fullmatch(str(doc.get("pinned_revision", ""))):
-        found.append(f"{name}: pinned_revision must be a full 40-character commit id")
+    hosting = doc.get("hosting", "independent")
+    if hosting == "native_research":
+        if doc.get("repository") != NATIVE_REPOSITORY:
+            found.append(f"{name}: native research repository must be {NATIVE_REPOSITORY}")
+        if doc.get("visibility") != "public":
+            found.append(f"{name}: native research visibility must be public")
+        if doc.get("source_path") != f"Projects/{name}":
+            found.append(f"{name}: native research source_path must match its home")
+        if "pinned_revision" not in doc or doc["pinned_revision"] is not None:
+            found.append(f"{name}: native research pinned_revision must be null")
+        for key in ("verified_revision", "adopted_revision"):
+            if key in doc:
+                found.append(f"{name}: native research must not declare {key}")
+    elif hosting == "independent":
+        if not REVISION.fullmatch(str(doc.get("pinned_revision", ""))):
+            found.append(f"{name}: pinned_revision must be a full 40-character commit id")
+        if "source_path" in doc:
+            found.append(f"{name}: independent project must not declare source_path")
+    else:
+        found.append(f"{name}: unknown hosting mode")
     verified = _revision_block(doc, "verified_revision", name, found)
     adopted = _revision_block(doc, "adopted_revision", name, found)
     if adopted is not None:
@@ -152,6 +171,9 @@ def build(root: Path) -> str:
             "pinned_revision": doc.get("pinned_revision"),
             "status": doc.get("status"),
         }
+        if doc.get("hosting") == "native_research":
+            entry["hosting"] = doc["hosting"]
+            entry["source_path"] = doc.get("source_path")
         for key in ("verified_revision", "adopted_revision"):
             if isinstance(doc.get(key), dict):
                 entry[key] = doc[key]
