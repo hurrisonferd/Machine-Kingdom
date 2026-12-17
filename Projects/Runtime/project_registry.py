@@ -35,6 +35,7 @@ VISIBILITY = {"public", "private"}
 SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
 REPOSITORY = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 REVISION = re.compile(r"^[0-9a-f]{40}$")
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SHA256 = re.compile(r"^[0-9a-f]{64}$")
 
 
@@ -65,6 +66,25 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def _revision_block(doc: dict[str, Any], key: str, name: str, found: list[str]) -> dict[str, Any] | None:
+    block = doc.get(key)
+    if block is None:
+        return None
+    if not isinstance(block, dict):
+        found.append(f"{name}: {key} must be an object")
+        return None
+    if not REVISION.fullmatch(str(block.get("revision", ""))):
+        found.append(f"{name}: {key}.revision must be a full 40-character commit id")
+    if not isinstance(block.get("by"), str) or not block["by"].strip():
+        found.append(f"{name}: {key}.by must be non-empty text")
+    if not DATE.fullmatch(str(block.get("date", ""))):
+        found.append(f"{name}: {key}.date must be YYYY-MM-DD")
+    field = "method" if key == "verified_revision" else "evidence"
+    if not isinstance(block.get(field), str) or not block[field].strip():
+        found.append(f"{name}: {key}.{field} must be non-empty text")
+    return block
+
+
 def home_problems(home: Path) -> list[str]:
     name = home.name
     found = [f"{name}: missing {f}" for f in REQUIRED_FILES if not (home / f).is_file()]
@@ -85,6 +105,13 @@ def home_problems(home: Path) -> list[str]:
         found.append(f"{name}: visibility must be public or private")
     if not REVISION.fullmatch(str(doc.get("pinned_revision", ""))):
         found.append(f"{name}: pinned_revision must be a full 40-character commit id")
+    verified = _revision_block(doc, "verified_revision", name, found)
+    adopted = _revision_block(doc, "adopted_revision", name, found)
+    if adopted is not None:
+        if verified is None:
+            found.append(f"{name}: adopted_revision needs a verified_revision")
+        elif adopted.get("revision") != verified.get("revision"):
+            found.append(f"{name}: adopted_revision must match the verified revision")
     for key in REQUIRED_TEXT:
         if not isinstance(doc.get(key), str) or not doc[key].strip():
             found.append(f"{name}: {key} must be non-empty text")
@@ -116,7 +143,7 @@ def build(root: Path) -> str:
         doc = load(home)
         if doc is None or doc.get("id") != home.name:
             continue
-        entries.append({
+        entry = {
             "id": doc["id"],
             "name": doc.get("name"),
             "manifest": f"Projects/{home.name}/{MANIFEST}",
@@ -124,7 +151,11 @@ def build(root: Path) -> str:
             "visibility": doc.get("visibility"),
             "pinned_revision": doc.get("pinned_revision"),
             "status": doc.get("status"),
-        })
+        }
+        for key in ("verified_revision", "adopted_revision"):
+            if isinstance(doc.get(key), dict):
+                entry[key] = doc[key]
+        entries.append(entry)
     doc = {"schema": REGISTRY_SCHEMA, "generated_by": "Projects/Runtime/project_registry.py", "projects": entries}
     return json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
 

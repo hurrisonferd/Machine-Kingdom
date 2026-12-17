@@ -13,6 +13,7 @@ sys.path.insert(0, str(HERE.parents[1] / "Runtime"))
 import project_registry as pr  # noqa: E402
 
 REV = "f57bd20891e153d93f61dd8488f280f81fa3ff97"
+OTHER = "a" * 40
 
 
 class Homes(unittest.TestCase):
@@ -44,6 +45,12 @@ class Homes(unittest.TestCase):
     def ok(self):
         pr.write(self.root)
         return pr.problems(self.root)
+
+    def revision(self, key, revision=REV, **extra):
+        block = {"revision": revision, "by": "OpenHands", "date": "2026-12-17"}
+        block.update(extra)
+        self.manifest[key] = block
+        self.save()
 
     def test_valid_home_passes_and_registry_points_at_manifest(self):
         self.assertEqual(self.ok(), [])
@@ -108,6 +115,46 @@ class Homes(unittest.TestCase):
         self.save()
         (self.home / "HISTORY.md").write_text("Public repo, unapproved history.\n", encoding="utf-8")
         self.assertTrue(any("UNAPPROVED_TEXT" in p for p in self.ok()))
+
+    def test_no_revision_claim_is_allowed(self):
+        self.assertEqual(self.ok(), [])
+        entry = json.loads((self.root / pr.REGISTRY).read_text(encoding="utf-8"))["projects"][0]
+        self.assertNotIn("verified_revision", entry)
+        self.assertNotIn("adopted_revision", entry)
+
+    def test_verified_revision_is_checked(self):
+        self.revision("verified_revision", method="source inspection")
+        self.assertEqual(self.ok(), [])
+        self.manifest["verified_revision"]["revision"] = "abc"
+        self.save()
+        self.assertTrue(any("verified_revision.revision" in p for p in self.ok()))
+        self.manifest["verified_revision"]["revision"] = REV
+        del self.manifest["verified_revision"]["method"]
+        self.save()
+        self.assertTrue(any("verified_revision.method" in p for p in self.ok()))
+
+    def test_revision_date_must_be_iso(self):
+        self.revision("verified_revision", method="source inspection")
+        self.manifest["verified_revision"]["date"] = "17-12-2026"
+        self.save()
+        self.assertTrue(any("verified_revision.date" in p for p in self.ok()))
+
+    def test_adopted_revision_needs_verified_match(self):
+        self.revision("adopted_revision", evidence="native run")
+        self.assertTrue(any("needs a verified_revision" in p for p in self.ok()))
+        self.revision("verified_revision", method="source inspection")
+        self.assertEqual(self.ok(), [])
+        self.manifest["adopted_revision"]["revision"] = OTHER
+        self.save()
+        self.assertTrue(any("must match" in p for p in self.ok()))
+
+    def test_registry_carries_revision_blocks(self):
+        self.revision("verified_revision", method="source inspection")
+        self.revision("adopted_revision", evidence="native run")
+        self.assertEqual(self.ok(), [])
+        entry = json.loads((self.root / pr.REGISTRY).read_text(encoding="utf-8"))["projects"][0]
+        self.assertEqual(entry["verified_revision"]["revision"], REV)
+        self.assertEqual(entry["adopted_revision"]["revision"], REV)
 
 
 if __name__ == "__main__":

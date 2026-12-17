@@ -18,6 +18,17 @@ No empty rooms, and no project numbering.
 
 `Registry.json` is generated from the manifests: run `python Projects/Runtime/project_registry.py write`, never edit it by hand.
 
+## Revisions
+
+`pinned_revision` is the pointer the home publishes. It is not proof that the revision was inspected or run.
+
+Optional, and never inferred:
+
+- `verified_revision` records the revision actually inspected, with `method`, `by` and `date`.
+- `adopted_revision` records the revision whose behaviour was adopted, with `evidence`, `by` and `date`.
+
+`adopted_revision` requires `verified_revision` and must name the same commit. A missing block stays unknown; do not fill it from a repository listing, a build log or a carrier claim. `pinned_revision` may differ from a verified revision; that difference is information, not an error.
+
 ## Publication
 
 - Repository visibility and publication are separate decisions. A private project may have a public home; a public
