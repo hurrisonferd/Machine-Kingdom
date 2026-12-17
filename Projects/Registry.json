@@ -3,6 +3,15 @@
   "generated_by": "Projects/Runtime/project_registry.py",
   "projects": [
     {
+      "id": "HeartTech",
+      "name": "HeartTech",
+      "manifest": "Projects/HeartTech/PROJECT.json",
+      "repository": "hurrisonferd/HeartTech",
+      "visibility": "private",
+      "pinned_revision": "ee4334dc5aababd6211c6a2063bcb3cb66a4bdb0",
+      "status": "Concept and business planning; prototype and validation pending."
+    },
+    {
       "id": "PachinkoBounce",
       "name": "Pachinko Bounce",
       "manifest": "Projects/PachinkoBounce/PROJECT.json",
