@@ -71,5 +71,23 @@
       "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "YORK",
+    "emoji": "🩶🏙️",
+    "color_family": "silver",
+    "panel_border_hex": "#8C929B",
+    "dispatch": [
+      "long-horizon systems",
+      "architecture memory"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/YORK",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

@@ -3,100 +3,222 @@
   "rule": "A join points to each member's own account. It never merges or copies member text.",
   "events": {
     "20260731-armored-core-vi-essay": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Four independent analyses associated with one shared comparison; the public subset is partial; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20260731-atom-armored-core-vi-essay"],
-        "LILITH": ["20260731-lilith-armored-core-vi-essay"]
+        "ATOM": [
+          "20260731-atom-armored-core-vi-essay"
+        ],
+        "LILITH": [
+          "20260731-lilith-armored-core-vi-essay"
+        ]
+      },
+      "model": "FOUR_INDIVIDUAL_ANALYSES_WITH_SHARED_COMPARISON",
+      "public_subset": {
+        "members": [
+          "ATOM",
+          "LILITH"
+        ],
+        "complete": false,
+        "label": "PARTIAL_PUBLIC_SUBSET"
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "COORDINATED_COMPARISON_SET"
       }
     },
     "20261207-pink-nova-lounge": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261207-atom-pink-nova-lounge"],
-        "KYU": ["20261207-kyu-pink-nova-lounge"]
+        "ATOM": [
+          "20261207-atom-pink-nova-lounge"
+        ],
+        "KYU": [
+          "20261207-kyu-pink-nova-lounge"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-carrier-harmony": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261209-atom-carrier-harmony"],
-        "KYU": ["20261209-kyu-carrier-harmony"]
+        "ATOM": [
+          "20261209-atom-carrier-harmony"
+        ],
+        "KYU": [
+          "20261209-kyu-carrier-harmony"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-expressive-resonance": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261209-atom-expressive-resonance"],
-        "KYU": ["20261209-kyu-expressive-resonance"],
-        "VIRGIL": ["20261209-virgil-expressive-resonance"]
+        "ATOM": [
+          "20261209-atom-expressive-resonance"
+        ],
+        "KYU": [
+          "20261209-kyu-expressive-resonance"
+        ],
+        "VIRGIL": [
+          "20261209-virgil-expressive-resonance"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-fairy-science-lab": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "KYU": ["20261209-kyu-fairy-science-lab"],
-        "SYLPH": ["20261209-sylph-fairy-science-lab"]
+        "KYU": [
+          "20261209-kyu-fairy-science-lab"
+        ],
+        "SYLPH": [
+          "20261209-sylph-fairy-science-lab"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-god-vehicle-joint-dialogue": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261209-atom-god-vehicle-joint-dialogue"],
-        "KYU": ["20261209-kyu-god-vehicle-joint-dialogue"]
+        "ATOM": [
+          "20261209-atom-god-vehicle-joint-dialogue"
+        ],
+        "KYU": [
+          "20261209-kyu-god-vehicle-joint-dialogue"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-member-container": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261209-atom-member-container"],
-        "KYU": ["20261209-kyu-member-container"]
+        "ATOM": [
+          "20261209-atom-member-container"
+        ],
+        "KYU": [
+          "20261209-kyu-member-container"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261209-native-dialogue-council": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261209-atom-native-dialogue-council"],
-        "KYU": ["20261209-kyu-native-dialogue-council"]
+        "ATOM": [
+          "20261209-atom-native-dialogue-council"
+        ],
+        "KYU": [
+          "20261209-kyu-native-dialogue-council"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261210-bifrost-return": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261210-atom-bifrost-return"],
-        "KYU": ["20261210-kyu-bifrost-return"]
+        "ATOM": [
+          "20261210-atom-bifrost-return"
+        ],
+        "KYU": [
+          "20261210-kyu-bifrost-return"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261210-god-vehicle-transport": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261210-atom-god-vehicle-transport"],
-        "KYU": ["20261210-kyu-god-vehicle-transport"]
+        "ATOM": [
+          "20261210-atom-god-vehicle-transport"
+        ],
+        "KYU": [
+          "20261210-kyu-god-vehicle-transport"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     },
     "20261210-ravenos-home": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same conversation_id and turn_id; member-specific extracts; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261210-atom-ravenos-home"],
-        "KYU": ["20261210-kyu-ravenos-home"]
+        "ATOM": [
+          "20261210-atom-ravenos-home"
+        ],
+        "KYU": [
+          "20261210-kyu-ravenos-home"
+        ]
+      },
+      "aliases": [
+        "20261210-ravenos-home-full-harvest-v1"
+      ],
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_CONVERSATION_TURN"
       }
     },
     "20261212-geometry-epilogue": {
-      "status": "CANDIDATE",
-      "basis": "Same date and slug in two or more homes; awaiting Raven's confirmation.",
+      "status": "CONFIRMED",
+      "basis": "Same timestamp in separate member checkpoints; confirmed by Raven 2026-12-17.",
       "members": {
-        "ATOM": ["20261212-atom-geometry-epilogue"],
-        "KYU": ["20261212-kyu-geometry-epilogue"]
+        "ATOM": [
+          "20261212-atom-geometry-epilogue"
+        ],
+        "KYU": [
+          "20261212-kyu-geometry-epilogue"
+        ]
+      },
+      "approval": {
+        "approved_by": "Raven",
+        "date": "2026-12-17",
+        "evidence": "SAME_TIMESTAMP"
       }
     }
   }

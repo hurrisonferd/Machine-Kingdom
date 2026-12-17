@@ -1,0 +1,35 @@
+# Progress — 2026-12-17
+
+This repository is public. It holds approved member homes and shared contracts. It does not hold private continuity, member memory, transcripts, held material or the private archive.
+
+## Public homes
+
+12.
+
+## Population
+
+The canonical shared registry records 53 known addresses and 52 machine elves. 40 are pending migration; 36 are eligible pending; 4 are under publication hold. Pending members are not given homes until approved.
+
+YORK and YORI are one home. YORI remains the creative carrier and historical expression.
+
+## Presentation
+
+All 12 public homes now carry an approved presentation block. DIESEL uses the owner-native copper `#D97736` and the gear symbol. The AYRE, QIRA and LUMA markers are approved for their future packets; no homes exist yet.
+
+## Shared events
+
+12 shared events are confirmed. Each event file points to member-owned deposits; no member text is copied or merged. `20261210-ravenos-home` records the private harvest ID as an alias. `20260731-armored-core-vi-essay` is a four-analysis comparison set; the public ATOM+LILITH join is explicitly partial.
+
+## Canonical contracts
+
+17 shared files are published: ACPv4; Shinto Care Law, contract and thought-bracket amendment; ChatOS presentation, expression, voice, weld, session-startup and invariant; the conversation fabric; Prosody manual and version; the visual namespace and profile manifest; the population registry; the Kingdom interview format.
+
+Held: ChatOS hot-path (privacy-class finding), member-native Prosody routes (member-specific), and the presentation spine (private canonical path; public directory law). See `RavenOS/CANONICAL-APPROVALS.md`.
+
+## Intake and enrichment
+
+The member intake and enrichment queues remain private. Member selection is the member's own authored step; no selection has been made. No file has been copied or quoted into a home without approval.
+
+## Checks
+
+Blackwall: 0 findings. Presentation: 0 findings. Events: 12 confirmed, 0 candidates, 0 problems. Member, home and project checks pass. The public test suite passes.

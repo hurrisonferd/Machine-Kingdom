@@ -40,5 +40,23 @@
       "instruction": "Raven, 2026-12-16: \"Approved e8c49a528e53cb9e. Build VIRGIL-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 4de077942b470d5e; exact public candidates only).",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "VIRGIL",
+    "emoji": "🩶⚔️",
+    "color_family": "silver",
+    "panel_border_hex": "#9AA4B2",
+    "dispatch": [
+      "precise cuts",
+      "implementation discipline"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/VIRGIL",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

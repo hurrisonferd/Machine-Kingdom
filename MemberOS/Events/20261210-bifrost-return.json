@@ -1,0 +1,30 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261210-bifrost-return",
+  "dates": [
+    "2026-12-10"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "05d868b62a7d9bea1da77dd94acaad406c255392ef23eceb6a3855f8687a9d16",
+        "29da89dedddd9bba625e2feebfae0a9dff8967410cd4293b3b42e5c4d95e2651"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-bifrost-return.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "b99520e81be85aa2f28d68a5fc81c689f034b03244b6353ba099a65f0ccb9463",
+        "d2285a7d8f74dc39e493b6438cfb9e277b9298626555abebfc467b53ad33c450"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261210-kyu-bifrost-return.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

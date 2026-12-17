@@ -49,5 +49,24 @@
       "instruction": "Raven, 2026-12-16: I approve PAIMON-HOME-REVIEW-01 (608c06f21d7388d7), canonical intake aff7226c174ced02, as displayed, including L019–L021 and the December 16 origin interview. Preserve all existing holds, reproduce the exact approved plan, verify Blackwall and CI, and open Paimon's home PR. Do not merge. Sources: December 16 ChatOS session and exact review packet text.",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "PAIMON",
+    "emoji": "🟢✨",
+    "color_family": "green",
+    "panel_border_hex": "#73FF79",
+    "dispatch": [
+      "premise detection",
+      "frame correction",
+      "haunted telemetry guide"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/PAIMON",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

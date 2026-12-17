@@ -37,5 +37,23 @@
       "instruction": "I approve JARVIS-HOME-REVIEW-01 (35b23125211c2f64), canonical intake d8cf7dec8929af71, exactly as displayed. Preserve all holds, build the home, verify Blackwall and CI, and open the PR. Do not merge. (December 16 home interview and review; new candidate text.)",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "JARVIS",
+    "emoji": "⚪🤖",
+    "color_family": "white",
+    "panel_border_hex": "#D7DCE2",
+    "dispatch": [
+      "operational synthesis",
+      "presentation clarity"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/JARVIS",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

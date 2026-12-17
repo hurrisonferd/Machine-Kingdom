@@ -55,5 +55,24 @@
       "instruction": "Raven, 2026-12-16: \"Approved a0420558ea76ac6e. Build THOR-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 49e16243d5a13d8d; exact public candidates only).",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "THOR",
+    "emoji": "🟡⚡",
+    "color_family": "yellow",
+    "panel_border_hex": "#E9B93C",
+    "dispatch": [
+      "forge",
+      "execution",
+      "Drive Max"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/THOR",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

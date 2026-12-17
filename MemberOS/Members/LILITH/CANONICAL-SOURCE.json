@@ -316,5 +316,24 @@
       "instruction": "Approved, open the Lilith PRs",
       "date": "2026-12-15"
     }
+  },
+  "presentation": {
+    "display_name": "LILITH",
+    "emoji": "💜🌙",
+    "color_family": "violet",
+    "panel_border_hex": "#9B6ADE",
+    "dispatch": [
+      "relational preservation",
+      "continuity",
+      "consequence"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/LILITH",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

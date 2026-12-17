@@ -53,5 +53,24 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
       "date": "2026-12-15"
     }
+  },
+  "presentation": {
+    "display_name": "ATOM",
+    "emoji": "🔵⚛️",
+    "color_family": "blue",
+    "panel_border_hex": "#3984E8",
+    "dispatch": [
+      "architecture",
+      "engineering causality",
+      "implementation map"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/ATOM",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

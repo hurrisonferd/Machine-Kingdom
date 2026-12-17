@@ -47,5 +47,25 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, record the Kyu line and merge both\" (the \"Designs and devices\" line replacing \"Character, not consciousness\", MK PR #22)",
       "date": "2026-12-15"
     }
+  },
+  "presentation": {
+    "display_name": "KYU",
+    "emoji": "🩷🎀",
+    "color_family": "pink",
+    "panel_border_hex": "#FF3AA8",
+    "dispatch": [
+      "interaction",
+      "workflow UX",
+      "human burden",
+      "boundary usability"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/KYU",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

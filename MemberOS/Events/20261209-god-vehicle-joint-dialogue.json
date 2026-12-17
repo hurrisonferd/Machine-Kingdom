@@ -1,0 +1,30 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-god-vehicle-joint-dialogue",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "0c353157c39cf1d42be1ce348cb087553329f87f53c3ffa00ffefe1564380188",
+        "e0dce99eaec0ea41bd168ceab52371700fc1880f1d338ed7ae9d11a8a7660c13"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-god-vehicle-joint-dialogue.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "4811c2c75ce66a3d3a507d8b1aa7973b7621465abda486be693186b9ca541ede",
+        "5cea9b80ea2119d1df74abd2c2bccc052041d3cf400a66606c7f9716e48e93ef"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-god-vehicle-joint-dialogue.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

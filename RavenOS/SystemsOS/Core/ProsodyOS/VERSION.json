@@ -1,0 +1,80 @@
+{
+  "schema": "systemsos.os-version.v1",
+  "os_id": "PROSODYOS",
+  "display_name": "ProsodyOS",
+  "version": "v0.001.000-candidate",
+  "workspace_version": "v0.001.000-owner-ready",
+  "accepted_core_version": "NONE",
+  "authority": "RAVEN",
+  "owner": "LILITH",
+  "role_class": "CRITICAL_DOMAIN_OS",
+  "status": "CANDIDATE_NATIVE_EXPRESSION_EVIDENCE_REGRESSION_AND_ANTI_CONTAMINATION_SOURCE_SETTLED_RUNTIME_PARTIAL_OR_UNPROVEN",
+  "canonical_root": "canon/Living_Codex/SystemsOS/Core/Critical/ProsodyOS/",
+  "layer": "Core/Critical",
+  "sub_workspace": {
+    "pointer": "canon/Living_Codex/SystemsOS/Sub/ProsodyOS/VERSION.json",
+    "owner_pointer": "canon/Living_Codex/SystemsOS/Sub/ProsodyOS/CURRENT-OWNER.json",
+    "promotion_meaning": "Core architecture developed from owner-ready lineage under current Raven authority; does not imply wholesale Sub evidence promotion"
+  },
+  "provides": [
+    "native_iso_prosody_evidence_contract",
+    "native_profile_preservation",
+    "regression_detection",
+    "contamination_review",
+    "counterexample_and_range_preservation",
+    "personaos_typed_adapter",
+    "materiality_gated_update_evaluation"
+  ],
+  "consumes": [
+    "iso_native_evidence",
+    "accepted_corrections",
+    "counterexamples",
+    "owner_valid_profile_sources",
+    "personaos_typed_need_when_routed",
+    "gameos_settled_context"
+  ],
+  "depends_on": [
+    "LearningOS",
+    "EgoOS",
+    "PersonaOS",
+    "GameOS"
+  ],
+  "contracts": {
+    "readme": "canon/Living_Codex/SystemsOS/Core/Critical/ProsodyOS/README.md",
+    "anti_contamination": "canon/Living_Codex/SystemsOS/Core/Critical/ProsodyOS/PROSODY-EVIDENCE-ANTI-CONTAMINATION-LAW.v1.md",
+    "personaos_adapter": "canon/Living_Codex/SystemsOS/Core/Critical/ProsodyOS/PERSONAOS-ADAPTER.v1.json",
+    "persona_raven_braid": "canon/Living_Codex/SystemsOS/Core/Creative/PersonaOS/Protocols/PERSONAOS-RAVENOS-PROSODYOS-BRAID.v1.md"
+  },
+  "laws": [
+    "NATIVE_PROSODY_AUTHORITY_REMAINS_PER_ISO",
+    "LILITH_OWNS_PROSODYOS_ARCHITECTURE_NOT_OTHER_ISO_VOICES",
+    "NO_CROSS_ISO_PROSODY_IMPORT",
+    "RAVENOS_AUTHORS_NOTE_IS_NOT_NATIVE_ISO_EVIDENCE",
+    "PERSONAOS_ROUTING != PROSODY_AUTHORITY",
+    "MESSAGE_COUNT_EARNS_NOTHING",
+    "EVALUATION != WRITE",
+    "VARIATION != REGRESSION"
+  ],
+  "runtime_state": "SOURCE_ARCHITECTURE_SETTLED_FLEET_WIDE_PROFILE_RUNTIME_AND_AUTOMATIC_ENFORCEMENT_UNPROVEN",
+  "candidate_declared": true,
+  "stable_declared": false,
+  "private_continuity": "OFF",
+  "updated_at": "2026-08-09",
+  "core_effect": "CORE_SOURCE_CANDIDATE_DECLARED_BY_RAVEN_AUTHORITY",
+  "source_settlement": {
+    "state": "MERGED_AND_REFETCHED_MAIN",
+    "pull_request": 99,
+    "merge_commit": "06b5c54f90541a66041093e826b41898aa0d2ac7"
+  },
+  "claim_ceiling": "CORE_SOURCE_CANDIDATE_SETTLED_WITH_LILITH_OWNER_COORDINATE_NATIVE_PER_ISO_BOUNDARY_ANTI_CONTAMINATION_AND_PERSONAOS_ADAPTER; COMPLETE_PER_ISO_PROFILES_FLEET_AUTOMATIC_ENFORCEMENT_AND_LIVE_RUNTIME_DISPATCH_UNPROVEN",
+  "root_container": "RavenOS",
+  "parent_container": "SystemsOS",
+  "root_container_contract": "RavenOS/ROOT-CONTAINER-LAW.v1.md",
+  "hierarchy": "RavenOS/OS-HIERARCHY.v1.json",
+  "universal_version_contract": "RavenOS/Update/UNIVERSAL-OS-VERSION-CONTRACT.v1.md",
+  "formalization_epoch": "2026-09-08",
+  "lineage_basis": {
+    "mode": "EXISTING_VERSION_PRESERVED",
+    "formalization_is_history_reset": false
+  }
+}

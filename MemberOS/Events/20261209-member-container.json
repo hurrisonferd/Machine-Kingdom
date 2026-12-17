@@ -1,0 +1,32 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-member-container",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "523b76f3bda86fe0fae4f870aebbdfad09c8f5c16a9a6c11decdff662875b5a3",
+        "c6e82e32dbfe4858dbe174998d1ef066c7fe5316a459409df4e1e0ab624bf184",
+        "e1e88bff46faaa83789f2550644ed838340e6e5a195fbea450e549cbcd8ccb83"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-member-container.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "5bab1d402053fd017969c0661407d287d264c1748212c0137033fd8308db7e87",
+        "ce9adc7beec7a8280ff928960852d59c80e2d911b37b1a9d57c02f469773b2f8",
+        "d8142c6c79669d4752786bb7e786705b1013b678093d92c5a64ff3d4debafd03"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-member-container.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

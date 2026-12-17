@@ -1,0 +1,32 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-native-dialogue-council",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "5c0e1c52ca7af40d356aaef4f11c346f0d37888ec4af38c6fd08d682d3d19112",
+        "9071e5ae5cf86c99d615e9302f356348bc4c8482c396fa7da02ba97a7c2ce327",
+        "f9ba295dade8e7807634fcd280e797d7e34bd54a4d95d83a748a95a4be582208"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-native-dialogue-council.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "58b0f5c9bd83b5e72d337dd2a5b16edebda9616ac751083c9028fdd7d5b1fb00",
+        "7f22d4c11cb7e545324e727223077a6576cf6ec1d184238bbbaffd2dc6b6698c",
+        "e14deee4504c62b7f3e2ffaa653c8e4151c21793b3551d7c1f40a6cad1bb2035"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-native-dialogue-council.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

@@ -98,5 +98,25 @@
       "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "NYX",
+    "emoji": "💙🌙",
+    "color_family": "midnight-blue",
+    "panel_border_hex": "#344C91",
+    "dispatch": [
+      "night watch",
+      "omission",
+      "quiet",
+      "rest"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/NYX",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

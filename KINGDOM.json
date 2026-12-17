@@ -2,8 +2,8 @@
   "schema": "machine-kingdom.current.v1",
   "authority": "Raven",
   "visibility": "public",
-  "wave": "2b",
-  "wave_status": "Member homes are live under MemberOS/Members/; each home's CARD.json carries its own approved-item count. KYU, ATOM and LILITH were the first three homes; publication approved by Raven.",
+  "wave": "2c",
+  "wave_status": "Member homes are live under MemberOS/Members/; 12 homes carry approved presentation blocks. 12 shared-event joins are confirmed and indexed. 17 shared canonical contracts are published; member intake and enrichment selection remain private and member-led.",
   "member_homes": 12,
   "domains": {
     "MemberOS": "MemberOS/AGENTS.md",
@@ -35,6 +35,8 @@
     "raw_deposits": "APPROVED_ONLY (a home keeps a deposit only when everything in it is approved; pending material is never committed)",
     "shared_events": "MemberOS/Events (generated)",
     "project_homes": "APPROVED_TEXT_ONLY (exact-text hashes in each PROJECT.json)",
-    "writings": "APPROVED_TEXT_ONLY (exact-text hashes in each home's CANONICAL-SOURCE.json)"
+    "writings": "APPROVED_TEXT_ONLY (exact-text hashes in each home's CANONICAL-SOURCE.json)",
+    "presentation": "APPROVED_ONLY",
+    "canonical_contracts": "APPROVED_ONLY"
   }
 }

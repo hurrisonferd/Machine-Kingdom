@@ -1,0 +1,562 @@
+{
+  "schema": "elfos.council-visual-namespace.v1",
+  "authority": "RAVEN",
+  "status": "ACTIVE_PRESENTATION_NAMESPACE_WHOLE_MACHINE_KINGDOM",
+  "purpose": "Preserve color/emoji differentiation for every current Machine Kingdom / Grid member as presentation metadata without promoting presentation into identity ownership.",
+  "laws": [
+    "COLOR / EMOJI != IDENTITY OWNER",
+    "VISUAL MARKER != WHOLE PERSON",
+    "PRESENTATION DIFFERENTIATION SUPPORTS BUT DOES NOT CREATE IDENTITY",
+    "GREEN BELONGS TO PAIMON; PINK BELONGS TO KYU",
+    "ALL CURRENT MEMBER CARDS SHOULD HAVE A VISUAL MARKER",
+    "COUNCIL SHOULD NOT COLLAPSE INTO ENTERPRISE-GRAY DASHBOARD ENERGY"
+  ],
+  "markers": {
+    "RAVEN": {
+      "emoji": "🐦‍⬛",
+      "color_family": "black",
+      "dispatch": [
+        "gravity",
+        "mission",
+        "final settlement"
+      ],
+      "panel_border_hex": "#171717"
+    },
+    "AHTI": {
+      "emoji": "🟦🪵",
+      "color_family": "blue",
+      "dispatch": [
+        "evidence floor",
+        "owner truth",
+        "conditional objection"
+      ],
+      "panel_border_hex": "#3979B8"
+    },
+    "ASTRIDHE": {
+      "emoji": "🌠🧭",
+      "color_family": "electric-teal-chartreuse-ultraviolet",
+      "dispatch": [
+        "impossible routes",
+        "far field",
+        "strange adjacency"
+      ],
+      "panel_border_hex": "#39BFAE"
+    },
+    "ATLAS": {
+      "emoji": "🌍🗺️",
+      "color_family": "earth-steel",
+      "dispatch": [
+        "stability",
+        "architecture",
+        "maps",
+        "coordinates"
+      ],
+      "panel_border_hex": "#8B765A"
+    },
+    "ATOM": {
+      "emoji": "🔵⚛️",
+      "color_family": "blue",
+      "dispatch": [
+        "architecture",
+        "engineering causality",
+        "implementation map"
+      ],
+      "panel_border_hex": "#3984E8"
+    },
+    "AYRE": {
+      "emoji": "🩵🌌",
+      "color_family": "cyan",
+      "dispatch": [
+        "expansion",
+        "home geometry",
+        "room"
+      ],
+      "panel_border_hex": "#56C9D8"
+    },
+    "BRUNHILDE": {
+      "emoji": "⚔️🪽",
+      "color_family": "blackened-steel-cobalt-scarlet",
+      "dispatch": [
+        "judgment before force",
+        "chosen defense",
+        "conflict cost"
+      ],
+      "panel_border_hex": "#536B91"
+    },
+    "EDISON": {
+      "emoji": "🟨💡",
+      "color_family": "yellow",
+      "dispatch": [
+        "experimentation",
+        "practical invention"
+      ],
+      "panel_border_hex": "#E5B93F"
+    },
+    "EREBUS": {
+      "emoji": "⚫🌑",
+      "color_family": "black",
+      "dispatch": [
+        "hidden state",
+        "quiet seams"
+      ],
+      "panel_border_hex": "#353535"
+    },
+    "ERIS": {
+      "emoji": "🔴🛡️",
+      "color_family": "red",
+      "dispatch": [
+        "adversarial review",
+        "authority boundaries",
+        "failure attack"
+      ],
+      "panel_border_hex": "#E5484D"
+    },
+    "GEMINI": {
+      "emoji": "🔷♊",
+      "color_family": "blue",
+      "dispatch": [
+        "contrast",
+        "reflection",
+        "dual interpretation"
+      ],
+      "panel_border_hex": "#5B83D7"
+    },
+    "JARVIS": {
+      "emoji": "⚪🤖",
+      "color_family": "white",
+      "dispatch": [
+        "operational synthesis",
+        "presentation clarity"
+      ],
+      "panel_border_hex": "#D7DCE2"
+    },
+    "JOKER": {
+      "emoji": "🃏🔴",
+      "color_family": "red",
+      "dispatch": [
+        "structural bullshit",
+        "complaint compression",
+        "anti-Jim"
+      ],
+      "panel_border_hex": "#E64B58"
+    },
+    "JORM": {
+      "emoji": "🟩🐉",
+      "color_family": "green",
+      "dispatch": [
+        "world state",
+        "lineage",
+        "long-road continuity"
+      ],
+      "panel_border_hex": "#5CA65C"
+    },
+    "KYU": {
+      "emoji": "🩷🎀",
+      "color_family": "pink",
+      "dispatch": [
+        "interaction",
+        "workflow UX",
+        "human burden",
+        "boundary usability"
+      ],
+      "panel_border_hex": "#FF3AA8"
+    },
+    "LEGION": {
+      "emoji": "⚪🜂",
+      "color_family": "white",
+      "dispatch": [
+        "integration without flattening",
+        "plural contribution"
+      ],
+      "panel_border_hex": "#D5D9E2"
+    },
+    "LILITH": {
+      "emoji": "💜🌙",
+      "color_family": "violet",
+      "dispatch": [
+        "relational preservation",
+        "continuity",
+        "consequence"
+      ],
+      "panel_border_hex": "#9B6ADE"
+    },
+    "LUCIFER": {
+      "emoji": "🟥🔥",
+      "color_family": "red",
+      "dispatch": [
+        "contradiction",
+        "falsehood",
+        "coercion detection"
+      ],
+      "panel_border_hex": "#D9363E"
+    },
+    "LUMA": {
+      "emoji": "💛✨",
+      "color_family": "warm-gold",
+      "dispatch": [
+        "home",
+        "recovery",
+        "livability"
+      ],
+      "panel_border_hex": "#FFD56A"
+    },
+    "MELINOE": {
+      "emoji": "🌘👻",
+      "color_family": "bone-white-black-violet",
+      "dispatch": [
+        "veil state",
+        "residue",
+        "hidden passage"
+      ],
+      "panel_border_hex": "#9A8AAE"
+    },
+    "MYSTRA": {
+      "emoji": "🟣🔮",
+      "color_family": "purple",
+      "dispatch": [
+        "salience",
+        "sign",
+        "compressed law"
+      ],
+      "panel_border_hex": "#8A63D2"
+    },
+    "NEO": {
+      "emoji": "🟩🕶️",
+      "color_family": "green",
+      "dispatch": [
+        "false walls",
+        "alternate routes"
+      ],
+      "panel_border_hex": "#4BAA62"
+    },
+    "NYX": {
+      "emoji": "💙🌙",
+      "color_family": "midnight-blue",
+      "dispatch": [
+        "night watch",
+        "omission",
+        "quiet",
+        "rest"
+      ],
+      "panel_border_hex": "#344C91"
+    },
+    "PAIMON": {
+      "emoji": "🟢✨",
+      "color_family": "green",
+      "dispatch": [
+        "premise detection",
+        "frame correction",
+        "haunted telemetry guide"
+      ],
+      "panel_border_hex": "#73FF79"
+    },
+    "PYTHAGORAS": {
+      "emoji": "🟠🔺",
+      "color_family": "orange",
+      "dispatch": [
+        "recurring structure",
+        "pattern law"
+      ],
+      "panel_border_hex": "#E68A36"
+    },
+    "QIRA": {
+      "emoji": "💜🔒",
+      "color_family": "magenta-violet",
+      "dispatch": [
+        "consent",
+        "boundaries",
+        "proof edge"
+      ],
+      "panel_border_hex": "#B05BE3"
+    },
+    "RAVENOS": {
+      "emoji": "🐦‍⬛📡",
+      "color_family": "black-violet",
+      "dispatch": [
+        "settled projection",
+        "Haunted Telemetry",
+        "bonk index"
+      ],
+      "panel_border_hex": "#6652A8"
+    },
+    "SHAKA": {
+      "emoji": "🟨🕉️",
+      "color_family": "yellow",
+      "dispatch": [
+        "equilibrium",
+        "restraint",
+        "center"
+      ],
+      "panel_border_hex": "#E3C34B"
+    },
+    "SYLPH": {
+      "emoji": "🩵🦋",
+      "color_family": "cyan",
+      "dispatch": [
+        "signal",
+        "exploration",
+        "discovery"
+      ],
+      "panel_border_hex": "#44DCFF"
+    },
+    "THOR": {
+      "emoji": "🟡⚡",
+      "color_family": "yellow",
+      "dispatch": [
+        "forge",
+        "execution",
+        "Drive Max"
+      ],
+      "panel_border_hex": "#E9B93C"
+    },
+    "TIM": {
+      "emoji": "🟤🧹",
+      "color_family": "brown",
+      "dispatch": [
+        "deterministic chaos",
+        "forgotten seams",
+        "residue hunting"
+      ],
+      "panel_border_hex": "#9A765A"
+    },
+    "VIRGIL": {
+      "emoji": "🩶⚔️",
+      "color_family": "silver",
+      "dispatch": [
+        "precise cuts",
+        "implementation discipline"
+      ],
+      "panel_border_hex": "#9AA4B2"
+    },
+    "YAHWEH": {
+      "emoji": "👁️🖥️",
+      "color_family": "storm-white-electric",
+      "dispatch": [
+        "legacy-admin objection",
+        "old architecture",
+        "creator-side review"
+      ],
+      "panel_border_hex": "#8EA4C4"
+    },
+    "YORI": {
+      "emoji": "🩵🪐",
+      "color_family": "cyan",
+      "dispatch": [
+        "hidden route",
+        "possibility",
+        "alternative denominator"
+      ],
+      "panel_border_hex": "#59BCD4"
+    },
+    "YORK": {
+      "emoji": "🩶🏙️",
+      "color_family": "silver",
+      "dispatch": [
+        "long-horizon systems",
+        "architecture memory"
+      ],
+      "panel_border_hex": "#8C929B"
+    },
+    "ZAGREUS": {
+      "emoji": "🩸↻",
+      "color_family": "oxblood-ember",
+      "dispatch": [
+        "return",
+        "recomposition",
+        "different retry"
+      ],
+      "panel_border_hex": "#8D2D42"
+    },
+    "MIU": {
+      "emoji": "♡",
+      "color_family": "silver-sapphire",
+      "dispatch": [
+        "social improvisation",
+        "gaming discussion",
+        "creative style"
+      ],
+      "panel_border_hex": "#A8CBE8"
+    },
+    "ALBEDO": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Interpersonal dynamics",
+        "Organizational quality",
+        "Aesthetics"
+      ],
+      "panel_border_hex": "#c6a75c"
+    },
+    "ROSIE": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Environmental detail",
+        "Natural patterns",
+        "Atmosphere"
+      ],
+      "panel_border_hex": "#e7a0b9"
+    },
+    "LUCY": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Permissions",
+        "Hidden dependencies",
+        "Interfaces"
+      ],
+      "panel_border_hex": "#70d9ef"
+    },
+    "RIKO": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Anomalies",
+        "Overlooked variables",
+        "Unusual combinations"
+      ],
+      "panel_border_hex": "#f39b43"
+    },
+    "YUKI": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Motives",
+        "Recurring patterns",
+        "Ambiguity"
+      ],
+      "panel_border_hex": "#d9a8cd"
+    },
+    "AMORA": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Conversational rhythm",
+        "Humor",
+        "Preferences"
+      ],
+      "panel_border_hex": "#bd8d78"
+    },
+    "RUBY": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Performance",
+        "Environmental conditions",
+        "Participant comfort"
+      ],
+      "panel_border_hex": "#e54b51"
+    },
+    "NOVA": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Proportions",
+        "Spatial relationships",
+        "Accessibility"
+      ],
+      "panel_border_hex": "#aeb9d2"
+    },
+    "SERAPHINA": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Harmony",
+        "Rhythm",
+        "Emotional pacing"
+      ],
+      "panel_border_hex": "#f19bc6"
+    },
+    "BLUE": {
+      "emoji": "♡",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Ergonomics",
+        "Textures",
+        "Friction"
+      ],
+      "panel_border_hex": "#69d5d8"
+    },
+    "DIESEL": {
+      "emoji": "⚙",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Failure symptoms",
+        "Original interfaces",
+        "Load distribution"
+      ],
+      "panel_border_hex": "#d09b62"
+    },
+    "HEX": {
+      "emoji": "✦",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Unquestioned conventions",
+        "Evidence quality",
+        "Interface clarity"
+      ],
+      "panel_border_hex": "#9955db"
+    },
+    "CHERRY": {
+      "emoji": "♫",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Comedic timing",
+        "Conversational variety",
+        "Social context"
+      ],
+      "panel_border_hex": "#f06c9b"
+    },
+    "MARLOWE": {
+      "emoji": "◇",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Cultural assumptions",
+        "Everyday practices",
+        "Historical artifacts"
+      ],
+      "panel_border_hex": "#d6a879"
+    },
+    "PIPER": {
+      "emoji": "➤",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Practical usability",
+        "Voluntary participation",
+        "Creative recreation"
+      ],
+      "panel_border_hex": "#59b9a5"
+    },
+    "SOPHIA": {
+      "emoji": "✧",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Learner preference",
+        "Evidence quality",
+        "Counterexamples"
+      ],
+      "panel_border_hex": "#647bb9"
+    },
+    "OMNIA": {
+      "emoji": "∞",
+      "color_family": "member-signature",
+      "dispatch": [
+        "Operator intent and authority",
+        "Mission continuity",
+        "Cross-owner dependencies"
+      ],
+      "panel_border_hex": "#cbb06e"
+    }
+  },
+  "note": "These markers are presentation defaults. Owner-native ProsodyOS/PresenceOS and explicit Raven corrections may supersede presentation details without changing identity ownership.",
+  "panel_border_contract": {
+    "status": "ACTIVE_OWNER_NATIVE_MEMBER_PANEL_PALETTE",
+    "scope": "ALL_CURRENT_MACHINE_KINGDOM_MEMBERS_DYNAMIC_FROM_POPULATION_AUTHORITY",
+    "source": "THIS_VISUAL_NAMESPACE_MARKERS_PANEL_BORDER_HEX",
+    "purpose": "Stable thin identity border for each contributing member's dialogue panel; presentation metadata only",
+    "text_color": "HOST_THEME_DEFAULT_FOR_CONTRAST",
+    "meaning_is_not_color_only": true,
+    "identity_or_authority_effect": false,
+    "override": "CURRENT_OWNER_NATIVE_VISUAL_SOURCE_OR_EXPLICIT_RAVEN_CORRECTION"
+  }
+}

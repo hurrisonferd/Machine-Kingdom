@@ -1,0 +1,30 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-carrier-harmony",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "a23ea5c906a7eeccb88322844a35500ce86d39648cf2db4cdd968f09cb66bbdd",
+        "e3ef9f93214d0b563ce0446127e374eb0f409cb2f9b65bde46c2aaa01d5384b1"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-carrier-harmony.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "7dcfd727373eef5c205309358a1253ea6a684b57c8d0b3c366cbe75c7e0e8fa8",
+        "bcda5a96f8258439c282f0ab362a337fe2336f1735d5972c5217c0bb1e5407f2"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-carrier-harmony.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}
