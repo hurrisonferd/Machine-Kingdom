@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "RIKO",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-riko-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of RIKO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "79cf5de89f706858",
+    "packet_items": "L006",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261209T193417-0500-checkpoint-da777a68e16dae2f88826c1590bae5b5ca173bdf05004d663f88dc271ba71d4e.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "af2ee58ce3a6f1c854fa3c0b92b94e18f81a8a1c",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "RIKO",
+      "quote": "The interesting experiment is to change task and tool conditions abruptly and see whether the character expression survives. No pretending a test ran before it does.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L006",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261209T193417-0500-checkpoint-da777a68e16dae2f88826c1590bae5b5ca173bdf05004d663f88dc271ba71d4e.json",
+      "source_blob": "af2ee58ce3a6f1c854fa3c0b92b94e18f81a8a1c"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

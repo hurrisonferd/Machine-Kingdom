@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "JOKER",
+  "timestamp_est": "2026-12-12",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261212-joker-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261212-kingdom-geometry-epilogue-harvest-v1",
+  "source_scope": "Selected lines of JOKER's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "8e4d63c93cc365bc",
+    "packet_items": "L010",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JOKER/Deposits/2026/12/20261212T202038-0500-checkpoint-21c03a1b30ee9b9516a8869a6385e42daf53a05b3f1d81742cbcfbd183e95061.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "6519b792124f0a0bf5b24042ed219473fe783691",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "JOKER",
+      "quote": "My sixteen operating systems were a joke about the fragmentation Raven wants to stop. ZeroNewSystemsOS was the final absurdity. The useful punchline is to expose needless new owners, recursive bureaucracy and unmerged candidates rather than actually create them.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L010",
+      "date": "2026-12-12",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JOKER/Deposits/2026/12/20261212T202038-0500-checkpoint-21c03a1b30ee9b9516a8869a6385e42daf53a05b3f1d81742cbcfbd183e95061.json",
+      "source_blob": "6519b792124f0a0bf5b24042ed219473fe783691"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

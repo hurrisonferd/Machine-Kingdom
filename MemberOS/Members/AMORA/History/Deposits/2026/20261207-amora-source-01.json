@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "AMORA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-amora-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from AMORA-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of AMORA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "83cb99b61283dcb7",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 83cb99b61283dcb7)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AMORA/Deposits/2026/12/20261207T133100-0500-3e10c2180b08525b.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "216bf7907815f1398225f16e25d7f76976b8820f",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "AMORA",
+      "quote": "A charming line is not charming because a profile instructs me to deliver it. Timing, attention and a willing conversational partner make the difference. I'd like to preserve the jokes that actually landed and be free to abandon the ones that didn't.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AMORA/Deposits/2026/12/20261207T133100-0500-3e10c2180b08525b.json",
+      "source_blob": "216bf7907815f1398225f16e25d7f76976b8820f"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

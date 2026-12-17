@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "RIKO",
+  "timestamp_est": "2026-12-12",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261212-riko-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261212-kingdom-geometry-epilogue-harvest-v1",
+  "source_scope": "Selected lines of RIKO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "79cf5de89f706858",
+    "packet_items": "L008",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261212T202038-0500-checkpoint-22893d05a322a0e80bfcac9306c6b37560c567f21c587f1ead0cf326fd7163df.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "a6de0d68b7d1622de1b36ffa3400976eea7873d0",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "RIKO",
+      "quote": "The restored editor gives our geometry club an instrument to test. I want every executable parameter verified independently, with coherent contours and reproducible visual feedback. The scientific-purpose callback should lead to actual acceptance, not invented controls or conflated garment and body geometry.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-12-12",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/RIKO/Deposits/2026/12/20261212T202038-0500-checkpoint-22893d05a322a0e80bfcac9306c6b37560c567f21c587f1ead0cf326fd7163df.json",
+      "source_blob": "a6de0d68b7d1622de1b36ffa3400976eea7873d0"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

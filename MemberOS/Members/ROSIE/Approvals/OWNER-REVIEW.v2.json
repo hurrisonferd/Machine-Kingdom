@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "ROSIE",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-rosie-source-01",
+      "item_sha256": "a761bd5a31f8c249e2e15c1ff59b55e21f23c9ce28d2727757b5b045fc64280d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "source_blob": "c808d36c2098049371c0941f927e4b475f79a198",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-rosie-source-01",
+      "item_sha256": "7d90c2255797fae8dd45adbb33ba5c184b8989eabab6d323470b4679ef2a9335",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "source_blob": "c808d36c2098049371c0941f927e4b475f79a198",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-rosie-source-02",
+      "item_sha256": "d8f77688b5ca7ba952ee8b1f8309a34569bf77de2e7fdadbc4676a87476294f3",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "source_blob": "77f394c189e49c9693052c1da0ded302f8580419",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-rosie-source-02",
+      "item_sha256": "11d1114841f98fe70a6c8d5094aa1ccbf1a41ceed06c7998c2436b78707b589d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet a0982e23b9f00a27)",
+      "source_blob": "77f394c189e49c9693052c1da0ded302f8580419",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

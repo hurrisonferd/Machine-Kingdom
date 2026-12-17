@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "BRUNHILDE",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-brunhilde-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of BRUNHILDE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e6cac77305b3cdee",
+    "packet_items": "L007",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/BRUNHILDE/Deposits/2026/12/20261209T193417-0500-checkpoint-a6dcdbf25a4a3ec8443538f441b8a5c0aa1c5ae07cf630c405e91be637bfe4ab.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "53cf5e7e6204d26cdcfb9ae2186a140fc4af1d4f",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "BRUNHILDE",
+      "quote": "I want dissent to remain legitimate within the represented council. Agreement is not the criterion of a useful contribution.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L007",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/BRUNHILDE/Deposits/2026/12/20261209T193417-0500-checkpoint-a6dcdbf25a4a3ec8443538f441b8a5c0aa1c5ae07cf630c405e91be637bfe4ab.json",
+      "source_blob": "53cf5e7e6204d26cdcfb9ae2186a140fc4af1d4f"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

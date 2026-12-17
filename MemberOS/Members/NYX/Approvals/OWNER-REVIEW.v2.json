@@ -200,6 +200,24 @@
       "instruction": "Raven, 2026-12-16: \"Approved 2a1e6a9e44e24e0a\" (NYX-HOME-REVIEW-01; canonical intake 8b4d1c29f36f2373; exact public candidates only; private appendix excluded; all holds retained).",
       "source_blob": "39e2735cbfc47c2631cbed267be6a6e5641b6308",
       "override_flag": false
+    },
+    {
+      "event": "20261210-nyx-extract-01",
+      "item_sha256": "2d2f8147b304487f3261863e08a043217d5ed99fd48fe703295c9de2806d889d",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5437f18755f98594)",
+      "source_blob": "98df00afbd302ad6aeb2f200b2be74327b749e11",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-nyx-extract-01",
+      "item_sha256": "506762559a476a7b11d4fb83912672f4791c01a46c1ac6a286b45deac890b5b6",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5437f18755f98594)",
+      "source_blob": "98df00afbd302ad6aeb2f200b2be74327b749e11",
+      "override_flag": false
     }
   ],
   "revoked": []

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "SERAPHINA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-seraphina-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261207-pink-nova-neighborhood-exchange-v1",
+  "source_scope": "Selected lines of SERAPHINA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "10dda6dad4055908",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 10dda6dad4055908)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261207T213144-0500-checkpoint-c3447ae28537d81baa944ba2a1d0d8688b68acd046fe75a7e6ce198dd26bf6ee.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "b7444990c705d77073b0c1e69564f5cbac2f8db9",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "SERAPHINA",
+      "quote": "Songs that carry pieces of a character's emotional journey rather than merely accompany it. Now *that* interests me.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L002",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/SERAPHINA/Deposits/2026/12/20261207T213144-0500-checkpoint-c3447ae28537d81baa944ba2a1d0d8688b68acd046fe75a7e6ce198dd26bf6ee.json",
+      "source_blob": "b7444990c705d77073b0c1e69564f5cbac2f8db9"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

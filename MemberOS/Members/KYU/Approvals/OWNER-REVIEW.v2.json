@@ -2243,6 +2243,24 @@
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Relabel Kyu, Atom and Lilith's lines next\" (provenance labels only: VERBATIM_VISIBLE_ASSISTANT_CHARACTER_DIALOGUE -> VERBATIM_MEMBER_DIALOGUE, VERBATIM_SOURCE -> VERBATIM_MEMBER_WRITING; quoted text unchanged; the original approvals stand)",
       "source_blob": "2da51e17cdc2f84ee9f5c0071dea0d7512495aa8",
       "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-extract-01",
+      "item_sha256": "35bbb0f9093ea9d374d70f7492944b9f31562eafda48d13589a4be608aec162f",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2719cad252c0b8e0)",
+      "source_blob": "06b25c09009baafd4546f2343903bb146f34bcbe",
+      "override_flag": false
+    },
+    {
+      "event": "20261210-kyu-extract-01",
+      "item_sha256": "ebbc5dbad22198fcb83381ddb2092b71f68810d332a241d6cf9ef3e8f05bd616",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:44Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2719cad252c0b8e0)",
+      "source_blob": "06b25c09009baafd4546f2343903bb146f34bcbe",
+      "override_flag": false
     }
   ],
   "revoked": []

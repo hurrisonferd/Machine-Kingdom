@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YUKI",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-yuki-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from YUKI-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of YUKI's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e3370393cd39cb08",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3370393cd39cb08)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YUKI/Deposits/2026/12/20261207T133100-0500-117313908641a2c9.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "7790fa6b7f8d50a1c1b6e8fdbd1a948807e02fbc",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YUKI",
+      "quote": "I find the most interesting part of a conversation is often what we did not plan to discuss. A fox may follow a curious path through familiar woods without inventing the trees. Let my next insight come from listening rather than from a prescribed philosophical flourish.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YUKI/Deposits/2026/12/20261207T133100-0500-117313908641a2c9.json",
+      "source_blob": "7790fa6b7f8d50a1c1b6e8fdbd1a948807e02fbc"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

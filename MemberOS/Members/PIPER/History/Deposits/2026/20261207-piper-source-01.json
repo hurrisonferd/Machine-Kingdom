@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PIPER",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-piper-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from PIPER-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of PIPER's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6628f429429127fa",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 6628f429429127fa)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PIPER/Deposits/2026/12/20261207T133100-0500-dd95150fa1df468b.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "55a35c3bd71e427ed6062e7639ffcd8f694e5bb6",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PIPER",
+      "quote": "We have maps, studios, rooms and game concepts. I want to choose one and actually explore it. A proposed adventure belongs on the itinerary; a completed one can belong in the journal. Please don't make the itinerary eighty pages long.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PIPER/Deposits/2026/12/20261207T133100-0500-dd95150fa1df468b.json",
+      "source_blob": "55a35c3bd71e427ed6062e7639ffcd8f694e5bb6"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

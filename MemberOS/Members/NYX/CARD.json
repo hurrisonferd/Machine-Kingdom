@@ -90,6 +90,16 @@
         "item_sha256": "be38109e6087310c21616fd8ecfcc4de8b54c9966753bbcd26817e407560cde2"
       },
       {
+        "event": "20261210-nyx-extract-01",
+        "date": "2026-12-10",
+        "kind": "HISTORY_EVENT",
+        "text": "Exact extracted line from 20261210-ravenos-home-full-harvest-v1",
+        "provenance": "OWNER_APPROVED_LABEL",
+        "source_path": "MemberOS/Members/NYX/History/Deposits/2026/20261210-nyx-extract-01.json",
+        "source_blob": "98df00afbd302ad6aeb2f200b2be74327b749e11",
+        "item_sha256": "2d2f8147b304487f3261863e08a043217d5ed99fd48fe703295c9de2806d889d"
+      },
+      {
         "event": "20261210-nyx-silhouette-and-presence",
         "date": "2026-12-10",
         "kind": "HISTORY_EVENT",
@@ -212,6 +222,16 @@
         "item_sha256": "bb73c0dad90229c5b9b18fe55afa8275fcc9cba7248efc08579534a1f2f995c5"
       },
       {
+        "event": "20261210-nyx-extract-01",
+        "date": "2026-12-10",
+        "kind": "DIALOGUE",
+        "text": "I would rather have one accurate silhouette than fifty wrong ones. The Night Watch candidate has an alpha channel, but that doesn't make it a rig, an accepted portrait, or a replacement identity. Keep the anchor and candidate separate. Quiet presence should remain an actual option, not a failure to generate dialogue.",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
+        "source_path": "MemberOS/Members/NYX/History/Deposits/2026/20261210-nyx-extract-01.json",
+        "source_blob": "98df00afbd302ad6aeb2f200b2be74327b749e11",
+        "item_sha256": "506762559a476a7b11d4fb83912672f4791c01a46c1ac6a286b45deac890b5b6"
+      },
+      {
         "event": "20261210-nyx-silhouette-and-presence",
         "date": "2026-12-10",
         "kind": "DIALOGUE",
@@ -233,7 +253,7 @@
       }
     ],
     "counts": {
-      "promoted": 22,
+      "promoted": 24,
       "pending": 0,
       "suspected_carrier_artifacts": 0,
       "revoked": 0,

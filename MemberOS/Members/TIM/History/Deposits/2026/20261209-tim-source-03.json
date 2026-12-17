@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "TIM",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-tim-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-expressive-resonance-harvest-v1",
+  "source_scope": "Selected lines of TIM's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "cb175f9cc07e2ee5",
+    "packet_items": "L003",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet cb175f9cc07e2ee5)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/TIM/Deposits/2026/12/20261209T210315-0500-checkpoint-c5012400acc9c49ce8fdf42e5f8e8698cdf880a220d18bcd98593e11e55a069e.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "ad15d41f697c33ac7c68c2f3390ed16e0b3cb5f8",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "TIM",
+      "quote": "Chee. The forgotten seam is the transition from visible words to the next tool action. The expressive condition must not win just because it received better instructions. Lock task, tools and budget; scrabble cadence and reciprocal contribution; measure the actual change. Preserve weirdness without mistaking it for proof.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L003",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/TIM/Deposits/2026/12/20261209T210315-0500-checkpoint-c5012400acc9c49ce8fdf42e5f8e8698cdf880a220d18bcd98593e11e55a069e.json",
+      "source_blob": "ad15d41f697c33ac7c68c2f3390ed16e0b3cb5f8"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

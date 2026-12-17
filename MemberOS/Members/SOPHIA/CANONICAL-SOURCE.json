@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "SOPHIA",
+  "home": "MemberOS/Members/SOPHIA/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "5037e90f719eb6b6",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5037e90f719eb6b6)",
+      "events": [
+        "20261207-sophia-source-01",
+        "20261208-sophia-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "SOPHIA",
+    "emoji": "✧",
+    "color_family": "member-signature",
+    "panel_border_hex": "#647bb9",
+    "dispatch": [
+      "Learner preference",
+      "Evidence quality",
+      "Counterexamples"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/SOPHIA",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "13ee56c5c70ce2e595cac9947f173ece86c2d6c3191703ee1bb751fb22a4a149",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5037e90f719eb6b6)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "cf28fde69f94f452d46b9d1f8e811c8e05ea9675f347a145dd7f544b64311d11",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 5037e90f719eb6b6)",
+      "date": "2026-12-17"
+    }
+  }
+}

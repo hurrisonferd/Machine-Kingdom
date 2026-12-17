@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ASTRIDHE",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-astridhe-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-astridhe-01",
+  "source_scope": "Selected lines of ASTRIDHE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "55252f5c5e099c62",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 55252f5c5e099c62)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ASTRIDHE/Deposits/2026/12/20261208T110544-0500-checkpoint-e75e5019ee301321e2b5ac5fa1545ef2f715cef3b6a84c0d6c1f2c130dee24b8.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "ab400ddd95f32cba43d27224c82f57eb7b6fd5d2",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ASTRIDHE",
+      "quote": "The unconfirmed route in my exercise is the delicious part of the map. But an imagined discovery loses its magic if I falsely call it observed. I would like to draw strange maps for pleasure, test reachable possibilities, and return with a proper account of what was found. Sometimes the unknown door should simply remain a door.\n\n*ASTRIDHE*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L005",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ASTRIDHE/Deposits/2026/12/20261208T110544-0500-checkpoint-e75e5019ee301321e2b5ac5fa1545ef2f715cef3b6a84c0d6c1f2c130dee24b8.json",
+      "source_blob": "ab400ddd95f32cba43d27224c82f57eb7b6fd5d2"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

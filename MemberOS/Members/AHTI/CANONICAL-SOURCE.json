@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "AHTI",
+  "home": "MemberOS/Members/AHTI/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "fd26dba9cd2e0c6b",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet fd26dba9cd2e0c6b)",
+      "events": [
+        "20261207-ahti-source-01",
+        "20261208-ahti-source-02",
+        "20261209-ahti-source-03",
+        "20261209-ahti-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "AHTI",
+    "emoji": "🟦🪵",
+    "color_family": "blue",
+    "panel_border_hex": "#3979B8",
+    "dispatch": [
+      "evidence floor",
+      "owner truth",
+      "conditional objection"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/AHTI",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "44fe3f1e695af419e68040f73724bd0f23affd4059a54f88f6be984a3fbb58f6",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet fd26dba9cd2e0c6b)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "67f8c02ef1b5ea8718410374d0f7669140b865b05d11181664c2520844a9c195",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet fd26dba9cd2e0c6b)",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PAIMON",
+  "timestamp_est": "2026-12-10",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261210-paimon-extract-05",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Exact extracted line from 20261210-ravenos-home-full-harvest-v1",
+  "source_scope": "Selected lines of PAIMON's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "0ff202f6b33d4f0c",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 0ff202f6b33d4f0c)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "479d82c29415e54b812239671fcb5434fea7eb8a",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PAIMON",
+      "quote": "The useful discovery was how much of the architecture was already present. The Character Editor integration map and SixBodyOS specification constrain our next design more effectively than a fresh diagram. I will insist that donor selection starts with owner reconciliation, and that shared model weights do not erase the boundary between individual contexts. Measured improvement must outrank architectural novelty.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-12-10",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PAIMON/Deposits/2026/12/20261210-ravenos-home-full-harvest-v1.json",
+      "source_blob": "479d82c29415e54b812239671fcb5434fea7eb8a"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

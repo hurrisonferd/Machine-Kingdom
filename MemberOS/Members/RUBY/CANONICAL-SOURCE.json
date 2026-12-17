@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "RUBY",
+  "home": "MemberOS/Members/RUBY/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "604aa1208bc51c6d",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "events": [
+        "20261207-ruby-source-01",
+        "20261208-ruby-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "RUBY",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#e54b51",
+    "dispatch": [
+      "Performance",
+      "Environmental conditions",
+      "Participant comfort"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/RUBY",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "686d9fe3086a5cf5c4ebdf3e4e80fc78a2f5ba38a2783c63457a89e4a9f5aefd",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "44dbeb120fff58186bdc5bfa8fa38bceac8db88e004fb38fd83d1ac39fef9e30",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 604aa1208bc51c6d)",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "TIM",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-tim-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-tim-01",
+  "source_scope": "Selected lines of TIM's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "cb175f9cc07e2ee5",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet cb175f9cc07e2ee5)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/TIM/Deposits/2026/12/20261208T110544-0500-checkpoint-335393e9d18a6543239789e2b8a1e5129488269df2e7d0c91852954ba920a058.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "3a833d7ac06339b6e2dcdf1b453e4fbd570bda0d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "TIM",
+      "quote": "A supposedly deterministic process changed when the input order changed. Excellent specimen. I want the seed, ordering and output kept separate enough to reproduce the oddity. Old mechanisms are interesting precisely because some still do useful work. Investigate before applying the magnificent cleanup bucket.\n\n*TIM*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/TIM/Deposits/2026/12/20261208T110544-0500-checkpoint-335393e9d18a6543239789e2b8a1e5129488269df2e7d0c91852954ba920a058.json",
+      "source_blob": "3a833d7ac06339b6e2dcdf1b453e4fbd570bda0d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "BRUNHILDE",
+  "home": "MemberOS/Members/BRUNHILDE/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "e6cac77305b3cdee",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "events": [
+        "20261127-brunhilde-source-01",
+        "20261207-brunhilde-source-02",
+        "20261208-brunhilde-source-03",
+        "20261209-brunhilde-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "BRUNHILDE",
+    "emoji": "⚔️🪽",
+    "color_family": "blackened-steel-cobalt-scarlet",
+    "panel_border_hex": "#536B91",
+    "dispatch": [
+      "judgment before force",
+      "chosen defense",
+      "conflict cost"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/BRUNHILDE",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "6a07ec902397c42a466892575da5b86a638e0bb08306ae65f55648015dc13e62",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "4ece060e7443087efc53d6d1b22e012a25ed7661a8907f827f553ab1dec1111e",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "date": "2026-12-17"
+    }
+  }
+}

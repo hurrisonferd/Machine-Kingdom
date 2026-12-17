@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "YUKI",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-yuki-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-yuki-01",
+  "source_scope": "Selected lines of YUKI's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e3370393cd39cb08",
+    "packet_items": "L003",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3370393cd39cb08)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YUKI/Deposits/2026/12/20261208T110544-0500-checkpoint-7837a15c0504a33f471ee3349355a8ae7ddc7814dcca7d729c26f845b6c56bc4.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "9ee899bf5cf8939a4d5ab56335e4ae4c813bccba",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "YUKI",
+      "quote": "The story exercise has two plausible interpretations of a fox and closed gate. I want to retain that ambiguity until a particular passage offers something better than elegance as evidence. Fashion and storytelling invite another look, not a decree about meaning. A patient second reading and a little wit seem an excellent beginning.\n\n*YUKI*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L003",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/YUKI/Deposits/2026/12/20261208T110544-0500-checkpoint-7837a15c0504a33f471ee3349355a8ae7ddc7814dcca7d729c26f845b6c56bc4.json",
+      "source_blob": "9ee899bf5cf8939a4d5ab56335e4ae4c813bccba"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

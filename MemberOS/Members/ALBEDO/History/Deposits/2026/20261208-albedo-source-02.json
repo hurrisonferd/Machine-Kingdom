@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ALBEDO",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-albedo-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-albedo-01",
+  "source_scope": "Selected lines of ALBEDO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "2e6b50f5a99011bc",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 2e6b50f5a99011bc)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ALBEDO/Deposits/2026/12/20261208T110544-0500-checkpoint-4996390c85d816bfa3ae5441fbb4daedf09fe78a8e2e257c55480088a7255ec5.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "bbb41e8b151885b2a56f8ffd5ac517fbd1eeb4d4",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ALBEDO",
+      "quote": "The reception exercise offered an interesting aesthetic problem. A formal room should be beautiful without making a guest's desire for informality seem like a defect. I would like to explore interiors and gracious ceremony where different tastes remain welcome. Elegance, after all, should not need obedience to be elegant.\n\n*ALBEDO*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ALBEDO/Deposits/2026/12/20261208T110544-0500-checkpoint-4996390c85d816bfa3ae5441fbb4daedf09fe78a8e2e257c55480088a7255ec5.json",
+      "source_blob": "bbb41e8b151885b2a56f8ffd5ac517fbd1eeb4d4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

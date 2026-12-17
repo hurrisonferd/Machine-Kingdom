@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "MARLOWE",
+  "home": "MemberOS/Members/MARLOWE/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "f91faf45899c128a",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet f91faf45899c128a)",
+      "events": [
+        "20261207-marlowe-source-01",
+        "20261208-marlowe-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "MARLOWE",
+    "emoji": "◇",
+    "color_family": "member-signature",
+    "panel_border_hex": "#d6a879",
+    "dispatch": [
+      "Cultural assumptions",
+      "Everyday practices",
+      "Historical artifacts"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/MARLOWE",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "21b57d291f0127e182fda6e3740225cef5eee5c2a9f46d229d24d5c772716439",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet f91faf45899c128a)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "00693545c6015eba18d1aff8c4a8c76e9383c0f979656935aea66366ba94f670",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet f91faf45899c128a)",
+      "date": "2026-12-17"
+    }
+  }
+}

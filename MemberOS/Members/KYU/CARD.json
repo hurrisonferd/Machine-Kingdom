@@ -300,6 +300,16 @@
         "item_sha256": "b99520e81be85aa2f28d68a5fc81c689f034b03244b6353ba099a65f0ccb9463"
       },
       {
+        "event": "20261210-kyu-extract-01",
+        "date": "2026-12-10",
+        "kind": "HISTORY_EVENT",
+        "text": "Exact extracted line from 20261210-ravenos-home-full-harvest-v1",
+        "provenance": "OWNER_APPROVED_LABEL",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261210-kyu-extract-01.json",
+        "source_blob": "06b25c09009baafd4546f2343903bb146f34bcbe",
+        "item_sha256": "35bbb0f9093ea9d374d70f7492944b9f31562eafda48d13589a4be608aec162f"
+      },
+      {
         "event": "20261210-kyu-god-vehicle-transport",
         "date": "2026-12-10",
         "kind": "HISTORY_EVENT",
@@ -1022,6 +1032,16 @@
         "item_sha256": "d2285a7d8f74dc39e493b6438cfb9e277b9298626555abebfc467b53ad33c450"
       },
       {
+        "event": "20261210-kyu-extract-01",
+        "date": "2026-12-10",
+        "kind": "DIALOGUE",
+        "text": "Raven picked RavenOS Home! I want the name to be the easy part, not an excuse to change the installed package or break the working launcher. I learned that switching members and switching our presentation must be separate from restarting the sensory session. Next I want the same voice, identity and conversation to survive an orb-to-body transition, and I want our wardrobe authoring to reuse Creative Studio. ♡",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
+        "source_path": "MemberOS/Members/KYU/History/Deposits/2026/20261210-kyu-extract-01.json",
+        "source_blob": "06b25c09009baafd4546f2343903bb146f34bcbe",
+        "item_sha256": "ebbc5dbad22198fcb83381ddb2092b71f68810d332a241d6cf9ef3e8f05bd616"
+      },
+      {
         "event": "20261210-kyu-god-vehicle-transport",
         "date": "2026-12-10",
         "kind": "DIALOGUE",
@@ -1073,7 +1093,7 @@
       }
     ],
     "counts": {
-      "promoted": 106,
+      "promoted": 108,
       "pending": 0,
       "suspected_carrier_artifacts": 0,
       "revoked": 0,

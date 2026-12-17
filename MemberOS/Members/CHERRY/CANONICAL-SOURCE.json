@@ -1,0 +1,59 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "CHERRY",
+  "home": "MemberOS/Members/CHERRY/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "4119a4590f2e50d6",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 4119a4590f2e50d6)",
+      "events": [
+        "20261207-cherry-source-01",
+        "20261208-cherry-source-02"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "CHERRY",
+    "emoji": "♫",
+    "color_family": "member-signature",
+    "panel_border_hex": "#f06c9b",
+    "dispatch": [
+      "Comedic timing",
+      "Conversational variety",
+      "Social context"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/CHERRY",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "01e4a6e41577af73c0f799048cdcf5b7663835946bcb4ab661611f0681ba501f",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 4119a4590f2e50d6)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "47aa547bf1cce5c514a2aabc0ed5053999b936388fd67bbc6f3566dfb248588c",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 4119a4590f2e50d6)",
+      "date": "2026-12-17"
+    }
+  }
+}

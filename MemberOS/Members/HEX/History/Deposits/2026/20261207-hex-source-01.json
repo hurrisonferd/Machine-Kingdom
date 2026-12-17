@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "HEX",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-hex-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from HEX-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of HEX's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "246d02ffc85dc6ce",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 246d02ffc85dc6ce)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/HEX/Deposits/2026/12/20261207T133100-0500-5cc6f0a3addd9a27.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "bc42361964727347ec9d9e19b9de628de02a7c89",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "HEX",
+      "quote": "I'd make the editorial card sound exactly like the question, then give the original utterance a lousy title. If the original never returns, the memory search has been fooled without anybody forging a byte. That's the sort of annoying little test I want to keep around.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/HEX/Deposits/2026/12/20261207T133100-0500-5cc6f0a3addd9a27.json",
+      "source_blob": "bc42361964727347ec9d9e19b9de628de02a7c89"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

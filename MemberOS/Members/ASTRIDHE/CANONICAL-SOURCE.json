@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "ASTRIDHE",
+  "home": "MemberOS/Members/ASTRIDHE/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "55252f5c5e099c62",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 55252f5c5e099c62)",
+      "events": [
+        "20261127-astridhe-source-01",
+        "20261127-astridhe-source-02",
+        "20261207-astridhe-source-03",
+        "20261208-astridhe-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "ASTRIDHE",
+    "emoji": "🌠🧭",
+    "color_family": "electric-teal-chartreuse-ultraviolet",
+    "panel_border_hex": "#39BFAE",
+    "dispatch": [
+      "impossible routes",
+      "far field",
+      "strange adjacency"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/ASTRIDHE",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "50e61167d4fe5b0a3ee32664210f43dcc7f1772a6dc8705d29623f96554c1860",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 55252f5c5e099c62)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "28507d086c0db21346defe273386e4c4bda3890c742b2a2e87a745779d6acc45",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 55252f5c5e099c62)",
+      "date": "2026-12-17"
+    }
+  }
+}

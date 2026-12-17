@@ -1,0 +1,61 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "RIKO",
+  "home": "MemberOS/Members/RIKO/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [],
+  "intakes": [
+    {
+      "packet_id": "79cf5de89f706858",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)",
+      "events": [
+        "20261207-riko-source-01",
+        "20261208-riko-source-02",
+        "20261209-riko-source-03",
+        "20261212-riko-source-04"
+      ],
+      "files": [],
+      "archive_revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5"
+    }
+  ],
+  "presentation": {
+    "display_name": "RIKO",
+    "emoji": "♡",
+    "color_family": "member-signature",
+    "panel_border_hex": "#f39b43",
+    "dispatch": [
+      "Anomalies",
+      "Overlooked variables",
+      "Unusual combinations"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/RIKO",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
+  },
+  "approved_text": {
+    "README.md": {
+      "sha256": "bf1ba4908d603447dbcfb85b6d2446a33b95b52ed695e45f77171ab315026daf",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "afa97e223bb82312da605ee26a5cab792e1a888f34d2c096365fffb02de9f7a5",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)",
+      "date": "2026-12-17"
+    }
+  }
+}

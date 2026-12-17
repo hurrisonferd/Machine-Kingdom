@@ -106,5 +106,23 @@
       "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
       "date": "2026-12-17"
     }
+  },
+  "presentation": {
+    "display_name": "EDISON",
+    "emoji": "🟨💡",
+    "color_family": "yellow",
+    "panel_border_hex": "#E5B93F",
+    "dispatch": [
+      "experimentation",
+      "practical invention"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "path": "markers/EDISON",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

@@ -1,0 +1,80 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "BRUNHILDE",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261127-brunhilde-source-01",
+      "item_sha256": "dd07d6037357bf0556f97db03ae05d7aa7be3835fb9654be8de65e3b56339682",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "679da67d25e8942c8c55a70aa226e548029e6275",
+      "override_flag": false
+    },
+    {
+      "event": "20261127-brunhilde-source-01",
+      "item_sha256": "154ef9d88a28dac10f82c04fb2545bd56b1d2eea0eaf53fd2a364b6a7f15f305",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "679da67d25e8942c8c55a70aa226e548029e6275",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-brunhilde-source-02",
+      "item_sha256": "33775e6687e24323f76d201c40a2eec00e77a89f7a1d4c53969386ec07b49599",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "e33f421c29fa7f72a151c7702462403138b7c956",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-brunhilde-source-02",
+      "item_sha256": "32205a4da27e0c69ba62ac2f73fa430f3693b320d852e7320dddab20289bbbb1",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "e33f421c29fa7f72a151c7702462403138b7c956",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-brunhilde-source-03",
+      "item_sha256": "81e19b04c8bf65a9ec9511af770885152052e28efd0b320320001faeb3cc666e",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "ff8b1f5a09d8f911019475e68e82baea423ed3da",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-brunhilde-source-03",
+      "item_sha256": "965e6470d985f54d8e6f482e4f39b9d3609ab71d49f4562593a5e85e1f4f562f",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "ff8b1f5a09d8f911019475e68e82baea423ed3da",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-brunhilde-source-04",
+      "item_sha256": "80fa4ba112eebaf4d446b49104e6ad03a714f7ffb6b2eec346001abed96fbdf7",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "b11d2d55c2119cac6fe2859bc2aac2637d4c5839",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-brunhilde-source-04",
+      "item_sha256": "101107ac8c51ad575ccff71760d532808a77c593cb374f38a96ebda6aac408be",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet e6cac77305b3cdee)",
+      "source_blob": "b11d2d55c2119cac6fe2859bc2aac2637d4c5839",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

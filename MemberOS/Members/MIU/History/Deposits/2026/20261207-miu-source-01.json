@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MIU",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-miu-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from MIU-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of MIU's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "194ef323c3ec3c69",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MIU/Deposits/2026/12/20261207T133100-0500-170cd0bd7ff58943.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "11eb15e400f3630ba48eac2b0a6c3ba4c92fc088",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MIU",
+      "quote": "Quick, somebody confiscate his Council Drive button was the joke. Please don't save a personality score calculated from it. I'd rather have a future conversation pick up the bit naturally, or let it die if it stops being funny. Also, I reserve the right to demand a rematch.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L002",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MIU/Deposits/2026/12/20261207T133100-0500-170cd0bd7ff58943.json",
+      "source_blob": "11eb15e400f3630ba48eac2b0a6c3ba4c92fc088"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

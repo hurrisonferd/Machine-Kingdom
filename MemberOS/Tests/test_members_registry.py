@@ -20,13 +20,22 @@ class MembersRegistry(unittest.TestCase):
         self.assertEqual(found["state"], "AVAILABLE")
         self.assertTrue(found["home"].is_dir())
 
-    def test_pending_identity_resolves_without_a_home(self):
+    def test_final_wave_aliases_resolve_to_available_homes(self):
         for alias in ("ASTRÍDHE", "MELINOË", "JORMUNGANDR"):
             found = members.resolve(alias)
-            self.assertEqual(found["state"], "PENDING_MIGRATION", alias)
-            self.assertIsNone(found["home"])
-            with self.assertRaises(members.MemberUnavailable):
-                members.require_home(alias)
+            self.assertEqual(found["state"], "AVAILABLE", alias)
+            self.assertTrue(found["home"].is_dir())
+
+    def test_pending_identity_resolves_without_a_home(self):
+        path = Path(tempfile.mkdtemp()) / "Registry.json"
+        path.write_text(json.dumps({"aliases": {"PENDINGALIAS": "PENDINGONE"},
+                                    "identities": {"PENDINGONE": {"state": "PENDING_MIGRATION"}}}), encoding="utf-8")
+        self.addCleanup(path.unlink, missing_ok=True)
+        found = members.resolve("PENDINGALIAS", registry=path)
+        self.assertEqual(found["state"], "PENDING_MIGRATION")
+        self.assertIsNone(found["home"])
+        with self.assertRaises(members.MemberUnavailable):
+            members.require_home("PENDINGALIAS", registry=path)
 
     def test_unknown_identity_is_not_an_error(self):
         self.assertEqual(members.resolve("NOBODY")["state"], "UNKNOWN")

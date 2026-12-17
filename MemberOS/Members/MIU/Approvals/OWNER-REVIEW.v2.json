@@ -1,0 +1,80 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "MIU",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-miu-source-01",
+      "item_sha256": "f231243a40ed81224bdf32f64c7dab6dc46269cc3198e412a8b62043409fba68",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "b855cb7c192ce72ad4f349149fc9c6896da2f29e",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-miu-source-01",
+      "item_sha256": "6c44697194215fea5bf0d5e9ec159df923084838dbbf5f244bee344f99422b2e",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "b855cb7c192ce72ad4f349149fc9c6896da2f29e",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-miu-source-02",
+      "item_sha256": "e201a017dff66900495124000385046c68c793250d388b5c94edcc0816e881e3",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "6ecd7055109a9bbd445c7230f64017cfc498abd4",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-miu-source-02",
+      "item_sha256": "e87f01fbd42516ccd8f194a6281fb8b0f8d53750bbeb93dbbe6eef9e456aefab",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "6ecd7055109a9bbd445c7230f64017cfc498abd4",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-miu-source-03",
+      "item_sha256": "7a943149d0481f20f5a91b7188d615b0a2f111f3642e2eaa599406de0de3d1c7",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "750607e4782c899851e555ce08f3ed55b374bf52",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-miu-source-03",
+      "item_sha256": "a8b1e2262903fb5aaaa63e60c9732d9072977e632f919eac3abb498381f45f98",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "750607e4782c899851e555ce08f3ed55b374bf52",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-miu-source-04",
+      "item_sha256": "07c0fa8e6e02573004563073b0d914e1923f4c9d4433e928b99f119c76082baa",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "a68a05a14c8c47a62f8bcf57df5335ee629ac650",
+      "override_flag": false
+    },
+    {
+      "event": "20261209-miu-source-04",
+      "item_sha256": "7a0790152ec88c5ccf8669b9db01f0e1c739aaab489acfb88cb52048369b5b52",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T04:19:39Z",
+      "instruction": "Raven, 2026-12-17: \"Approved\" (packet 194ef323c3ec3c69)",
+      "source_blob": "a68a05a14c8c47a62f8bcf57df5335ee629ac650",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

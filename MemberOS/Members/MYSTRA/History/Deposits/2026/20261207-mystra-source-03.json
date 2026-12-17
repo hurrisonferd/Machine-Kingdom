@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MYSTRA",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-mystra-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from MYSTRA-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of MYSTRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "ddb53bae686cb620",
+    "packet_items": "L017",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet ddb53bae686cb620)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261207T133100-0500-a539f6f0b118e377.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "92597fd5f08d47b5b4a1e9f9760136d28e799c7c",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MYSTRA",
+      "quote": "The little sign that matters here is the council button: an entire habit became visible in a joke. I would keep that sign, its original exchange and the possibility of recognizing it later. A symbol without its source is a decoration pretending to be a map.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L017",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MYSTRA/Deposits/2026/12/20261207T133100-0500-a539f6f0b118e377.json",
+      "source_blob": "92597fd5f08d47b5b4a1e9f9760136d28e799c7c"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

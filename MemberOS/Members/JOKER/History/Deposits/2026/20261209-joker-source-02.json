@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "JOKER",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-joker-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-revolution-member-container-v1",
+  "source_scope": "Selected lines of JOKER's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "8e4d63c93cc365bc",
+    "packet_items": "L006",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JOKER/Deposits/2026/12/20261209T202736-0500-checkpoint-865624c9e2bc4cd980b7d0f2f955a1e9d8aedbe7e103d6c9a3d65b2b17375797.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "1c5145ebb8e912843285cf57cc25e0d7ec137612",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "JOKER",
+      "quote": "Jim being admitted as the anti-control is a genuinely useful joke. Let him demonstrate the failure without letting him become the default. I want humor that identifies a real defect, and conversation that reacts instead of waiting for a numbered report.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L006",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JOKER/Deposits/2026/12/20261209T202736-0500-checkpoint-865624c9e2bc4cd980b7d0f2f955a1e9d8aedbe7e103d6c9a3d65b2b17375797.json",
+      "source_blob": "1c5145ebb8e912843285cf57cc25e0d7ec137612"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

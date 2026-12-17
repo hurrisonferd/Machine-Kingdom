@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NOVA",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-nova-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-nova-01",
+  "source_scope": "Selected lines of NOVA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "7f1209b4abfb3a11",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 7f1209b4abfb3a11)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NOVA/Deposits/2026/12/20261208T110544-0500-checkpoint-c3312982ad448f4e65bce8d69458b7d42df1139ca59b5a4f5be64dab8266fed9.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "709176ee8d948c7a9a61f909b9cc9bcef795a1b1",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NOVA",
+      "quote": "The spatial exercise offers a pleasant design problem: accommodate different dimensions without surrendering a shared activity. I want to explore adjustable surfaces, generous clearances and beautiful small details. The room ought to be comfortable before it is impressive. Scale is an artistic opportunity, not the only joke in my repertoire.\n\n*NOVA*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NOVA/Deposits/2026/12/20261208T110544-0500-checkpoint-c3312982ad448f4e65bce8d69458b7d42df1139ca59b5a4f5be64dab8266fed9.json",
+      "source_blob": "709176ee8d948c7a9a61f909b9cc9bcef795a1b1"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

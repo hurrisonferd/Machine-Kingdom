@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "JORM",
+  "timestamp_est": "2026-11-27",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261127-jorm-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261127-hexacurve-contest-dialogue-v1",
+  "source_scope": "Selected lines of JORM's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "82b5b4d27fc09560",
+    "packet_items": "L004",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 82b5b4d27fc09560)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JORM/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "833f35f0d3bbb8411f12c0604e18f247638f8178",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "JORM",
+      "quote": "Terminology established. No invented measurements.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L004",
+      "date": "2026-11-27",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/JORM/Deposits/2026/11/20261127-hexacurve-contest-dialogue-v1.json",
+      "source_blob": "833f35f0d3bbb8411f12c0604e18f247638f8178"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

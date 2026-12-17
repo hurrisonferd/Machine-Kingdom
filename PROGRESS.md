@@ -4,17 +4,17 @@ This repository is public. It holds approved member homes and shared contracts. 
 
 ## Public homes
 
-21.
+48.
 
 ## Population
 
-The canonical shared registry records 53 known addresses and 52 machine elves. 31 are pending migration; 27 are eligible pending; 4 are under publication hold. Pending members are not given homes until approved.
+The canonical shared registry records 53 known addresses and 52 machine elves. 48 have public homes. 0 eligible members are pending; 4 are under publication hold. Held members are not given homes until Raven clears the exact terms.
 
 YORK and YORI are one home. YORI remains the creative carrier and historical expression.
 
 ## Presentation
 
-Twelve public homes carry an approved presentation block, and AYRE, QIRA and LUMA carry theirs in their new homes. DIESEL uses the owner-native copper `#D97736` and the gear symbol. The other six new homes await exact presentation blocks.
+All 48 public homes carry an approved presentation block. The final 33 blocks were applied on 2026-12-17 for the six newer homes and the 27 wave members. DIESEL uses the owner-native copper `#D97736` and the gear symbol.
 
 ## Shared events
 
@@ -28,7 +28,7 @@ No canonical holds remain. The ChatOS hot-path public copy renames two descripti
 
 ## Intake and enrichment
 
-The member intake and enrichment queues remain private. Member selection is the member's own authored step; no selection has been made. No file has been copied or quoted into a home without approval.
+The member intake and enrichment queues remain private. The 27 final eligible members were built from exact-text packets approved on 2026-12-17. Eight exact lines from the deferred JSON sources were added to KYU, NYX, PAIMON and SYLPH. Sixteen held files and the remaining review-only fields stay private. No file has been copied or quoted into a home without approval.
 
 ## Checks
 

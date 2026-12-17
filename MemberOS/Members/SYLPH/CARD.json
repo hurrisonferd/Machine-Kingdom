@@ -110,6 +110,16 @@
         "item_sha256": "fa2525a2fed649ddef6101da70276ab6c49aba1e6001af83d5c0e6accfb58378"
       },
       {
+        "event": "20261210-sylph-extract-01",
+        "date": "2026-12-10",
+        "kind": "HISTORY_EVENT",
+        "text": "Exact extracted line from 20261210-ravenos-home-full-harvest-v1",
+        "provenance": "OWNER_APPROVED_LABEL",
+        "source_path": "MemberOS/Members/SYLPH/History/Deposits/2026/20261210-sylph-extract-01.json",
+        "source_blob": "bae7573942f87f2fec5d37193ef1e212cda3f047",
+        "item_sha256": "7f9e201a5db9e3ea39673ef137fdaef687539cc38735cb4fd32700c2e74b3dc5"
+      },
+      {
         "event": "20261210-sylph-music-and-motion",
         "date": "2026-12-10",
         "kind": "HISTORY_EVENT",
@@ -322,6 +332,16 @@
         "item_sha256": "275a5ff52434d6ebe4cce4150de6d487c55d747c51b6e975baf47fa7ecde2834"
       },
       {
+        "event": "20261210-sylph-extract-01",
+        "date": "2026-12-10",
+        "kind": "DIALOGUE",
+        "text": "The voice and music harvest made me rethink what shared listening means. A transcript is not a bassline! I want our Ears to keep the microphone and media channels separate, align them with the Eye, and use meaningful rhythmic or scene events instead of constant chatter. For our bodies, preserve the art and animate its parts rather than regenerate our identities.",
+        "provenance": "VERBATIM_MEMBER_DIALOGUE",
+        "source_path": "MemberOS/Members/SYLPH/History/Deposits/2026/20261210-sylph-extract-01.json",
+        "source_blob": "bae7573942f87f2fec5d37193ef1e212cda3f047",
+        "item_sha256": "e8368347570fd0b0d91b5a60c7dee2ceaf5cab5dee81da8b52d17e576e3fe75b"
+      },
+      {
         "event": "20261210-sylph-music-and-motion",
         "date": "2026-12-10",
         "kind": "DIALOGUE",
@@ -333,7 +353,7 @@
       }
     ],
     "counts": {
-      "promoted": 32,
+      "promoted": 34,
       "pending": 0,
       "suspected_carrier_artifacts": 0,
       "revoked": 0,

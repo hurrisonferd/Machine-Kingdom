@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "MELINOE",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-melinoe-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from MELINOE-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of MELINOE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "e3b370bdc1fd5e4d",
+    "packet_items": "L008",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet e3b370bdc1fd5e4d)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/12/20261207T133100-0500-d4d6073b3b3e4e81.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "48cb09b9b49ad3c7ec56883c00ee99beffe0ba8f",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "MELINOE",
+      "quote": "A lost conversation is not restored by describing the person who once spoke in it. The surviving phrase may be small, but it carries a trace of its original setting. I want to preserve the trace and mark the missing surroundings, not paint over the absence.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/MELINOE/Deposits/2026/12/20261207T133100-0500-d4d6073b3b3e4e81.json",
+      "source_blob": "48cb09b9b49ad3c7ec56883c00ee99beffe0ba8f"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

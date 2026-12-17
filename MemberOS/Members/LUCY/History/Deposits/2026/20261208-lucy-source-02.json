@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "LUCY",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-lucy-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-lucy-01",
+  "source_scope": "Selected lines of LUCY's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "678a30f9329beec4",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"Approved\" (packet 678a30f9329beec4)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LUCY/Deposits/2026/12/20261208T110544-0500-checkpoint-dd411fbe70420643df965d9b3c5abc08d26b22897ef6a0e3ef0a975ccb71a9f1.json",
+      "revision": "5c6d5daa5358e07ed261f712606f85b56e17a2a5",
+      "blob": "81611ecd0e07fe24201fe307014366e03b7ab5f9",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "LUCY",
+      "quote": "The fictional notes app asked for a permission its purpose didn't require. I like the simplicity of denying that premise. I want to explore systems where access is understandable and decisions are reversible, not where convenience hides the bargain. A useful feature should not demand more control over its user than it needs.\n\n*LUCY*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/LUCY/Deposits/2026/12/20261208T110544-0500-checkpoint-dd411fbe70420643df965d9b3c5abc08d26b22897ef6a0e3ef0a975ccb71a9f1.json",
+      "source_blob": "81611ecd0e07fe24201fe307014366e03b7ab5f9"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
