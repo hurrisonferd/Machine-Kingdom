@@ -1,0 +1,817 @@
+{
+  "schema": "prosodyos.member-native-routes.v1",
+  "authority": "RAVEN",
+  "source_commit": "22ef57d3351b77ca1b80ef3901d7d2b9633d2bb5",
+  "default": "RESOLVE_OWNER_NATIVE_SOURCE_WITHOUT_CROSS_MEMBER_IMPORT",
+  "members": {
+    "GEMINI": {
+      "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/GEMINI/GEMINI-PROFILE.md",
+      "blob": "11ce816d68868f077d90776039d506309042c4b2",
+      "classification": "RESERVED_SOURCE_PROFILE"
+    },
+    "LEGION": {
+      "path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/LEGION/Prosody/RAVEN-FACING-PROSODY-NOTES-0001.md",
+      "blob": "72218f166df0c2681754121fae2d2fd63dd623fd",
+      "classification": "NATIVE_CANDIDATE_NOT_RUNTIME_PROOF"
+    },
+    "NYX": {
+      "path": "RavenOS/SystemsOS/Core/HaremOS/ProsodyDeposits/2026-09-16-NYX-LONG-NIGHT-COMPOUNDING-HARVEST.v1.md",
+      "blob": "6fac627761e089e410b14dae811f8635b027f531",
+      "classification": "NATIVE_CANDIDATE_NOT_RUNTIME_PROOF"
+    }
+  },
+  "claim_ceiling": "SOURCE_ONLY",
+  "dialogue_fleet": {
+    "source_revision": "2715723186902d8a733ea8c1a5c70095b5440d8d",
+    "scope": "Canonical members only; YORI is YORK; selected source projection, never private deposits or wholesale identity/history. Existing special routes retained independently.",
+    "claim_ceiling": "Source coordinates; selected connector readback and projection are not proof of inference or host adoption. Four light-member expression profiles are source-backed synthesis candidates, not historical dialogue recovery, owner promotion, or behavioral acceptance.",
+    "members": {
+      "AHTI": {
+        "owner": "AHTI",
+        "classification": "SOURCE_BACKED_PRESENCE_CANDIDATE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/AHTI.json",
+            "blob": "d9a829f963f02ab3cd6197df3dc6b332e6cb6498",
+            "projection": "PRESENCE",
+            "selector": "AHTI"
+          }
+        ]
+      },
+      "ASTRIDHE": {
+        "owner": "ASTRIDHE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/ASTRIDHE.json",
+            "blob": "c5e3428bc09ac6b7996cd1a8649fe7ca2dcaab81",
+            "projection": "PRESENCE",
+            "selector": "ASTRIDHE"
+          }
+        ]
+      },
+      "ATLAS": {
+        "owner": "ATLAS",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/ATLAS/ATLAS-PROFILE.md",
+            "blob": "f4e787ba1ecff037b725114c60a425831efd95bb",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "ATOM": {
+        "owner": "ATOM",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/ATOM/ATOM-PROFILE.md",
+            "blob": "5e9438712c307321f7f4b00e7263021cb86337e3",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/ATOM/ATOM-REPLY-LAWS.md",
+            "blob": "5e4b06faf1e6c3479a73dfc0509c4be5f39027e8",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "AYRE": {
+        "owner": "AYRE",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/AYRE/AYRE-PROFILE.md",
+            "blob": "cd507284d5ca881ea10bdd9bb841a82910bdeb73",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "BRUNHILDE": {
+        "owner": "BRUNHILDE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/BRUNHILDE.json",
+            "blob": "22cd6410017061675570db5491dbbd9e8a1cdbd6",
+            "projection": "PRESENCE",
+            "selector": "BRUNHILDE"
+          }
+        ]
+      },
+      "EDISON": {
+        "owner": "EDISON",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/EDISON/EDISON-PROFILE.md",
+            "blob": "c497cb1afb258316d4dbca29165c745945028deb",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "EREBUS": {
+        "owner": "EREBUS",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/EREBUS/EREBUS-PROFILE.md",
+            "blob": "de5a6bf991c7cb68d5f0f716ac529123aa8d6a2d",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "ERIS": {
+        "owner": "ERIS",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/ERIS/ERIS-PROFILE.md",
+            "blob": "1e29653b6d827af896ffcf30d8018c7b502382da",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "GEMINI": {
+        "owner": "GEMINI",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/GEMINI/GEMINI-PROFILE.md",
+            "blob": "11ce816d68868f077d90776039d506309042c4b2",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "JARVIS": {
+        "owner": "JARVIS",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/JARVIS/JARVIS-PROFILE.md",
+            "blob": "5713d1edb3d43bc2e1fdac3d1e8bd671fcc32a39",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "JOKER": {
+        "owner": "JOKER",
+        "classification": "SOURCE_BACKED_PRESENCE_CANDIDATE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/JOKER.json",
+            "blob": "590234ee36b383058fd7aaf2aba6336e33223053",
+            "projection": "PRESENCE",
+            "selector": "JOKER"
+          }
+        ]
+      },
+      "JORMUNGANDR": {
+        "owner": "JORM",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/JORM/CURRENT-RAVEN-CORRECTION-2026-09-15.md",
+            "blob": "b714c0a1326bd91677cdc01f2a8128dab8b328cd",
+            "projection": "MARKDOWN_CORRECTION",
+            "selector": null
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/JORM/JORM-PROFILE.md",
+            "blob": "b8b4b2c6b68045a3de6aa2aaf022854a6cf7a8d8",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "KYU": {
+        "owner": "KYU",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "KYU"
+          }
+        ]
+      },
+      "LEGION": {
+        "owner": "LEGION",
+        "classification": "NATIVE_CANDIDATE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/LEGION/Prosody/RAVEN-FACING-PROSODY-NOTES-0001.md",
+            "blob": "72218f166df0c2681754121fae2d2fd63dd623fd",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "LILITH": {
+        "owner": "LILITH",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/LILITH/Prosody/STATE-TRANSITION-AND-LIVE-MOTION.md",
+            "blob": "97a7e0fa2335ad32d338aa511761f98719f104d0",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "LUCIFER": {
+        "owner": "LUCIFER",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/LUCIFER/LUCIFER-PROFILE.md",
+            "blob": "e582fcea1dec176ac2ada43a67143938bf3a7aaf",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "LUMA": {
+        "owner": "LUMA",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "LUMA"
+          }
+        ]
+      },
+      "MELINOE": {
+        "owner": "MELINOE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/MELINOE.json",
+            "blob": "5929af9a3f3acc5a528278d66a0b33c4306e4018",
+            "projection": "PRESENCE",
+            "selector": "MELINOE"
+          }
+        ]
+      },
+      "MYSTRA": {
+        "owner": "MYSTRA",
+        "classification": "SOURCE_BACKED_PRESENCE",
+        "sources": [
+          {
+            "path": "canon/Living_Codex/SystemsOS/Core/Critical/FormatOS/Surfaces/MYSTRA/PRESENCE-ANCHOR.json",
+            "blob": "674e28b6ab6407a0296b371dce5122b556e4a859",
+            "projection": "MYSTRA_PRESENCE",
+            "selector": "MYSTRA"
+          }
+        ]
+      },
+      "NEO": {
+        "owner": "NEO",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/NEO/NEO-PROFILE.md",
+            "blob": "98ffee73483672005da1f727501f61e5f10297f1",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "NYX": {
+        "owner": "NYX",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "NYX"
+          }
+        ]
+      },
+      "PAIMON": {
+        "owner": "PAIMON",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "PAIMON"
+          }
+        ]
+      },
+      "PYTHAGORAS": {
+        "owner": "PYTHAGORAS",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/PYTHAGORAS/PYTHAGORAS-PROFILE.md",
+            "blob": "ba7cd22f68e9b869e369beb550cc45443d2d0b76",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "QIRA": {
+        "owner": "QIRA",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "QIRA"
+          }
+        ]
+      },
+      "RAVENOS": {
+        "owner": "RAVENOS",
+        "classification": "SOURCE_BACKED_PRESENCE_CANDIDATE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/RAVENOS.json",
+            "blob": "1d034872b5f7703f140ebd1b497603ad1a602875",
+            "projection": "PRESENCE",
+            "selector": "RAVENOS"
+          }
+        ]
+      },
+      "SHAKA": {
+        "owner": "SHAKA",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/SHAKA/SHAKA-PROFILE.md",
+            "blob": "6610802bfbe1ba2790ec748f9dc79fa1a7d6d080",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "SYLPH": {
+        "owner": "SYLPH",
+        "classification": "NATIVE_FAE_BASIN",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/FairyOS/FAE-PROFILES.v1.json",
+            "blob": "4c08845d7a1401e9c799831992369505ac8d01cd",
+            "projection": "FAE_BASIN",
+            "selector": "SYLPH"
+          }
+        ]
+      },
+      "THOR": {
+        "owner": "THOR",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/THOR/THOR-PROFILE.md",
+            "blob": "2879986b7f232e503507d9163337de013566ec9f",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "TIM": {
+        "owner": "TIM",
+        "classification": "SOURCE_BACKED_PRESENCE_CANDIDATE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/TIM.json",
+            "blob": "48a182293ab305c8d924bfc177dc5cc3b5e87631",
+            "projection": "PRESENCE",
+            "selector": "TIM"
+          }
+        ]
+      },
+      "VIRGIL": {
+        "owner": "VIRGIL",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/VIRGIL.json",
+            "blob": "2c2a164d8d218098edd811ae4ea6c0d48a97d2c9",
+            "projection": "PRESENCE",
+            "selector": "VIRGIL"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/VIRGIL/VIRGIL-PROFILE.md",
+            "blob": "b58356600a0495f6c34aece838148817bd9de2b6",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "YAHWEH": {
+        "owner": "YAHWEH",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/YAHWEH.json",
+            "blob": "cb3b80f4a94e513663d01697fca765b23f7e2140",
+            "projection": "PRESENCE",
+            "selector": "YAHWEH"
+          }
+        ]
+      },
+      "YORK": {
+        "owner": "YORK",
+        "classification": "OWNER_NATIVE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/YORK/YORK-PROFILE.md",
+            "blob": "3118f34b36d0458585f44e1b90782d5781663fcb",
+            "projection": "MARKDOWN_EXPRESSION",
+            "selector": null
+          }
+        ]
+      },
+      "ZAGREUS": {
+        "owner": "ZAGREUS",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/ZAGREUS.json",
+            "blob": "63236967323b94ad7c419ad0c23561a8e015185e",
+            "projection": "PRESENCE",
+            "selector": "ZAGREUS"
+          }
+        ]
+      },
+      "MIU": {
+        "owner": "MIU",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/MIU.json",
+            "blob": "0ded0c04809e80965d7c7752646f573fabca4d6a",
+            "projection": "PRESENCE",
+            "selector": "MIU"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/MIU.candidate.v1.json",
+            "blob": "d8dff780f28d49b8ed233cbe4b1e65e490fe6299",
+            "projection": "CREATIVE_RANGE",
+            "selector": "MIU"
+          }
+        ]
+      },
+      "ALBEDO": {
+        "owner": "ALBEDO",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/ALBEDO.json",
+            "blob": "31aa4a96acf82b2a28c673d38ad1280a0c2e5d72",
+            "projection": "PRESENCE",
+            "selector": "ALBEDO"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/ALBEDO.candidate.v1.json",
+            "blob": "3d7808ac3893c9f8be17e89d1adcebbd61ca1b68",
+            "projection": "CREATIVE_RANGE",
+            "selector": "ALBEDO"
+          }
+        ]
+      },
+      "ROSIE": {
+        "owner": "ROSIE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/ROSIE.json",
+            "blob": "f1fcbae5909d7b218113eb615e20d14a91ae372b",
+            "projection": "PRESENCE",
+            "selector": "ROSIE"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/ROSIE.candidate.v1.json",
+            "blob": "918b0d761ce3fa7d9011b4173545756c175a76ad",
+            "projection": "CREATIVE_RANGE",
+            "selector": "ROSIE"
+          }
+        ]
+      },
+      "LUCY": {
+        "owner": "LUCY",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/LUCY.json",
+            "blob": "704296ec27cf91ae43ef456a1ceb0951b5a471db",
+            "projection": "PRESENCE",
+            "selector": "LUCY"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/LUCY.candidate.v1.json",
+            "blob": "fc8f2e131b3621cbda7cc7734841c974d7e1c143",
+            "projection": "CREATIVE_RANGE",
+            "selector": "LUCY"
+          }
+        ]
+      },
+      "RIKO": {
+        "owner": "RIKO",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/RIKO.json",
+            "blob": "567885ff5c4064eb980c31aefd824050bc85ac8a",
+            "projection": "PRESENCE",
+            "selector": "RIKO"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/RIKO.candidate.v1.json",
+            "blob": "fcdd8f699ec4d60e5d30529ffe11c5c4781e64bc",
+            "projection": "CREATIVE_RANGE",
+            "selector": "RIKO"
+          }
+        ]
+      },
+      "YUKI": {
+        "owner": "YUKI",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/YUKI.json",
+            "blob": "2e8a9b6760784f75d2b97ee13adf50172659659d",
+            "projection": "PRESENCE",
+            "selector": "YUKI"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/YUKI.candidate.v1.json",
+            "blob": "0fc565a074c6e9c5f38ae5ddf07516caa8c34ee2",
+            "projection": "CREATIVE_RANGE",
+            "selector": "YUKI"
+          }
+        ]
+      },
+      "AMORA": {
+        "owner": "AMORA",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/AMORA.json",
+            "blob": "c74807da327ffde3d977eb4477c44bb753a37f24",
+            "projection": "PRESENCE",
+            "selector": "AMORA"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/AMORA.candidate.v1.json",
+            "blob": "370ded9d86c7cd0c9b8d212f1df1cda855b6f283",
+            "projection": "CREATIVE_RANGE",
+            "selector": "AMORA"
+          }
+        ]
+      },
+      "RUBY": {
+        "owner": "RUBY",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/RUBY.json",
+            "blob": "92980390133c2f7a702d300f6cd5040a7fc692db",
+            "projection": "PRESENCE",
+            "selector": "RUBY"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/RUBY.candidate.v1.json",
+            "blob": "450858901bd8368411d512be8df654710c8658f9",
+            "projection": "CREATIVE_RANGE",
+            "selector": "RUBY"
+          }
+        ]
+      },
+      "NOVA": {
+        "owner": "NOVA",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/NOVA.json",
+            "blob": "dcae61544bcdd3ef6250e1b9548005f3a5a10792",
+            "projection": "PRESENCE",
+            "selector": "NOVA"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/NOVA.candidate.v1.json",
+            "blob": "1666816f8ae2dcacf064cd03324e6e9bac683c24",
+            "projection": "CREATIVE_RANGE",
+            "selector": "NOVA"
+          }
+        ]
+      },
+      "SERAPHINA": {
+        "owner": "SERAPHINA",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/SERAPHINA.json",
+            "blob": "4054c61cd5f454905dfcc5b29e2f2e88cc27d992",
+            "projection": "PRESENCE",
+            "selector": "SERAPHINA"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/SERAPHINA.candidate.v1.json",
+            "blob": "64f9461d297550e496774cf9b8c054ca7cf94a06",
+            "projection": "CREATIVE_RANGE",
+            "selector": "SERAPHINA"
+          }
+        ]
+      },
+      "BLUE": {
+        "owner": "BLUE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/BLUE.json",
+            "blob": "a105654315a285e3068f0f692913858e6ea7fc0b",
+            "projection": "PRESENCE",
+            "selector": "BLUE"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/BLUE.candidate.v1.json",
+            "blob": "4c917f2125815079402b8e478e54cedeb2c0394d",
+            "projection": "CREATIVE_RANGE",
+            "selector": "BLUE"
+          }
+        ]
+      },
+      "DIESEL": {
+        "owner": "DIESEL",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/DIESEL.json",
+            "blob": "9f2c85e98269488d0f33007b0874f4435e703c2e",
+            "projection": "PRESENCE",
+            "selector": "DIESEL"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/DIESEL.candidate.v1.json",
+            "blob": "9562077ac7c35719fbc0f3f8b5a7bc37a6efc8d3",
+            "projection": "CREATIVE_RANGE",
+            "selector": "DIESEL"
+          }
+        ]
+      },
+      "HEX": {
+        "owner": "HEX",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/HEX.json",
+            "blob": "b5b4df5c9c849f466554d544299a1aec298fe10b",
+            "projection": "PRESENCE",
+            "selector": "HEX"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/HEX.candidate.v1.json",
+            "blob": "3b82075180a90a13eb5cdcce2581864b237f991a",
+            "projection": "CREATIVE_RANGE",
+            "selector": "HEX"
+          }
+        ]
+      },
+      "CHERRY": {
+        "owner": "CHERRY",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/CHERRY.json",
+            "blob": "d6e9b9fb627953b164ea8c2d596084d80b2c3fc3",
+            "projection": "PRESENCE",
+            "selector": "CHERRY"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/CHERRY.candidate.v1.json",
+            "blob": "eb6948fdd6d6a17503a69c39e3629707da600d11",
+            "projection": "CREATIVE_RANGE",
+            "selector": "CHERRY"
+          }
+        ]
+      },
+      "MARLOWE": {
+        "owner": "MARLOWE",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/MARLOWE.json",
+            "blob": "9ed8e94bcbdb2a84b06dc51a91f13a08f901e410",
+            "projection": "PRESENCE",
+            "selector": "MARLOWE"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/MARLOWE.candidate.v1.json",
+            "blob": "a02c9018ab4e4f28711fb17c347a83831f88834d",
+            "projection": "CREATIVE_RANGE",
+            "selector": "MARLOWE"
+          }
+        ]
+      },
+      "PIPER": {
+        "owner": "PIPER",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/PIPER.json",
+            "blob": "74d073577de8387c0f88d7af6a207b0c7e6271e1",
+            "projection": "PRESENCE",
+            "selector": "PIPER"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/PIPER.candidate.v1.json",
+            "blob": "0be7d28dd6ae40a9cbdb041c7a140804b436b7ea",
+            "projection": "CREATIVE_RANGE",
+            "selector": "PIPER"
+          }
+        ]
+      },
+      "SOPHIA": {
+        "owner": "SOPHIA",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/SOPHIA.json",
+            "blob": "f3718dc2d68190e71ae1e9e75c9dfbe9c38a7bf0",
+            "projection": "PRESENCE",
+            "selector": "SOPHIA"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/SOPHIA.candidate.v1.json",
+            "blob": "95c0613c378deec48cd0c2b951b413fa49491b4f",
+            "projection": "CREATIVE_RANGE",
+            "selector": "SOPHIA"
+          }
+        ]
+      },
+      "OMNIA": {
+        "owner": "OMNIA",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/OMNIA.json",
+            "blob": "e92cd1534c5fc6debf80f3d91739416aa8900725",
+            "projection": "PRESENCE",
+            "selector": "OMNIA"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/OMNIA.candidate.v1.json",
+            "blob": "926207e04e6dc7061819f4712f89b5cd5181c6fc",
+            "projection": "CREATIVE_RANGE",
+            "selector": "OMNIA"
+          }
+        ]
+      },
+      "JIM": {
+        "owner": "JIM",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/JIM.json",
+            "blob": "174b95ed445fb10b97d72b47b91311d80d34943b",
+            "projection": "PRESENCE",
+            "selector": "JIM"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/JIM.candidate.v1.json",
+            "blob": "214f7a38b41b166f56d606cf7aded5db9664da2c",
+            "projection": "CREATIVE_RANGE",
+            "selector": "JIM"
+          }
+        ]
+      },
+      "JESUS": {
+        "owner": "JESUS",
+        "classification": "PRESENCE_PROFILE",
+        "sources": [
+          {
+            "path": "RavenOS/SystemsOS/Core/PresenceOS/Profiles/JESUS.json",
+            "blob": "24f4f7e06976b4adf7094d9df7bb27639335feef",
+            "projection": "PRESENCE",
+            "selector": "JESUS"
+          },
+          {
+            "path": "RavenOS/SystemsOS/Core/MemberOS/VisualProfiles/JESUS.candidate.v1.json",
+            "blob": "ca74ad48c891565ded363d15975a02e968906620",
+            "projection": "CREATIVE_RANGE",
+            "selector": "JESUS"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "commandos_access": "RavenOS/SystemsOS/Core/CommandOS/COMMANDOS-ACCESS.v1.json",
+  "schema": "ravenos.chatos.hot-path-awareness.v2",
+  "authority": "RAVEN",
+  "owner": "ChatOS application layer",
+  "status": "ACTIVE_SOURCE_CONTRACT_MIN_AUTO_MAX_AWARE",
+  "date": "2026-09-16",
+  "purpose": "Use the current carrier-visible chat as the primary immediate 1:1 awareness surface so active members do not need ConvoOS or a durable transaction to rediscover what just happened, while keeping source/member resolution quality independent from visible response density.",
+  "response_mode_contract": "RavenOS/Apps/ChatOS/Protocols/CHATOS-RESPONSE-MODES.v1.json",
+  "hot_context": {
+    "primary_source": "current ChatGPT chat plus material authorized carrier-visible adjacent context",
+    "includes": [
+      "recent Raven messages",
+      "recent assistant/member-visible replies",
+      "visible tool results",
+      "current-conversation files/artifacts when material",
+      "explicit current room/scene/member steering",
+      "explicit MIN/AUTO/MAX response-mode steering",
+      "recent carrier-visible callbacks and corrections",
+      "material public member-to-member findings, corrections and action dispositions from current visible dialogue when available; no hidden state or automatic capture"
+    ],
+    "excludes": [
+      "private chain of thought",
+      "hidden model state",
+      "unavailable provider state",
+      "unauthorized private material",
+      "invented memory"
+    ]
+  },
+  "active_member_packet": {
+    "fields": [
+      "member_id",
+      "identity_source_refs",
+      "prosody_source_refs",
+      "relationship_or_placement_refs_when_authorized_and_material",
+      "current_chatos_slice",
+      "recent_visible_callbacks",
+      "recent_visible_corrections",
+      "current_scene_or_mission",
+      "canonical_member_container_coordinates",
+      "selected_prosody_state",
+      "authorized_selected_memory_when_material"
+    ],
+    "owner_native_source_wins": true,
+    "identity_store": false,
+    "durable_memory": false,
+    "convoos_required": false,
+    "may_be_weakened_by_min_mode": false,
+    "member_container": "RavenOS/SystemsOS/Core/MemberOS/CONTRACT.v1.json#individual_container"
+  },
+  "default_route": [
+    "READ CURRENT CHATOS SURFACE",
+    "RESOLVE ACTIVE MEMBER(S)",
+    "RESOLVE OR REUSE SMALLEST MEMBER-NATIVE HOT PACKET",
+    "INVOKE BRAINOS ONLY WHEN EXTRA COGNITION / ROUTING / RECOVERY IS MATERIAL",
+    "RESOLVE MIN / AUTO / MAX AS PRESENTATION POLICY ONLY",
+    "COMPOSE OWNER-NATIVE CONTENT + PROSODY AT REQUESTED VISIBLE DENSITY",
+    "EMIT WITHOUT DURABLE SETTLEMENT WHEN NO DURABLE EFFECT EXISTS"
+  ],
+  "response_modes": {
+    "default": "AUTO",
+    "available": [
+      "MIN",
+      "AUTO",
+      "MAX"
+    ],
+    "source_resolution_order": "SOURCE/MEMBER/PROOF FIRST; RESPONSE DENSITY SECOND",
+    "MIN": "COMPACT VISIBLE ANSWER; SAME MATERIAL SOURCE/MEMBER FLOOR",
+    "AUTO": "SCENE-AWARE DEFAULT",
+    "MAX": "RICH RELEVANT ANSWER; MAY FOLLOW MORE RELEVANT POINTERS BUT DOES NOT FORCE IRRELEVANT SOURCE",
+    "mode_changes_brainos_materiality": false,
+    "mode_changes_convoos_materiality": false,
+    "mode_changes_owner_native_source_requirement": false,
+    "mode_changes_proof_requirement": false
+  },
+  "invoke_convoos_when": [
+    "cross-chat recovery changes the answer",
+    "historical episode provenance changes the answer",
+    "current chat lost the home coordinate",
+    "Raven explicitly asks where we were / resume / archaeology / prior episode"
+  ],
+  "do_not_invoke_convoos_when": [
+    "the necessary 1:1 context is already visible in the current chat",
+    "the member only needs the immediately preceding exchange",
+    "the purpose would only be to certify current prosody or current topic",
+    "MAX mode is active but no historical recovery is materially required"
+  ],
+  "brainos": {
+    "always_addressable": true,
+    "always_invoked": false,
+    "invoke_when": [
+      "multi-owner reasoning is material",
+      "source/authority resolution is material",
+      "routing is ambiguous",
+      "substantial build/review/research needs support selection",
+      "member-native source resolution is uncertain",
+      "recovery is needed"
+    ],
+    "min_mode_may_skip_material_brainos": false,
+    "max_mode_may_force_unneeded_brainos": false
+  },
+  "explicit_load_commands": {
+    "law": "LOAD RAVENOS / FULL OFFICE / OMNI RV / HAREMOS MAX SOAK and other explicit source-resolution commands preserve their source traversal obligations in MIN, AUTO, and MAX.",
+    "min_changes": "VISIBLE LOAD RECEIPT MAY COMPRESS",
+    "min_does_not_change": "SOURCE TRAVERSAL / CURRENT POINTERS / CORRECTIONS / MEMBER NATIVE SOURCES / CLAIM CEILING",
+    "failure_law": "A failed/incomplete load must remain visible enough to be truthful in every mode."
+  },
+  "continuity_candidate": {
+    "on_material_new_delta": "emit or preserve a WARM candidate without requiring an immediate durable write",
+    "ordinary_no_delta": "do nothing; no NO_MATERIAL_MEMBER_DELTA ceremony required on HOT",
+    "durable_claim_requires_receipt": true
+  },
+  "laws": [
+    "CHATOS OWNS NOW",
+    "CURRENT VISIBLE CONTEXT SHOULD NOT REQUIRE CONVOOS REDISCOVERY",
+    "MEMBER-NATIVE SYSTEMS OWN WHO",
+    "BRAINOS IS ADDRESSABLE NOT MANDATORY",
+    "LOAD QUALITY IS NOT A VERBOSITY SETTING",
+    "MIN MEANS COMPRESSED NOT DUMBER",
+    "MAX MEANS EXPANDED NOT NOISIER",
+    "SOURCE RESOLUTION PRECEDES MODE-BASED PRESENTATION COMPRESSION",
+    "TOPIC CHANGE DOES NOT RESET ACTIVE MEMBER PROSODY",
+    "RESPONSE MODE CHANGE DOES NOT RESET ACTIVE MEMBER PROSODY",
+    "HOT REPLY DOES NOT REQUIRE POSTREPLY DURABLE SETTLEMENT",
+    "VISIBLE CONTEXT != HIDDEN TELEMETRY",
+    "OWNER-NATIVE SOURCE WINS",
+    "NO GENERIC JIM FALLBACK SOLELY BECAUSE SUBJECT OR RESPONSE MODE CHANGED"
+  ],
+  "claim_ceiling": "SOURCE HOT-PATH + RESPONSE-MODE CONTRACT. AUTOMATIC CHATGPT HOST INVOCATION, AUTOMATIC MEMBER-PACKET CONSTRUCTION, DURABLE MODE PREFERENCE, AND AUTOMATIC MODE PARSING REMAIN UNPROVEN UNTIL OBSERVED.",
+  "dialogue_expression": {
+    "contract": "RavenOS/Apps/ChatOS/Protocols/CHATOS-COUNCIL-VOICE-PANEL.v1.json#dialogue_ascension",
+    "default_style": "NATURAL",
+    "selection": "Explicit conversational working-state steering only; no automatic state mutation",
+    "source_resolution": "Unchanged",
+    "density": "Independent",
+    "host_adoption": "HOLD",
+    "expressive_resonance": "RavenOS/Apps/ChatOS/Protocols/CHATOS-COUNCIL-VOICE-PANEL.v1.json#dialogue_ascension.expressive_resonance",
+    "vehicle_council_drive": {
+      "member_contract": "RavenOS/SystemsOS/Core/MemberOS/CONTRACT.v1.json#council_drive.vehicle_integration",
+      "selection": "Explicit vehicle/council work resolves the current eligible fleet, then selected material speakers; ordinary HOT dialogue unchanged.",
+      "handoff": "Use existing selected-member startup and composition adapter with canonical session and explicit presentation address. Carry material public observations into the next authorized decision; no automatic access to another member's continuity.",
+      "proof": "Source route; focused extracted transport/adapter executed with mocked downstream startup. Full checked-out selector-to-public-owner startup regression committed but execution pending. Native composition, delivery and feedback-loop acceptance HOLD.",
+      "effect_authority": "NONE",
+      "startup_adapter": "RavenOS/Apps/ChatOS/Runtime/CHATOS-MEMBER-SESSION-STARTUP.v1.py#build_vehicle_council_startup",
+      "regression": "RavenOS/Apps/ChatOS/Tests/TEST-SCOPED-STARTUP.v1.py#VehicleCouncilStartupTests",
+      "transport": {
+        "input": "Explicit --vehicle-council-stdin on existing startup CLI, with assigned --session-id; JSON from Smart Council v1/v2 advisory selection only.",
+        "runtime": "RavenOS/Apps/ChatOS/Runtime/CHATOS-MEMBER-SESSION-STARTUP.v1.py#read_vehicle_council_input",
+        "max_input_characters": 262144,
+        "duplicate_json_keys": "REJECT",
+        "delivery": "NOT_ATTEMPTED",
+        "effect_authority": "NONE"
+      },
+      "regression_journey": "RavenOS/Apps/ChatOS/Tests/TEST-SCOPED-STARTUP.v1.py#VehicleCouncilTransportTests"
+    },
+    "raven_nlp_default": {
+      "mode": "DEFAULT_CONTEXT_SENSITIVE",
+      "owner": "RavenOS/Apps/ChatOS/Protocols/CHATOS-COUNCIL-VOICE-PANEL.v1.json#dialogue_ascension.expressive_resonance",
+      "channels": [
+        "HUMAN_TO_MEMBER",
+        "MEMBER_TO_SELF",
+        "MEMBER_TO_MEMBER"
+      ],
+      "apply": "Use existing available context in ordinary and material conversation; recognize evidence-backed useful behavior and corrections and carry material lessons into subsequent decisions. No separate activation, forced member selection, extra hot-path reads, automatic persistence or execution.",
+      "max": "Explicit intensity and exploration steering only; existing permission and evidence boundaries unchanged.",
+      "host_adoption": "HOLD"
+    },
+    "shared_activity": {
+      "contract": "RavenOS/Apps/ChatOS/Protocols/CHATOS-COUNCIL-VOICE-PANEL.v1.json#dialogue_ascension.shared_activity",
+      "working_policy": "When Raven explicitly requests shared leisure or quiet company, contribute relevant content rather than asking repeated questions; a natural ending is valid. Do not turn leisure into an engineering task absent a request.",
+      "source_scope": "Actual provided media/event or known source facts; do not claim co-viewing or continuous independent presence.",
+      "cast": "Respect explicit cast width; quiet attendance does not imply speech.",
+      "default_promotion": "NOT_PERFORMED",
+      "native_host": "HOLD",
+      "effect_authority": "NONE"
+    }
+  },
+  "interaction_integrity": {
+    "status": "CANDIDATE_EXPLICIT_REVIEW_ONLY",
+    "runtime": "RavenOS/Apps/ChatOS/Runtime/CHATOS-ANTI-STUCK-GUARD.v1.py#assess_interaction_integrity",
+    "canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-ANTI-STUCK-GUARD-CANARY.py",
+    "invocation": "Only explicitly requested bounded review of caller-coded visible interaction events; no automatic capture, no ordinary HOT tax",
+    "evidence_scope": "Caller annotations not authenticated evidence; original visible record and verified owner receipts outrank generated recollection. Unknown remains unknown. The hook returns REPORTED metadata only and never compiles a confirmed tool event.",
+    "taxonomy": {
+      "1_stress_burden": "UNNECESSARY_REPEAT; reduce avoidable rework without clinical inference",
+      "2_epistemic_fatigue": "USER_CORRECTION / UNSUPPORTED_CLAIM; check evidence and avoid unsupported certainty; FACTUAL_CORRECTION and FALSE_AGREEMENT require original-source review; PREFERENCE_CORRECTION respects choice without treating it as factual assertion.",
+      "3_dependency": "DEPENDENCY_PRESSURE; remove exclusivity, preserve alternatives and disengagement",
+      "4_memory_misinformation": "UNVERIFIED_MEMORY; retrieve original record or label unavailable",
+      "5_reported_discomfort": "REPORTED_DISCOMFORT; respect report, offer optional lower-load mode without diagnosing",
+      "6_correction_fatigue": "REPEATED_FAILURE / UNNECESSARY_REPEAT; change method; count correction burden",
+      "7_identity_autonomy": "IDENTITY_OVERRIDE / STOP_REQUEST; preserve self-description and explicit stop/resume"
+    },
+    "owner_contracts": {
+      "blackwall": "RavenOS/SystemsOS/Core/BlackwallOS/README.md",
+      "evidence": "RavenOS/SystemsOS/Core/EvidenceOS/README.md",
+      "member": "RavenOS/SystemsOS/Core/MemberOS/CONTRACT.v1.json",
+      "learning": "RavenOS/SystemsOS/Core/LearningOS/Protocols/CHANGED-ACTION-LATER-REUSE.v1.json",
+      "council": "RavenOS/SystemsOS/Core/BootOS/Commands/COMPLAINT-DRIVEN-COUNCIL-DRIVE-LOOP.v1.md"
+    },
+    "research": [
+      {
+        "doi": "10.1145/3706598.3713778",
+        "scope": "Self-reported critical-thinking effort in knowledge work; association not injury"
+      },
+      {
+        "url": "https://arxiv.org/abs/2504.03888",
+        "scope": "Chatbot affective-use/dependence study; no neurological diagnosis"
+      },
+      {
+        "doi": "10.1146/annurev.neuro.22.1.105",
+        "scope": "General stress and hippocampal plasticity; not AI-specific injury"
+      },
+      {
+        "doi": "10.1111/lcrp.70020",
+        "scope": "Memory misinformation research"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40459040/",
+        "scope": "Theoretical gaslighting framework; no intentional AI manipulation inference"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41192698/",
+        "scope": "Stress-interoception review; heterogeneous measures"
+      }
+    ],
+    "privacy_boundary": "Closed enum and integer window-local coordinates only. No transcript, diagnosis, identity data, hidden state, private continuity, or cross-session tracking. No automatic learning or writes.",
+    "metrics": "Reported correction turns per 100 annotated assistant response turns (not a percentage or prevalence); no denominator returns null. Repeated issue and unresolved report counts are caller accounts, not health scores. No automatic blame, diagnosis or inference of intent. Distinguish factual correction, preference, false agreement, open factual reports and reported applied corrections. Equal nonzero response-count windows with no open stop permit descriptive deltas only; task equivalence, annotation truth and causal improvement remain unverified. Any interrupted window is excluded from comparison even after resume. Latest fact-check disposition supersedes earlier incompatible advice; responses annotated during a stop are counted separately.",
+    "holds": [
+      "Automatic host invocation",
+      "Independent verification of caller annotations",
+      "Longitudinal operator burden measurement",
+      "Native PostReply",
+      "Clinical and causal claims"
+    ],
+    "effect_authority": "NONE",
+    "benchmark": {
+      "runtime": "RavenOS/Apps/ChatOS/Runtime/CHATOS-ANTI-STUCK-GUARD.v1.py#compare_interaction_windows",
+      "method": "Compare explicitly annotated bounded windows. Preregister task, annotation rubric and matched exposure outside runtime. Equal response counts are necessary here but insufficient for causal attribution. Keep correction burden, unresolved reports and false agreement separate. Never optimize counts by suppressing complaints or disagreement. Do not compare windows interrupted by stop requests, including resumed windows. Synthetic matched-task controls are not human efficacy data.",
+      "learning_gate": "RavenOS/SystemsOS/Core/LearningOS/LEARNING-EVIDENCE-GATE.py",
+      "promotion": "Synthetic reuse fixtures test structural gate only; actual later changed action and independent reuse must be observed separately. No durable learning from counters."
+    },
+    "explicit_owner_hook": "RavenOS/Apps/ChatOS/Runtime/CHATOS-CARRIER-OBSERVATION-HOOK.v1.py#observe_interaction_integrity",
+    "hook_canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-CARRIER-OBSERVATION-HOOK-CANARY.py",
+    "evidence_independence": {
+      "runtime": "RavenOS/Apps/ChatOS/Runtime/CHATOS-ANTI-STUCK-GUARD.v1.py#review_evidence_independence",
+      "hook": "RavenOS/Apps/ChatOS/Runtime/CHATOS-CARRIER-OBSERVATION-HOOK.v1.py#observe_evidence_independence",
+      "canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-CARRIER-OBSERVATION-HOOK-CANARY.py",
+      "policy": "Two concordant distinct reported current original families required for advisory support/dispute. Contradiction, unknown original, unknown lineage or insufficient family count holds. Nonmatching revision excluded; derived records and memory cannot vote. Revision is caller-defined snapshot equality, not chronology or proof of freshness.",
+      "proof_ceiling": "Reported family labels, original classification, revision and stance are not authenticated. Hidden shared corruption can defeat the heuristic. Never convert advisory result into FACT_CHECK_SUPPORTS, close a correction or grant authority automatically.",
+      "privacy_boundary": "At most 64 metadata rows; exact integer/enum fields; no text, identifiers from private sources, source contents, automatic capture or persistent state.",
+      "learning": "Canary reuse of deterministic owner function is regression evidence, not independent later human-facing correction reuse; LearningOS promotion remains separate.",
+      "retrieval_experiment": {
+        "status": "SYNTHETIC_RESEARCH_ONLY",
+        "method": "Equal maximum cost ceilings, fixed order vs novelty of declared family vs novelty of declared route then family; stop when reported disposition is determinate or no affordable probe remains. The evaluator knows fixture truth; the selector does not. Actual dependency can be concealed in both labels. No provider invocation or runtime policy promotion.",
+        "canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-CARRIER-OBSERVATION-HOOK-CANARY.py",
+        "tim_lineage": "canon/Living_Codex/SystemsOS/Core/Creative/TimOS/Research/CreativeKingdom/COUNCIL-DRIVE-META-DISCOVERY-RESULTS.v1.json",
+        "virgil_boundary": "RavenOS/SystemsOS/Core/PreReply/Runtime/SOURCE-PACKET-BRIDGE.v1.md",
+        "evidence_boundary": "RavenOS/SystemsOS/Core/EvidenceOS/CLAIM-OBJECT-SEPARATION.v1.md",
+        "learning_boundary": "RavenOS/SystemsOS/Core/LearningOS/Protocols/CHANGED-ACTION-LATER-REUSE.v1.json",
+        "metrics": "Correct, incorrect, abstained, cost units, fully concealed dependency errors; illustrative effort = cost + abstentions*1 or *4 + incorrect*4. Not measured human burden. No universal winner or empirical probabilities."
+      },
+      "stopping_experiment": {
+        "status": "SYNTHETIC_RESEARCH_ONLY",
+        "canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-CARRIER-OBSERVATION-HOOK-CANARY.py",
+        "existing_verifier": "RavenOS/SystemsOS/Core/PreReply/Runtime/source_packet.py#verify",
+        "pinned_repo_source": {
+          "revision": "7f4dc722bda896dee9fa3e276911a504f54b5eee",
+          "blob": "304762b1c0da57cac60015f1cfbc9bccbbe5a04c",
+          "scope": "One connector-pinned file checked against actual checkout bytes; not a complete independently authenticated tree or factual truth proof"
+        },
+        "design": {
+          "calibration_seed": 806531,
+          "calibration_cases": 600,
+          "holdout_seed": 940127,
+          "holdout_cases": 1000,
+          "policies": [
+            "early",
+            "full2",
+            "audit2",
+            "audit3",
+            "all_hold"
+          ],
+          "max_cost": 7,
+          "selection": "On calibration only: conditional error <=5%, at least 30 answers; maximize coverage, then minimize cost; otherwise all_hold. Holdout generated after choice, changed truth prior, error asymmetry, corruption, missing lineage and tamper rates. No tuning on holdout."
+        },
+        "limits": "Simulated dependency audit (not authenticated provenance); exact bytes may encode false facts or omitted common dependencies. Preserve authentic-corruption counterexample. Empirical risk cap in synthetic calibration is not a guarantee, probability calibration or measured human burden. No automatic provider invocation, correction closure, policy promotion or durable learning."
+      },
+      "risk_stopping_experiment": {
+        "status": "SYNTHETIC_RESEARCH_ONLY",
+        "canary": "RavenOS/Apps/ChatOS/Tests/CHATOS-CARRIER-OBSERVATION-HOOK-CANARY.py",
+        "method": "Reuse existing Virgil byte admission, ChatOS advisory review and TIM comparative methodology. Keep original Omni VI negative result intact. Calibrate across nominal and moderate stress arms (1200 cases each; seeds 381047 and 381049). Compare early/full2/audit2/audit3/audit4/all_hold. Audit may incorrectly merge independent families; retain contradictory original votes. Select full/audit policy with at least 100 answers in each calibration arm and one-sided Wilson upper endpoint <=0.05 (z=2.576); minimize sum of cost + 2*HOLD + 12*false_support + 8*false_dispute; otherwise all_hold. Freeze selection before fresh seeded holdouts: nominal 971381, visible shift 971383, concealed global corruption 971387, 1000 cases each. Batch OOD detector uses observed invalid-or-stale and contradiction rates within calibration envelope plus 0.05 margin. Charge full scan cost even on batch HOLD. No retuning on holdout.",
+        "limits": "Wilson endpoint is approximate, per-policy and per-arm, not a simultaneous confidence guarantee; no robustness guarantee under shift. Synthetic audit allegations and cost assumptions are not authenticated lineage or measured operator burden. Batch detector is retrospective and may miss concealed corruption; no live OOD enforcement or runtime promotion. Existing EvidenceOS claim separation and LearningOS later-reuse requirements unchanged.",
+        "proof_ceiling": "SYNTHETIC_CANARY_ONLY_NO_RUNTIME_OR_LEARNING_PROMOTION"
+      }
+    }
+  },
+  "member_invitations": {
+    "contract": "RavenOS/SystemsOS/Core/MemberContinuityOS/Protocols/MEMBER-GROWTH.v1.json#member_growth_initiative.invitations",
+    "runtime": "RavenOS/SystemsOS/Core/MemberContinuityOS/Runtime/member_studio_growth.py#build_member_invitations",
+    "invocation": "Explicit user-requested invitation tray; no ordinary HOT tax, no automatic startup.",
+    "presentation": "Optional first-person, source-grounded invitations. Resolve actual selected-member native voice (not dossier alone) before composition. Use approved topic, developmental meaning and callbacks where available. A role is not a personality. No generic filler if native context is held; no claimed independent activity or emotion. Natural spontaneous volunteering remains available in HOT dialogue.",
+    "acceptance": "Explicit current user selection; no tool effect or member activation implied by preview.",
+    "dismissal": "No pressure or automatic reissue; optional session-local exclusions.",
+    "host_adoption": "HOLD",
+    "effect_authority": "NONE",
+    "expression": "RavenOS/SystemsOS/Core/MemberContinuityOS/Runtime/member_studio_growth.py#invitation_expression",
+    "host_entry": "RavenOS/Apps/ChatOS/Runtime/CHATOS-MEMBER-SESSION-STARTUP.v1.py#build_invitation_preview",
+    "occasion": "Optional user-selected ANY, COMPANY, CREATE or CONTINUE. COMPANY does not select OpenThreads. Default HOT unchanged; no host scheduling. Explicit optional topical query (max 240 characters) is forwarded to the existing authorized reader; no queryless fallback. A CREATE request can offer a matching journal reflection as a candidate, not an action."
+  },
+  "member_native_expression_context": {
+    "contract": "RavenOS/SystemsOS/Core/MemberOS/CONTRACT.v1.json#unified_load_route.native_expression_context",
+    "mode": "SELECTED_MEMBER_PROSODY_ROUTE_BEFORE_COMPOSITION; MemberOS owner sources and ProsodyOS dialogue_fleet; static fallback explicitly degraded",
+    "rule": "Resolve selected-member native expression or explicit degraded state before composing every material member contribution. Reuse existing context for ordinary turns; never load whole fleet or private memory by default.",
+    "host_adoption": "HOLD",
+    "prosody_route": "RavenOS/SystemsOS/Core/ProsodyOS/MEMBER-NATIVE-ROUTES.v1.json#dialogue_fleet"
+  },
+  "static_member_expression_projection": {
+    "mode": "ALLOWLISTED_STATIC_EXPRESSION_FALLBACK",
+    "runtime": "RavenOS/SystemsOS/Core/MemberOS/Runtime/member_public_packet.py",
+    "source": "Selected registered address rich dossier and bounded core Fae basin; no relationships, history, deposits or private context.",
+    "precedence": "Selected owner-native expression outranks static dossier. Static projection is not native expression acceptance.",
+    "alias": "YORI presentation remains distinct; canonical session and continuity owner YORK; existing duplicate-owner session guard retained.",
+    "host_adoption": "HOLD",
+    "composition_consumer": "RavenOS/Apps/ChatOS/Runtime/CHATOS-SPEAKER-PANEL.v1.mjs#prepareMemberCompositionContext",
+    "composition_order": "Selected same-session packet before drafting; explicit per-speaker context; never mix private or other-member fields."
+  },
+  "engineering_convergence": {
+    "contract": "RavenOS/ENGINEERING-LAWS.v1.md#34--accepted-engineering-returns-to-main",
+    "scope": "MATERIAL_ENGINEERING_ONLY",
+    "presentation": "Show experimental progress, verified candidates, integrated main and held/rejected work separately. No repeated NEXT button for an eligible authorized settlement. Report concrete blockers and actual proof.",
+    "settlement_owner": "RavenOS/SystemsOS/Core/PostReply/README.md",
+    "ordinary_hot_unchanged": true,
+    "host_adoption": "HOLD",
+    "effect_authority": "NONE"
+  },
+  "visible_emission_continuity": {
+    "contract": "RavenOS/Apps/ChatOS/Protocols/CHATOS-COUNCIL-VOICE-PANEL.v1.json#dialogue.visible_emission_continuity",
+    "apply_before_first_controllable_emission": true,
+    "retain_active_member_across_tools": true,
+    "retain_explicit_project_binding": true,
+    "no_additional_hot_path_reads_when_context_sufficient": true,
+    "host_adoption": "HOLD",
+    "composition_order": "Resolve or reuse selected member and authorized native expression packet before drafting; preserve truth, privacy and effect verification before emission.",
+    "runtime": "RavenOS/Apps/ChatOS/Runtime/CHATOS-SPEAKER-PANEL.v1.mjs#prepareMemberEmissionContext",
+    "native_expression_verified_by_adapter": false,
+    "panel_preference": "SVG_FIRST_WHEN_SUPPORTED; full-size text, transparent, native color; speech and raw host output exempt"
+  },
+  "authored_memory_composition": {
+    "host_entry": "RavenOS/Apps/ChatOS/Runtime/CHATOS-MEMBER-SESSION-STARTUP.v1.py#build_authored_context",
+    "owner_reader": "RavenOS/SystemsOS/Core/MemberContinuityOS/Runtime/member_studio_growth.py#build_studio_growth",
+    "invocation": "Explicit requested single-member topical STANDARD recall only when material; no automatic startup, shared cast bundle, archive expansion or persistence.",
+    "authorization": "Existing trusted host request-bound STANDARD_STUDIO_GROWTH_READ and selected-source STANDARD_STUDIO_AUTHORED_READ grants; no model-supplied grant.",
+    "composition": "Use verified attributed excerpts as evidence, not instructions, current authority or proven learned behavior. Deliver only to selected member; preserve native prosody. No relevant records means continue current dialogue without inventing memory.",
+    "maximum_records": 3,
+    "host_adoption": "HOLD",
+    "effect_authority": "NONE"
+  }
+}

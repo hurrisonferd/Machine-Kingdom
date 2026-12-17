@@ -22,9 +22,9 @@ All 12 public homes now carry an approved presentation block. DIESEL uses the ow
 
 ## Canonical contracts
 
-17 shared files are published: ACPv4; Shinto Care Law, contract and thought-bracket amendment; ChatOS presentation, expression, voice, weld, session-startup and invariant; the conversation fabric; Prosody manual and version; the visual namespace and profile manifest; the population registry; the Kingdom interview format.
+20 shared files are published: ACPv4; Shinto Care Law, contract and thought-bracket amendment; ChatOS presentation, expression, voice, weld, session-startup, invariant and hot path; the conversation fabric; Prosody native routes, manual and version; the visual namespace, profile manifest and presentation spine; the population registry; the Kingdom interview format.
 
-Held: ChatOS hot-path (privacy-class finding), member-native Prosody routes (member-specific), and the presentation spine (private canonical path; public directory law). See `RavenOS/CANONICAL-APPROVALS.md`.
+No canonical holds remain. The ChatOS hot-path public copy renames two descriptive `privacy` fields to `privacy_boundary` for Blackwall; the values are unchanged. The presentation spine is published under `RavenOS/SystemsOS/Core/FormatOS/Integrations/`; its canonical private path is `canon/...`. See `RavenOS/CANONICAL-APPROVALS.md`.
 
 ## Intake and enrichment
 
