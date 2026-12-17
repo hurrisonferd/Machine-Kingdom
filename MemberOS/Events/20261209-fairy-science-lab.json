@@ -1,0 +1,34 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-fairy-science-lab",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "0d1a40b1457b5f70f2837683594586f08daa517a5a65dfe1f5e261ed92204ee5",
+        "162592db0b9a7df463d492e75c7966c8a189fe60929e18004b8ad3a137360189",
+        "404b631c1dc3ae98709f51a9514e9b506d6cc0c2ad0fecf5573dc476f1de6401",
+        "916ce308760e67108121da7529f1e3319d2f2a0b26281f129b9df331e9130e36"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-fairy-science-lab.json"
+      ]
+    },
+    "SYLPH": {
+      "home": "MemberOS/Members/SYLPH/",
+      "items": [
+        "275a5ff52434d6ebe4cce4150de6d487c55d747c51b6e975baf47fa7ecde2834",
+        "2cc1a223fb5f1548638229108c2797b95756b271e77857b5d4ac875ad669cd5b",
+        "c7ad9412bf386a443cc735909449d987ddf12c21164d409147b6c2fcfc48bf4d",
+        "fa2525a2fed649ddef6101da70276ab6c49aba1e6001af83d5c0e6accfb58378"
+      ],
+      "source_paths": [
+        "MemberOS/Members/SYLPH/History/Deposits/2026/20261209-sylph-fairy-science-lab.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

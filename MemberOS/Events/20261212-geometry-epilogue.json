@@ -1,0 +1,31 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261212-geometry-epilogue",
+  "dates": [
+    "2026-12-12"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "6a27be7d002747c4439b24fcac0d1291655851617210218874d46b2ba7913303",
+        "d170d32f4dc4649f6b0f4cb1f29343b0eb73389039e47634072916c8efa25cc8"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261212-atom-geometry-epilogue.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "28352a200522a7a2559113523b59d7b55d9fe07af312966eba4977ea0ab395fd",
+        "49a295f2c27915b0038a48bb46adbcd51b03a6cf544cbc56ff98a1e7b4f1b66f",
+        "f4038efdcefd14a10176f0b975102ce85d516f61b4b0e10dc8c0ff26edc66767"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261212-kyu-geometry-epilogue.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

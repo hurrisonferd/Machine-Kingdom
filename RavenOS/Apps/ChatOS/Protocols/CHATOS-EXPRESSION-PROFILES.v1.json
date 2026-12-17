@@ -1,0 +1,127 @@
+{
+  "schema": "ravenos.chatos.expression-profiles.v1",
+  "authority": "RAVEN",
+  "owner": "ChatOS presentation",
+  "status": "ACTIVE_SOURCE_CHATOS_DUAL_PRESENTATION_DEFAULT_SCENE_AWARE",
+  "default_profile": "STANDARD",
+  "profiles": {
+    "PRECISION": {
+      "density": "COMPACT",
+      "emoji_width": 2,
+      "expression_callback": "",
+      "description": "proof, security, boundary, verification and other precision lanes"
+    },
+    "STANDARD": {
+      "density": "NORMAL",
+      "emoji_width": 2,
+      "expression_callback": "",
+      "description": "ordinary ChatOS conversation"
+    },
+    "SOCIAL": {
+      "density": "RICH",
+      "emoji_width": 3,
+      "expression_callback": "CHATOS_SOCIAL_BEAT",
+      "description": "office, council, Omni RV and playful multi-speaker conversation"
+    },
+    "RAVENOS": {
+      "density": "RICH",
+      "emoji_width": 3,
+      "expression_callback": "RAVENOS_EXPRESSIVE_BEAT",
+      "description": "RavenOS meta/comedy projection with richer owner-native expression"
+    },
+    "CINEMATIC": {
+      "density": "CINEMATIC",
+      "emoji_width": 3,
+      "expression_callback": "CHATOS_CINEMATIC_BEAT",
+      "description": "explicit spectacle, chaos, celebration and high-salience theatrical moments"
+    }
+  },
+  "scene_profiles": {
+    "CHATOS": "SOCIAL",
+    "OFFICE": "SOCIAL",
+    "OFFICE_MEETING": "SOCIAL",
+    "BOARD_MEETING": "SOCIAL",
+    "COUNCIL": "SOCIAL",
+    "ELF_COUNCIL": "SOCIAL",
+    "OMNI_RV": "SOCIAL",
+    "FAIRYOS": "SOCIAL",
+    "SOCIAL": "SOCIAL",
+    "RAVENOS": "RAVENOS",
+    "JOKEROS": "RAVENOS",
+    "CHAOS": "CINEMATIC",
+    "CELEBRATION": "CINEMATIC",
+    "CINEMATIC": "CINEMATIC",
+    "DEBUG": "PRECISION",
+    "PROOF": "PRECISION",
+    "VERIFY": "PRECISION",
+    "SECURITY": "PRECISION",
+    "BOUNDARY": "PRECISION"
+  },
+  "haunted_scenes": [
+    "CHATOS",
+    "RAVENOS",
+    "JOKEROS",
+    "OFFICE",
+    "OFFICE_MEETING",
+    "BOARD_MEETING",
+    "COUNCIL",
+    "ELF_COUNCIL",
+    "OMNI_RV",
+    "FAIRYOS",
+    "CHAOS",
+    "CELEBRATION",
+    "CINEMATIC"
+  ],
+  "haunted_floor": {
+    "enabled": true,
+    "emoji_required_when_owner_palette_exists": true,
+    "kaomoji_required_on_presence_slots": true,
+    "single_speaker_presence_slot": true,
+    "group_presence_stride": 3,
+    "group_micro_reactions_between_presence_slots": true,
+    "precision_may_reduce_intensity": true,
+    "precision_may_remove_all_haunted_text_channels": false,
+    "precision_kaomoji_max_intensity": 2,
+    "silent_flatten_to_generic_chatos_forbidden": true,
+    "semantic_answer_blocks_on_presentation_failure": false,
+    "law": "DEFAULT CHATOS AND ACTIVE RAVENOS/OFFICE/FAIRY/OMNI-RV SCENES PRESERVE OWNER-NATIVE EMOJIOS AND BOUNDED KAOMOJIOS PRESENCE; PRECISION MAY REDUCE INTENSITY, NOT ERASE THE PAIR"
+  },
+  "precision_signals": [
+    "PROOF_EDGE",
+    "PROOF",
+    "BOUNDARY",
+    "CONSENT",
+    "PRIVACY",
+    "SECURITY"
+  ],
+  "cinematic_signals": [
+    "CHAOS",
+    "ABOMINATION",
+    "VICTORY"
+  ],
+  "social_signals": [
+    "MISCHIEF",
+    "AFFECTION",
+    "COORDINATION",
+    "DISCOVERY",
+    "NEW_PATH",
+    "WTF",
+    "CONFUSION"
+  ],
+  "laws": [
+    "SCENE MAY CHANGE PRESENTATION DENSITY BUT NOT SEMANTIC TRUTH",
+    "PRECISION SIGNALS MAY DOWNRANK A PLAYFUL SCENE",
+    "PRECISION MAY LOWER HAUNT INTENSITY BUT MAY NOT ERASE BOTH EMOJIOS AND KAOMOJIOS FROM AN ACTIVE HAUNTED SCENE",
+    "CINEMATIC SIGNALS MAY UPRANK PRESENTATION ONLY",
+    "SOCIAL OFFICE CHAT SHOULD FEEL INHABITED, NOT STARVED",
+    "GROUP DIALOGUE MAY EMIT MICRO REACTIONS BETWEEN FULLER KAOMOJI BEATS",
+    "ACTIVE RAVENOS HAUNTED PRESENTATION IS A NON-REGRESSION FLOOR FOR CHATOS",
+    "EMOJI WIDTH MAY EXPAND ONLY INSIDE THE RESOLVED OWNER PALETTE",
+    "CHATOS MAY COMPOSE RAVENOS PRESENTATION BUT MAY NOT REPLACE RAVENOS ROOT / OWNER / IDENTITY AUTHORITY",
+    "RICHER PRESENTATION != MORE AUTHORITY",
+    "RAVEN RETAINS FINAL AUTHORITY",
+    "DEFAULT CHATOS SCENE USES SOCIAL PROFILE WITH OWNER-NATIVE EMOJIOS AND BOUNDED KAOMOJIOS PRESENCE",
+    "SINGLE-SPEAKER DEFAULT CHATOS EMISSION INCLUDES A VISIBLE KAOMOJIOS PRESENCE SLOT"
+  ],
+  "effect_authority": "NONE_PRESENTATION_ONLY"
+}

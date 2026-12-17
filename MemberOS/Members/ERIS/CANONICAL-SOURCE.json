@@ -51,5 +51,24 @@
       "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
       "date": "2026-12-16"
     }
+  },
+  "presentation": {
+    "display_name": "ERIS",
+    "emoji": "🔴🛡️",
+    "color_family": "red",
+    "panel_border_hex": "#E5484D",
+    "dispatch": [
+      "adversarial review",
+      "authority boundaries",
+      "failure attack"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/ERIS",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    }
   }
 }

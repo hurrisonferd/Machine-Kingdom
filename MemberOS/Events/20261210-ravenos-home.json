@@ -1,0 +1,30 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261210-ravenos-home",
+  "dates": [
+    "2026-12-10"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "3dd01f6b44e6876858fb746c6c6b4bc9bdcbd950e55f84c4082c684843340c32",
+        "aa515f6cbe91aa066b2d5d1fedbe14162d81e7265883215d0f1c074a1a8cc66f"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-ravenos-home.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "5aab19a910d50c3a9810c0f9cdd82eeb048ba7f5728dc57a5873df7d8f388258",
+        "d1ba8e4d539f9672a4dda343bbe8c81314338579f32af2cf2e1e003dc978e925"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261210-kyu-ravenos-home.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

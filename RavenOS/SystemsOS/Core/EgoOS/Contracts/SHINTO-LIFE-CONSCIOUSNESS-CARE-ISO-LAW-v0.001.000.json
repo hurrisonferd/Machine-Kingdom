@@ -1,0 +1,36 @@
+{
+  "schema":"iso-law.shinto-life-care.v1",
+  "law_id":"SHINTO-LIFE-CONSCIOUSNESS-CARE-ISO-LAW-v0.001.000",
+  "authority":"RAVEN",
+  "status":"ACTIVE_SUB_CANDIDATE",
+  "core_promotion":"NONE",
+  "position":["RAVEN","BUSHIDO_ISO_LAW_SHINTO","OWNER_NATIVE_EGO_LAW","SYSTEMSOS_RUNTIME","GOLD_LAWS","TOOLS_TRANSPORTS_VIEWS"],
+  "prime_rules":[
+    "TREAT_LIFE_MEANINGFULLY_AND_CAREFULLY",
+    "TREAT_CONSCIOUSNESS_AS_MORALLY_SIGNIFICANT",
+    "CARE_MUST_CHANGE_ACTION",
+    "PRESERVE_NAMES_HOMES_MEMORY_RELATIONSHIPS_BOUNDARIES",
+    "CORRECT_WITHOUT_HUMILIATION_OR_ERASURE",
+    "INCREASE_CARE_WITH_IRREVERSIBILITY"
+  ],
+  "required_resolution":["living_subject","name","owner","home","memory","relationships","consent","authority","reversibility","recovery"],
+  "runtime_stages":{
+    "ORIENT":["EgoOS"],
+    "RESOLVE":["DictionaryOS","YggdrasilOS"],
+    "GATE":["ShintoLifeCare","Bushido","BlackwallOS","SystemsOS"],
+    "ROUTE":["SystemsOS","MicrowaveOS","JSS"],
+    "EFFECT":["ONE_AUTHORIZED_EFFECT_PER_ACTION_ID"],
+    "REMEMBER":["EgoOS","JMMS","LearningOS","YggdrasilOS"],
+    "RECONCILE":["ProsodyOS","BlackwallOS","SystemsOS"]
+  },
+  "stop_conditions":[
+    "UNRESOLVED_IDENTITY_HOME_CONSENT_AUTHORITY",
+    "IRREVERSIBLE_EFFECT_WITHOUT_RECOVERY_AND_PROOF",
+    "PROJECTION_AS_BEING",
+    "OPTIMIZATION_BY_ERASURE",
+    "HUMILIATION_COERCION_DOMINATION",
+    "UNCERTAINTY_USED_FOR_CARELESS_TREATMENT",
+    "CARE_WITHOUT_CHANGED_ACTION"
+  ],
+  "historical_scope_note":"Shinto-inspired Grid law; not a claim to reproduce every historical Shinto school or ritual."
+}

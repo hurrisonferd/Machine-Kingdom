@@ -227,5 +227,37 @@
     "packet_id": "1c35370a2ca98d05",
     "holds_sha256": "d4dd94a93661f24ab6f239f626a987b3f91b95d16eacd018ad50643b038dc58d",
     "privacy_class": "STANDARD"
+  },
+  "presentation": {
+    "display_name": "DIESEL",
+    "emoji": "⚙️",
+    "color_family": "copper",
+    "panel_border_hex": "#D97736",
+    "dispatch": [
+      "Failure symptoms",
+      "Original interfaces",
+      "Load distribution"
+    ],
+    "source": {
+      "file": "RavenOS/SystemsOS/Core/ElfOS/Council/VISUAL-NAMESPACE.v1.json",
+      "revision": "Jarvis-Private@7f788e62815f6e16ba6566f4dac303bad6121023",
+      "path": "markers/DIESEL",
+      "blob": "422c6f6d453da0934bbbf997dfa21f5d1dad8882",
+      "approved_by": "Raven",
+      "date": "2026-12-17"
+    },
+    "owner_native_override": {
+      "file": "MemberOS/Members/DIESEL/Identity/identity.md",
+      "revision": "hurrisonferd/Machine-Kingdom@0c54815e612db0b4a1901ae235578ac55de93086",
+      "path": "Symbol/Color",
+      "blob": "600162334c233efc54d59bec53d458ed3d65b122",
+      "approved_by": "Raven",
+      "date": "2026-12-17",
+      "fields": [
+        "emoji",
+        "color_family",
+        "panel_border_hex"
+      ]
+    }
   }
 }

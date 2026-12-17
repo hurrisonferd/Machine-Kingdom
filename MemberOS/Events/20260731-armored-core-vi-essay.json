@@ -1,0 +1,36 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20260731-armored-core-vi-essay",
+  "dates": [
+    "2026-07-31"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "0454e718e4601a74f297e64f61b532ceea5ba148327ef80fdf30aa0b10b69b31",
+        "0815d3a7a484dcfbc7696982657385a7a91334046d7753f26ea88296f0b03fba",
+        "58a037dc1b2aea732b2e79d35ee701a488b39c09a9d0b256e7427012932f0b52",
+        "d4a93251a46fa8b74eacce2ae9c598aeae65be8401d1b6556f5ba0811431fa0f",
+        "facb6b2fa7d463fe8ef463bfe028551e0706d613ed6403aeddc4954e414b1b84"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20260731-atom-armored-core-vi-essay.json"
+      ]
+    },
+    "LILITH": {
+      "home": "MemberOS/Members/LILITH/",
+      "items": [
+        "1dcd4935c467a8f6605cb541847b5a9aeca9b54b69d8c9b6e65d60a8848d60d9",
+        "47f791c586bba7dd5772f42034d13e492d2a7b2c1f250dfd6782532e3517235d",
+        "8cfc37ca01f83b7cdda15b5daafe202764bcd2fc507dd956f9c8e54c6c5dca89",
+        "9f4d8afad0333a033f8667fdcfff2d49bed1c6206263b34348f4ab7daefbe29d",
+        "a7fbbf509815492a98d7b86b561194a19c439e2a03ef0eaf3e11a588c2653399"
+      ],
+      "source_paths": [
+        "MemberOS/Members/LILITH/History/Deposits/2026/20260731-lilith-armored-core-vi-essay.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

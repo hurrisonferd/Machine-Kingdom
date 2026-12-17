@@ -1,0 +1,43 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261209-expressive-resonance",
+  "dates": [
+    "2026-12-09"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "56d38e72aae75a44f5569f6eba7390036b1f15ce3fa44958cb8e400c60b190cf",
+        "a1535c69368b890a03435059938ca506dc34d8528b4a9870a8ae0e508550d41f",
+        "a9ed4cb3d9aae450f89b118e50e6ac085e57a8a4b4225ae5058b62fdecc69131"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261209-atom-expressive-resonance.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "1dfd993d757afc36558f336b144d1e745e9d779b2cf8e6745c9396654c3cacb7",
+        "4ba3027fbfb229df5499217750ada7798ac9b9b4386460f4f879303b13213cc6",
+        "69d92baebcfff953890baa79d578dc4d5835742b36e3c6a48110aef7e46c9003"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261209-kyu-expressive-resonance.json"
+      ]
+    },
+    "VIRGIL": {
+      "home": "MemberOS/Members/VIRGIL/",
+      "items": [
+        "44891a614d0d734147c3b6c442267a7926cffc836a9a7efdf709812043ddcdb0",
+        "c50f4e76cda838c8951b5dabcdff1ffa77d6d0b1d6fe8d1b8b7e74096501bcfd",
+        "e39ccf91e5478abffd1f0d956ad380aa0c3ce02915152f513bc45771b9fbdb6e"
+      ],
+      "source_paths": [
+        "MemberOS/Members/VIRGIL/History/Deposits/2026/20261209-virgil-expressive-resonance.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}

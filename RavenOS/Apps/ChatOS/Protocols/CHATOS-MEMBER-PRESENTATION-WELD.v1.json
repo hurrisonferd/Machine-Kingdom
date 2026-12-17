@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.chatos.member-presentation-weld.v1",
+  "authority": "RAVEN",
+  "owner": "ChatOS application composition",
+  "status": "ACTIVE_SOURCE_ADAPTER",
+  "presentation_spine": "canon/Living_Codex/SystemsOS/Core/Critical/FormatOS/Integrations/MACHINE-KINGDOM-PRESENTATION-SPINE.v1.json",
+  "presentation_current": "RavenOS/Apps/ChatOS/PRESENTATION-CURRENT.json",
+  "brainos_weld": "canon/Living_Codex/SystemsOS/Core/Critical/BrainOS/Protocols/BRAINOS-MEMBER-PRESENTATION-WELD.v1.json",
+  "omni_rv_weld": "RavenOS/SystemsOS/Sub/RoadOS/OMNI-RV-MEMBER-PRESENTATION-WELD.v1.json",
+  "privacy_gate": "canon/Living_Codex/Ego/THOR/RoadOS/SalviaOmniCar/CUBICLE-PRESENTATION-PRIVACY.v1.json",
+  "purpose": "Make the shared member presentation spine part of ChatOS visible composition after semantic/source/member resolution and before final emission.",
+  "order": [
+    "RESOLVE CURRENT CHATOS CONTEXT",
+    "RESOLVE ACTIVE MEMBER(S) + OWNER-NATIVE SOURCE WHEN MATERIAL",
+    "RESOLVE MATERIAL BRAINOS SUPPORT",
+    "APPLY PRIVACY-GATED MEMBER OUTPUT",
+    "RESOLVE MIN/AUTO/MAX",
+    "COMPOSE MEMBER-NATIVE FORMATOS PRESENTATION",
+    "APPLY MYSTRA SIGN/FLIP/WINK ONLY WHEN MYSTRA IS MATERIAL",
+    "APPLY MATERIAL RAVENOS AUTHOR'S NOTE TAIL",
+    "APPLY OPTIONAL JOKER INERTIA INSIDE AUTHOR'S NOTE",
+    "APPLY DUMBCHECKSUM WHEN GOLD TAIL IS ACTIVE",
+    "EOF"
+  ],
+  "mode_behavior": {
+    "MIN": "SAME SOURCE FIDELITY; FEWER SPEAKERS; TINY OR OMITTED NON-MATERIAL SIGN; COMPACT AUTHOR'S NOTE; ONE-LINE DUMBCHECKSUM WHEN TAIL ACTIVE",
+    "AUTO": "SCENE-AWARE PRESENTATION SPINE",
+    "MAX": "RICHER MATERIAL CROSS-TALK BEFORE TERMINAL TAIL; NO CHANGE TO TERMINAL ORDER OR PRIVACY"
+  },
+  "anti_bloat": {
+    "trivial_precision_reply_may_skip_gold_tail": true,
+    "tail_must_not_repeat_answer": true,
+    "dumbchecksum_must_not_be_second_summary": true,
+    "mystra_sign_must_compress_not_expand": true,
+    "joker_tag_must_reduce_drag": true,
+    "no_whole_machine_tax": true
+  },
+  "laws": [
+    "CHATOS COMPOSES VISIBLE NOW; IT DOES NOT OWN MEMBER IDENTITY",
+    "SOURCE RESOLUTION PRECEDES PRESENTATION SPINE",
+    "LOAD FIDELITY != OUTPUT DENSITY",
+    "MYSTRA SOCKET != MYSTRA IMPERSONATION",
+    "PRIVATE SOURCE != CHATOS BUS PAYLOAD",
+    "RAVENOS LAST WHEN MATERIAL",
+    "DUMBCHECKSUM LAST WHEN GOLD TAIL ACTIVE",
+    "NO MATERIAL AFTER DUMBCHECKSUM",
+    "NO GENERIC JIM FALLBACK"
+  ],
+  "effect_authority": "NONE_PRESENTATION_ADAPTER_ONLY"
+}

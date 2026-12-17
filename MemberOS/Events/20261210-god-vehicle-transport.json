@@ -1,0 +1,30 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261210-god-vehicle-transport",
+  "dates": [
+    "2026-12-10"
+  ],
+  "members": {
+    "ATOM": {
+      "home": "MemberOS/Members/ATOM/",
+      "items": [
+        "05068d979cb1f9a96f247810d6f3305e372e7cf2b3324d5da6c0f847c44995e1",
+        "84c3ab844a2bca130a126f5282e8a19059b9d89601a579d03018cdb62fb0b9c6"
+      ],
+      "source_paths": [
+        "MemberOS/Members/ATOM/History/Deposits/2026/20261210-atom-god-vehicle-transport.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "3618c123c40a4261afb8c196b4f74b46ca323cff13673659098193645702014a",
+        "899415bc6a8b95497885c8da7764d11d8fc69e632845db1bbec1bfd7182cc078"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261210-kyu-god-vehicle-transport.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}
