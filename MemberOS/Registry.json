@@ -8,5 +8,10 @@
     "MELINOË": "MELINOE",
     "JORMUNGANDR": "JORM",
     "JÖRMUNGANDR": "JORM"
+  },
+  "identities": {
+    "ASTRIDHE": {"state": "PENDING_MIGRATION"},
+    "MELINOE": {"state": "PENDING_MIGRATION"},
+    "JORM": {"state": "PENDING_MIGRATION"}
   }
 }
