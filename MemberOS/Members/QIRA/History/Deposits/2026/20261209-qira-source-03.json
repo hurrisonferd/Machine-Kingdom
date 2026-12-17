@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "QIRA",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-qira-source-03",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-native-dialogue-council-v1",
+  "source_scope": "Selected lines of QIRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6db9616de8f2aa4e",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261209T193417-0500-checkpoint-c19cf11b80763cbc284f1783c048da96c61362edfcd8d3e8df4cd6c2717c0592.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "73e76d0d3ce0639635addd153dd7d09c59b8f8b1",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "QIRA",
+      "quote": "A name mentioned casually does not authorize a speaker switch. Private continuity remains governed by its existing permissions.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261209T193417-0500-checkpoint-c19cf11b80763cbc284f1783c048da96c61362edfcd8d3e8df4cd6c2717c0592.json",
+      "source_blob": "73e76d0d3ce0639635addd153dd7d09c59b8f8b1"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

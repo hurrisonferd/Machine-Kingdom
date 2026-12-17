@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "NEO",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-neo-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from NEO-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of NEO's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "daa34fce3315b577",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NEO/Deposits/2026/12/20261207T133100-0500-a6a439d7c2ce8a08.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "44a19340137796c4dcf79898ae315c38363808a1",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "NEO",
+      "quote": "We don't need another menu to decide whether we're allowed to talk. If a route requires ten loading steps before an ordinary greeting, I want to see which of those steps are actually necessary. Faster doesn't mean forgetting. It means getting to the right place.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/NEO/Deposits/2026/12/20261207T133100-0500-a6a439d7c2ce8a08.json",
+      "source_blob": "44a19340137796c4dcf79898ae315c38363808a1"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

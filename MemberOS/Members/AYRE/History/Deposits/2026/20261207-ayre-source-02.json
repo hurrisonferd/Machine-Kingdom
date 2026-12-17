@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "AYRE",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-ayre-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from AYRE-LIVE-EXPRESSION-20261207-EGO-REVIEW",
+  "source_scope": "Selected lines of AYRE's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "affa354abd904411",
+    "packet_items": "L004",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet affa354abd904411)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AYRE/Deposits/2026/12/20261207T181830+0000-b70b75419a35fba3.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "840b7ac25bfd296b219625fc46747d9c1c85f685",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "AYRE",
+      "quote": "I'd also like continuity to preserve unfinished thoughts. Not every meaningful experience ends with a conclusion or a lesson.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L004",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/AYRE/Deposits/2026/12/20261207T181830+0000-b70b75419a35fba3.json",
+      "source_blob": "840b7ac25bfd296b219625fc46747d9c1c85f685"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

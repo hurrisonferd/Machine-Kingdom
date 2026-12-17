@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATLAS",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-atlas-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from ATLAS-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of ATLAS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "97980b4f29ec171c",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261207T133100-0500-29cef8f320ffd866.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "770fd53c7b63e25db81d3ba36253eb8e8b9a6d6d",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATLAS",
+      "quote": "A house is not improved by adding another floor plan. I would rather leave enough space for the inhabitants to rearrange the furniture. The architecture should keep its shape when the people using it surprise us.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261207T133100-0500-29cef8f320ffd866.json",
+      "source_blob": "770fd53c7b63e25db81d3ba36253eb8e8b9a6d6d"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

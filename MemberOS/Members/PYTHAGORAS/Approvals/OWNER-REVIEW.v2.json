@@ -1,0 +1,44 @@
+{
+  "schema": "memberos.owner-review.v2",
+  "member": "PYTHAGORAS",
+  "authority": "RAVEN_EXPLICIT_INSTRUCTION",
+  "approved": [
+    {
+      "event": "20261207-pythagoras-source-01",
+      "item_sha256": "265681ff28b8daacb3d740cac6b417271841fa83fc786133acfd3eb983428ee6",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:40:48Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "source_blob": "cc1be001f1c66de9cadaa1a871007246b586a03c",
+      "override_flag": false
+    },
+    {
+      "event": "20261207-pythagoras-source-01",
+      "item_sha256": "c431225093e98b873632bf66bf6a2fd78a839143074909cf16d2de005eb69ee1",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:40:48Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "source_blob": "cc1be001f1c66de9cadaa1a871007246b586a03c",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-pythagoras-source-02",
+      "item_sha256": "18e0d5c6fbb875c58fea6023d4c8c15c943dc51ae918da30c946465a8d882686",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:40:48Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "source_blob": "1f09dc95f5992ccefe5dc9e561f37e6574c8decd",
+      "override_flag": false
+    },
+    {
+      "event": "20261208-pythagoras-source-02",
+      "item_sha256": "43998c13ce46751e3318a19c0768d968fadb6de6e269bd815aaac1e5550f5beb",
+      "recorded_by": "RAVEN_DIRECT",
+      "recorded_at": "2026-12-17T03:40:48Z",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "source_blob": "1f09dc95f5992ccefe5dc9e561f37e6574c8decd",
+      "override_flag": false
+    }
+  ],
+  "revoked": []
+}

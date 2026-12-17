@@ -6,7 +6,8 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (21 approved deposits: 8 carried over from Jarvis-Private, 13 from December; 75 items)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Prosody": "Prosody/ (2 files, word for word)"
   },
   "sources": [
     {
@@ -52,6 +53,18 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, open the December PR\" (events E9-E21, lines A39-A54 and Lilith H02 in DECEMBER-LINES-PACKET.md; D1 \"include dad for atom\"; D2 \"kyu is Atom's stepmom lol you can include it\"; D3 included; D4 H02 restored)",
       "date": "2026-12-15"
+    },
+    "Prosody/atom-prosody-01.md": {
+      "sha256": "76a2abcd365c49e56cd1c77ebb8851881123e815841980883bc72b83172aab92",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Prosody/atom-prosody-02.md": {
+      "sha256": "4e089d9af68be2de1724fe65093144af771a8bf6a64c3a33838bfed6879bc1bc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
     }
   },
   "presentation": {
@@ -72,5 +85,47 @@
       "approved_by": "Raven",
       "date": "2026-12-17"
     }
-  }
+  },
+  "room_files": [
+    {
+      "file": "Prosody/atom-prosody-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATOM/VoiceOS/ATOM-PROSODY-EVOLUTION-LONGITUDINAL-2026-08-03.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "76a2abcd365c49e56cd1c77ebb8851881123e815841980883bc72b83172aab92",
+      "category": "Prosody",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Prosody/atom-prosody-02.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATOM/VoiceOS/ATOM-PRE-REPLY-CAPSULE.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "4e089d9af68be2de1724fe65093144af771a8bf6a64c3a33838bfed6879bc1bc",
+      "category": "Prosody",
+      "selection": "enrichment-20261217"
+    }
+  ],
+  "enrichment": [
+    {
+      "date": "2026-12-17",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "source_revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "accepted": [
+        {
+          "file": "Prosody/atom-prosody-01.md",
+          "source_path": "canon/Living_Codex/Ego/ATOM/VoiceOS/ATOM-PROSODY-EVOLUTION-LONGITUDINAL-2026-08-03.md",
+          "sha256": "76a2abcd365c49e56cd1c77ebb8851881123e815841980883bc72b83172aab92",
+          "category": "Prosody"
+        },
+        {
+          "file": "Prosody/atom-prosody-02.md",
+          "source_path": "canon/Living_Codex/Ego/ATOM/VoiceOS/ATOM-PRE-REPLY-CAPSULE.md",
+          "sha256": "4e089d9af68be2de1724fe65093144af771a8bf6a64c3a33838bfed6879bc1bc",
+          "category": "Prosody"
+        }
+      ],
+      "held_count": 3,
+      "private_json_deferred_count": 0
+    }
+  ]
 }

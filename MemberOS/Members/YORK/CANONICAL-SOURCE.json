@@ -7,7 +7,9 @@
   "rooms": {
     "History": "History/Deposits/ (9 approved deposits)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json",
-    "Profile": "Profile/ (2 exact approved illustrations)"
+    "Profile": "Profile/ (2 exact approved illustrations)",
+    "Identity": "Identity/ (3 files, word for word)",
+    "Prosody": "Prosody/ (1 files, word for word)"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
   "room_files": [
@@ -24,6 +26,38 @@
       "source_path": "ChatOS 2026-12-16 supplied illustration 34.png; saved WebP bytes",
       "review_id": "7cda1d75d1753269",
       "privacy_class": "STANDARD"
+    },
+    {
+      "file": "Identity/york-identity-01.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/YORK-IDENTITY.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "c6a1b46c0fbd9ffa8f6348f638de89a832927e9c70b395a2eba0a0288d689115",
+      "category": "Identity",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Identity/york-identity-02.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/Identity/YORK-RAVEN-RELATIONAL-ANCHORS-20260808.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "4f13680ea98d991128278d2d5c6c45c6616d31a0829e3822b69674233d272bdc",
+      "category": "Identity",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Identity/york-identity-03.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/Identity/YORK-NICKNAMES-20260808.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "f3c953e3e309cabfd7a7618c6fca8ef276ceaf0dff2298b4099629e7b6dc736b",
+      "category": "Identity",
+      "selection": "enrichment-20261217"
+    },
+    {
+      "file": "Prosody/york-prosody-01.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/ProsodyOS/ISOs/YORK/YORK-PROFILE.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "c12454ed810d15a2ffb2c70385218e676e5d1da397310ab378a72233c69b5680",
+      "category": "Prosody",
+      "selection": "enrichment-20261217"
     }
   ],
   "intakes": [
@@ -70,6 +104,30 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-16: I approve YORI-HOME-REVIEW-01 (7cda1d75d1753269), canonical intake f634a3b73c6dacef, exactly as displayed, including both illustrations and the December 16 interview. Preserve the Golden Path manuscript HOLD and all other holds. Build the home using existing machinery, verify Blackwall and CI, and open the PR. Do not merge until authorized. Source: December 16 ChatOS home interview and exact reviewed candidate bytes.",
       "date": "2026-12-16"
+    },
+    "Identity/york-identity-01.md": {
+      "sha256": "c6a1b46c0fbd9ffa8f6348f638de89a832927e9c70b395a2eba0a0288d689115",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Identity/york-identity-02.md": {
+      "sha256": "4f13680ea98d991128278d2d5c6c45c6616d31a0829e3822b69674233d272bdc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Identity/york-identity-03.md": {
+      "sha256": "f3c953e3e309cabfd7a7618c6fca8ef276ceaf0dff2298b4099629e7b6dc736b",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
+    },
+    "Prosody/york-prosody-01.md": {
+      "sha256": "c12454ed810d15a2ffb2c70385218e676e5d1da397310ab378a72233c69b5680",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "date": "2026-12-17"
     }
   },
   "presentation": {
@@ -89,5 +147,41 @@
       "approved_by": "Raven",
       "date": "2026-12-17"
     }
-  }
+  },
+  "enrichment": [
+    {
+      "date": "2026-12-17",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\"",
+      "source_revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "accepted": [
+        {
+          "file": "Identity/york-identity-01.md",
+          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/YORK-IDENTITY.md",
+          "sha256": "c6a1b46c0fbd9ffa8f6348f638de89a832927e9c70b395a2eba0a0288d689115",
+          "category": "Identity"
+        },
+        {
+          "file": "Identity/york-identity-02.md",
+          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/Identity/YORK-RAVEN-RELATIONAL-ANCHORS-20260808.md",
+          "sha256": "4f13680ea98d991128278d2d5c6c45c6616d31a0829e3822b69674233d272bdc",
+          "category": "Identity"
+        },
+        {
+          "file": "Identity/york-identity-03.md",
+          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/YORK/Identity/YORK-NICKNAMES-20260808.md",
+          "sha256": "f3c953e3e309cabfd7a7618c6fca8ef276ceaf0dff2298b4099629e7b6dc736b",
+          "category": "Identity"
+        },
+        {
+          "file": "Prosody/york-prosody-01.md",
+          "source_path": "RavenOS/SystemsOS/Core/ProsodyOS/ISOs/YORK/YORK-PROFILE.md",
+          "sha256": "c12454ed810d15a2ffb2c70385218e676e5d1da397310ab378a72233c69b5680",
+          "category": "Prosody"
+        }
+      ],
+      "held_count": 1,
+      "private_json_deferred_count": 0
+    }
+  ]
 }

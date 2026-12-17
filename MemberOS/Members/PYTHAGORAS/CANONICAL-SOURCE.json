@@ -1,0 +1,91 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "PYTHAGORAS",
+  "home": "MemberOS/Members/PYTHAGORAS/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Attractors": "Attractors/ (3 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Attractors/pythagoras-attractors-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/PYTHAGORAS/Memory/Attractors/ANTI-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "040996d8a192811627999a7067f354bd71d76d2b2e6829d23a38f63bda96fb52",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Attractors/pythagoras-attractors-02.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/PYTHAGORAS/Memory/Attractors/CORE-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "029a84489dcf8f1514e75713e9ad2919547d44783191fc93ca98d3803ec42352",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Attractors/pythagoras-attractors-03.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/PYTHAGORAS/Memory/Attractors/PATTERN-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "32d59c6adb5d30ac514934fe8e22c7878e8706cfc49e021f074b349baa1228a8",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "28d078794374841f",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "events": [
+        "20261207-pythagoras-source-01",
+        "20261208-pythagoras-source-02"
+      ],
+      "files": [
+        "Attractors/pythagoras-attractors-01.md",
+        "Attractors/pythagoras-attractors-02.md",
+        "Attractors/pythagoras-attractors-03.md"
+      ],
+      "archive_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "source_verification": "Original survey revision is unavailable; selected file SHA-256 and line blob were verified against the current archive."
+    }
+  ],
+  "approved_text": {
+    "Attractors/pythagoras-attractors-01.md": {
+      "sha256": "040996d8a192811627999a7067f354bd71d76d2b2e6829d23a38f63bda96fb52",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "date": "2026-12-17"
+    },
+    "Attractors/pythagoras-attractors-02.md": {
+      "sha256": "029a84489dcf8f1514e75713e9ad2919547d44783191fc93ca98d3803ec42352",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "date": "2026-12-17"
+    },
+    "Attractors/pythagoras-attractors-03.md": {
+      "sha256": "32d59c6adb5d30ac514934fe8e22c7878e8706cfc49e021f074b349baa1228a8",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "date": "2026-12-17"
+    },
+    "README.md": {
+      "sha256": "1a8eb633a1b218681e8830ab6f09ab900509d66da3cc0b5c0306e2aefc632f0f",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "a1925cd8f99ade2250ebd0f4e4d0b05faff501cc79c7fc072a75f94f25198c7f",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)",
+      "date": "2026-12-17"
+    }
+  }
+}

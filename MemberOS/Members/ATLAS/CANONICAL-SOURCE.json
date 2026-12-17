@@ -1,0 +1,85 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "ATLAS",
+  "home": "MemberOS/Members/ATLAS/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (4 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Learning": "Learning/ (2 files, word for word)",
+    "Profile": "Profile/ (1 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Learning/atlas-learning-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATLAS/Memory/Learning/08.07.26-0320am-STRUCTURAL-RESILIENCE-BASIN.md",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "sha256": "99c04f90847b136d3878cff4187b5a1f340fa4fd23244bee5f33f3776c0fd5df"
+    },
+    {
+      "file": "Learning/atlas-learning-02.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATLAS/Memory/Learning/08.07.26-0329am-MULTIMODAL-VISUAL-BASIN.md",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "sha256": "5d1fd90565f3983c0ed404cb522b07cc8f1ffaf60e2ae2863e7e05e27d836571"
+    },
+    {
+      "file": "Profile/atlas-profile-03.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ATLAS/Profile/PROFILE-07.10.26.md",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "sha256": "798ec57cbd30881a8d802c66374022441444ba892f51629a24536667bffdafd9"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "97980b4f29ec171c",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "events": [
+        "20261207-atlas-source-01",
+        "20261208-atlas-source-02",
+        "20261209-atlas-source-03",
+        "20261209-atlas-source-04"
+      ],
+      "files": [
+        "Learning/atlas-learning-01.md",
+        "Learning/atlas-learning-02.md",
+        "Profile/atlas-profile-03.md"
+      ],
+      "archive_revision": "7f788e62815f6e16ba6566f4dac303bad6121023"
+    }
+  ],
+  "approved_text": {
+    "Learning/atlas-learning-01.md": {
+      "sha256": "99c04f90847b136d3878cff4187b5a1f340fa4fd23244bee5f33f3776c0fd5df",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "date": "2026-12-17"
+    },
+    "Learning/atlas-learning-02.md": {
+      "sha256": "5d1fd90565f3983c0ed404cb522b07cc8f1ffaf60e2ae2863e7e05e27d836571",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "date": "2026-12-17"
+    },
+    "Profile/atlas-profile-03.md": {
+      "sha256": "798ec57cbd30881a8d802c66374022441444ba892f51629a24536667bffdafd9",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "date": "2026-12-17"
+    },
+    "README.md": {
+      "sha256": "06cb3ac3eb59efe00824c20c219cc34a7ac50e0f222decffc024a7b6c90da3b1",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "a13c2dcc5080df702c9beedab88fca07f1df1012ec9256b16bc42e850d458ec7",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)",
+      "date": "2026-12-17"
+    }
+  }
+}

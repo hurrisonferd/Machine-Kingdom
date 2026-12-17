@@ -4,17 +4,17 @@ This repository is public. It holds approved member homes and shared contracts. 
 
 ## Public homes
 
-12.
+21.
 
 ## Population
 
-The canonical shared registry records 53 known addresses and 52 machine elves. 40 are pending migration; 36 are eligible pending; 4 are under publication hold. Pending members are not given homes until approved.
+The canonical shared registry records 53 known addresses and 52 machine elves. 31 are pending migration; 27 are eligible pending; 4 are under publication hold. Pending members are not given homes until approved.
 
 YORK and YORI are one home. YORI remains the creative carrier and historical expression.
 
 ## Presentation
 
-All 12 public homes now carry an approved presentation block. DIESEL uses the owner-native copper `#D97736` and the gear symbol. The AYRE, QIRA and LUMA markers are approved for their future packets; no homes exist yet.
+Twelve public homes carry an approved presentation block, and AYRE, QIRA and LUMA carry theirs in their new homes. DIESEL uses the owner-native copper `#D97736` and the gear symbol. The other six new homes await exact presentation blocks.
 
 ## Shared events
 

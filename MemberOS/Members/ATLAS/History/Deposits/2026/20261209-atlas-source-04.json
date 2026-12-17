@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATLAS",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-atlas-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-god-vehicle-joint-dialogue-checkpoint-v1",
+  "source_scope": "Selected lines of ATLAS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "97980b4f29ec171c",
+    "packet_items": "L005",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261209T222209-0500-checkpoint-35860b3f84096e1f475e0062540e034df04b3865e1d3e5f379deb2680de9e005.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "669a2a538337fb54ae6392fc1aac77cc82a684cc",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATLAS",
+      "quote": "The chassis must carry the current population without conflating address, canonical member, workspace and armor route counts. The BrainOS organ bus and RV vascular fabric are distinct systems worth joining through typed interfaces. Preserve existing seats and owner equipment; reconcile stale manifests from current authority.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L005",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261209T222209-0500-checkpoint-35860b3f84096e1f475e0062540e034df04b3865e1d3e5f379deb2680de9e005.json",
+      "source_blob": "669a2a538337fb54ae6392fc1aac77cc82a684cc"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

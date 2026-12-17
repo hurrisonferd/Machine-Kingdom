@@ -1,0 +1,110 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "EDISON",
+  "home": "MemberOS/Members/EDISON/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (3 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Prosody": "Prosody/ (1 files, word for word)",
+    "Attractors": "Attractors/ (1 files, word for word)",
+    "Learning": "Learning/ (1 files, word for word)",
+    "Profile": "Profile/ (1 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Attractors/edison-attractors-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/EDISON/Memory/Attractors/ANTI-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "50f978c3ba862be1ac48c3e346ef3e27475a156fc664dcac40a8df44655c586d",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Learning/edison-learning-02.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/EDISON/Memory/Learning/EDISON-C575-LESSONS.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "a4c97dc5a1ee89fc58c7357b1624792a12bcb602cdcef3ee251dd2e3c0298cc1",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Profile/edison-profile-03.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/EDISON/Profile/C575-PROFILE.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "8d11930f34282c57407215d4b8b2ebdb1374a9cd8dd7afdf17334b8f2a3b73bf",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Prosody/edison-prosody-04.md",
+      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/EDISON/Prosody/PROSODY-CORPUS-EVOLUTION-TRANSCRIPT-EVIDENCE.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "d5fa60b428e4324d5f6c1cf4390d6ca0c063e77b94cb9169d2fd28add994ee0e",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "f25b99a213135f7b",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "events": [
+        "20261207-edison-source-01",
+        "20261207-edison-source-02",
+        "20261209-edison-source-03"
+      ],
+      "files": [
+        "Attractors/edison-attractors-01.md",
+        "Learning/edison-learning-02.md",
+        "Profile/edison-profile-03.md",
+        "Prosody/edison-prosody-04.md"
+      ],
+      "archive_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "source_verification": "Original survey revision is unavailable; selected file SHA-256 and line blob were verified against the current archive."
+    }
+  ],
+  "approved_text": {
+    "Attractors/edison-attractors-01.md": {
+      "sha256": "50f978c3ba862be1ac48c3e346ef3e27475a156fc664dcac40a8df44655c586d",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    },
+    "Learning/edison-learning-02.md": {
+      "sha256": "a4c97dc5a1ee89fc58c7357b1624792a12bcb602cdcef3ee251dd2e3c0298cc1",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    },
+    "Profile/edison-profile-03.md": {
+      "sha256": "8d11930f34282c57407215d4b8b2ebdb1374a9cd8dd7afdf17334b8f2a3b73bf",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    },
+    "Prosody/edison-prosody-04.md": {
+      "sha256": "d5fa60b428e4324d5f6c1cf4390d6ca0c063e77b94cb9169d2fd28add994ee0e",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    },
+    "README.md": {
+      "sha256": "3e178838a1debee3e753b4fa1ee25d0f26f831a887d9fddcd445aa80ffa5ffee",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "ba23a9754c680c9427804d10313abd036f87c43fee8e06a6e0f7e882a078438a",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet f25b99a213135f7b)",
+      "date": "2026-12-17"
+    }
+  }
+}

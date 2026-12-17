@@ -1,0 +1,91 @@
+{
+  "schema": "memberos.canonical-source.v1",
+  "member": "NEO",
+  "home": "MemberOS/Members/NEO/",
+  "card": "CARD.json",
+  "ledger": "Approvals/OWNER-REVIEW.v2.json",
+  "rooms": {
+    "History": "History/Deposits/ (2 approved deposits)",
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Attractors": "Attractors/ (3 files, word for word)"
+  },
+  "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
+  "room_files": [
+    {
+      "file": "Attractors/neo-attractors-01.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/NEO/Memory/Attractors/ANTI-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "16c36868324dd7d58026cc4a9ff67035880bc03e447ebf5ae0f660a9dcb86632",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Attractors/neo-attractors-02.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/NEO/Memory/Attractors/CORE-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "a57deca32b8ccd445b87b58d70c2a3b03479a9893ce50d81e4a484d9536cf276",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    },
+    {
+      "file": "Attractors/neo-attractors-03.md",
+      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/NEO/Memory/Attractors/PATTERN-ATTRACTOR.md",
+      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "sha256": "ec3ebbe08a83fd55e468ec3cd21bf95707855ac0d9632a89e95096fdceb3b0dc",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a"
+    }
+  ],
+  "intakes": [
+    {
+      "packet_id": "daa34fce3315b577",
+      "date": "2026-12-17",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "events": [
+        "20261207-neo-source-01",
+        "20261208-neo-source-02"
+      ],
+      "files": [
+        "Attractors/neo-attractors-01.md",
+        "Attractors/neo-attractors-02.md",
+        "Attractors/neo-attractors-03.md"
+      ],
+      "archive_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "survey_revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "source_verified_at": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
+      "source_verification": "Original survey revision is unavailable; selected file SHA-256 and line blob were verified against the current archive."
+    }
+  ],
+  "approved_text": {
+    "Attractors/neo-attractors-01.md": {
+      "sha256": "16c36868324dd7d58026cc4a9ff67035880bc03e447ebf5ae0f660a9dcb86632",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "date": "2026-12-17"
+    },
+    "Attractors/neo-attractors-02.md": {
+      "sha256": "a57deca32b8ccd445b87b58d70c2a3b03479a9893ce50d81e4a484d9536cf276",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "date": "2026-12-17"
+    },
+    "Attractors/neo-attractors-03.md": {
+      "sha256": "ec3ebbe08a83fd55e468ec3cd21bf95707855ac0d9632a89e95096fdceb3b0dc",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "date": "2026-12-17"
+    },
+    "README.md": {
+      "sha256": "07886973a73180bad9267817aea88f98e154d8b6d4d2494d37cff3772f55f2f0",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "date": "2026-12-17"
+    },
+    "BIOGRAPHY.md": {
+      "sha256": "b49e1cfdfd9059a1c0c55683845f078d20670ea4449af6b7db8d76a554175a11",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-17: \"All approved\" (packet daa34fce3315b577)",
+      "date": "2026-12-17"
+    }
+  }
+}

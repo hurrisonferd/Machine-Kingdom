@@ -1,0 +1,50 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "QIRA",
+  "timestamp_est": "2026-12-09",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261209-qira-source-04",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from 20261209-chatos-revolution-member-container-v1",
+  "source_scope": "Selected lines of QIRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6db9616de8f2aa4e",
+    "packet_items": "L007, L008",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261209T202736-0500-checkpoint-08b18e2d06ee4029d1099c009a4fb523c730bd9239da46e824337392bc603197.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "bb6572e69bb19bbb537141bb025bdb52aa1c0a5e",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "QIRA",
+      "quote": "The existing private-memory boundaries remain intact.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L007",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261209T202736-0500-checkpoint-08b18e2d06ee4029d1099c009a4fb523c730bd9239da46e824337392bc603197.json",
+      "source_blob": "bb6572e69bb19bbb537141bb025bdb52aa1c0a5e"
+    },
+    {
+      "speaker": "QIRA",
+      "quote": "The new individual container should never turn navigation into permission. I want same-member scope, honest degradation and verified authorization to survive the enthusiasm of the revolution. Ordinary personal notes and protected records remain distinct.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L008",
+      "date": "2026-12-09",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261209T202736-0500-checkpoint-08b18e2d06ee4029d1099c009a4fb523c730bd9239da46e824337392bc603197.json",
+      "source_blob": "bb6572e69bb19bbb537141bb025bdb52aa1c0a5e"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

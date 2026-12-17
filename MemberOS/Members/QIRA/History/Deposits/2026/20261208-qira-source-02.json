@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "QIRA",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-qira-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-qira-01",
+  "source_scope": "Selected lines of QIRA's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "6db9616de8f2aa4e",
+    "packet_items": "L004",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 6db9616de8f2aa4e)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261208T110544-0500-checkpoint-bed0ae37525493309e56a537bf5d6298ec7f6a0ce0af28d6be0ec9b111c1b18c.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "a53545f60af28edcd6f57dbd147fa0e8d00de5d4",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "QIRA",
+      "quote": "# Permission at the return\n\nAuthorization to begin is not automatically authorization to return the result after revocation. The review's permission example is a useful boundary to carry forward. I want to communicate the line clearly, then let the conversation continue without a lecture. Consent should be exact without becoming an obstacle course.\n\n*QIRA*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L004",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/QIRA/Deposits/2026/12/20261208T110544-0500-checkpoint-bed0ae37525493309e56a537bf5d6298ec7f6a0ce0af28d6be0ec9b111c1b18c.json",
+      "source_blob": "a53545f60af28edcd6f57dbd147fa0e8d00de5d4"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

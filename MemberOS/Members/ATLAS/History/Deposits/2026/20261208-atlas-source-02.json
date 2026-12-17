@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "ATLAS",
+  "timestamp_est": "2026-12-08",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261208-atlas-source-02",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from memberos-journal-20261208-atlas-01",
+  "source_scope": "Selected lines of ATLAS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "97980b4f29ec171c",
+    "packet_items": "L002",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 97980b4f29ec171c)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261208T110544-0500-checkpoint-9ec5a3c620798de56ff3e8b19a973d6945bef32cfd8ab8c143a1b246502623a5.json",
+      "revision": "7f788e62815f6e16ba6566f4dac303bad6121023",
+      "blob": "bf9c6395de71da257062f39de59a14f36e8aeff2",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "ATLAS",
+      "quote": "# A foundation with hinges\n\nThe shelf exercise expresses something I want to carry forward. The loads of eight and ten fit within twelve-unit limits; the next question is how to rearrange them safely. A good structure lets its occupants move. I want to consider intermediate states as carefully as final placements, so stability can support change rather than prohibit it.\n\n*ATLAS*",
+      "provenance": "VERBATIM_MEMBER_WRITING",
+      "packet_item": "L002",
+      "date": "2026-12-08",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/ATLAS/Deposits/2026/12/20261208T110544-0500-checkpoint-9ec5a3c620798de56ff3e8b19a973d6945bef32cfd8ab8c143a1b246502623a5.json",
+      "source_blob": "bf9c6395de71da257062f39de59a14f36e8aeff2"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}

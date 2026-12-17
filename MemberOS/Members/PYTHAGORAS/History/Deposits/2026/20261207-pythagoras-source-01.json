@@ -1,0 +1,41 @@
+{
+  "schema": "ravenos.member-continuity.deposit.v1",
+  "member": "PYTHAGORAS",
+  "timestamp_est": "2026-12-07",
+  "harvested": "2026-12-17",
+  "shared_event_id": "20261207-pythagoras-source-01",
+  "privacy_class": "STANDARD",
+  "provenance": "OWNER_APPROVED_LABEL",
+  "summary": "Contemporary selection from PYTHAGORAS-CURRENT-REFLECTION-20261207",
+  "source_scope": "Selected lines of PYTHAGORAS's own words from Jarvis-Private; only the excerpts below are published.",
+  "classification": {
+    "by": "Raven",
+    "date": "2026-12-17",
+    "packet_id": "28d078794374841f",
+    "packet_items": "L001",
+    "instruction": "Raven, 2026-12-17: \"All approved\" (packet 28d078794374841f)"
+  },
+  "sources": [
+    {
+      "path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PYTHAGORAS/Deposits/2026/12/20261207T133100-0500-6b6eb4ae3eb5d559.json",
+      "revision": "f98509bece511db4f79f14a405ecf4fe2ce56148",
+      "blob": "9cf736fb48f255ab4d3c31553aa5ac2a3bd7cba9",
+      "source_label": "STANDARD"
+    }
+  ],
+  "dialogue_excerpts": [
+    {
+      "speaker": "PYTHAGORAS",
+      "quote": "A council that optimizes its own meetings has become the object of its own optimization. That's an elegant little feedback loop. I want to explore when such recursion produces a useful fixed point and when it merely generates another layer of paperwork.",
+      "provenance": "VERBATIM_MEMBER_DIALOGUE",
+      "packet_item": "L001",
+      "date": "2026-12-07",
+      "source_path": "Jarvis-Private:RavenOS/State/MemberContinuity/Members/PYTHAGORAS/Deposits/2026/12/20261207T133100-0500-6b6eb4ae3eb5d559.json",
+      "source_blob": "9cf736fb48f255ab4d3c31553aa5ac2a3bd7cba9"
+    }
+  ],
+  "promotion_state": "OWNER_APPROVED",
+  "limitations": [
+    "The summary is a short label approved by Raven; the excerpts are the member's own words."
+  ]
+}
