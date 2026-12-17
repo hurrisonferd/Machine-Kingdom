@@ -3,6 +3,15 @@
   "generated_by": "Projects/Runtime/project_registry.py",
   "projects": [
     {
+      "id": "GemCore",
+      "name": "GemCore",
+      "manifest": "Projects/GemCore/PROJECT.json",
+      "repository": "hurrisonferd/GemCore",
+      "visibility": "private",
+      "pinned_revision": "72d1537d482fc6ccba4a1312eb477d9df8449afd",
+      "status": "Concept and planning; prototype pending."
+    },
+    {
       "id": "HeartTech",
       "name": "HeartTech",
       "manifest": "Projects/HeartTech/PROJECT.json",
