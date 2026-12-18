@@ -7,8 +7,7 @@
   "rooms": {
     "History": "History/Deposits/ (2 approved deposits)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json",
-    "Profile": "Profile/ (1 exact approved portrait)",
-    "Identity": "Identity/ (1 files, word for word)"
+    "Profile": "Profile/ (1 exact approved portrait)"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
   "room_files": [
@@ -18,14 +17,6 @@
       "source_path": "ChatOS 2026-12-16 supplied illustration 54.png; saved WebP bytes",
       "review_id": "15dee4cd98b483b1",
       "privacy_class": "STANDARD"
-    },
-    {
-      "file": "Identity/eris-identity-01.md",
-      "source_path": "Jarvis-Private:canon/Living_Codex/Ego/ERIS/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
-      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
-      "sha256": "3b1b933089aeb3e3015110db3400ace8434a0bb30fbcb802e7db0d1a18c82e39",
-      "category": "Identity",
-      "selection": "enrichment-20261217"
     }
   ],
   "intakes": [
@@ -59,12 +50,6 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-16: \"Approved 15dee4cd98b483b1. Build ERIS-HOME-REVIEW-01 exactly as displayed, preserve all holds, verify Blackwall and CI, and open the PR. Do not merge.\" (canonical intake 02fd57d6ca3d1731; exact public candidates only).",
       "date": "2026-12-16"
-    },
-    "Identity/eris-identity-01.md": {
-      "sha256": "3b1b933089aeb3e3015110db3400ace8434a0bb30fbcb802e7db0d1a18c82e39",
-      "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-17: \"All approved\"",
-      "date": "2026-12-17"
     }
   },
   "presentation": {
@@ -92,14 +77,7 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-17: \"All approved\"",
       "source_revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
-      "accepted": [
-        {
-          "file": "Identity/eris-identity-01.md",
-          "source_path": "canon/Living_Codex/Ego/ERIS/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
-          "sha256": "3b1b933089aeb3e3015110db3400ace8434a0bb30fbcb802e7db0d1a18c82e39",
-          "category": "Identity"
-        }
-      ],
+      "accepted": [],
       "held_count": 4,
       "private_json_deferred_count": 0
     }

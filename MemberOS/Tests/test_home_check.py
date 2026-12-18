@@ -86,6 +86,19 @@ class HomeCheck(unittest.TestCase):
             self.declare(room)
         return hc.record_text_approval(self.home, name, "Raven", "test approval", "2026-12-15")
 
+    def test_foreign_identity_template_fails_even_with_approval(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "Identity").mkdir()
+        name = "Identity/core.md"
+        (self.home / name).write_text("# KYU\nEverything that makes EDISON = EDISON.\n")
+        self.approve_text(name)
+        self.assertIn("FOREIGN_IDENTITY_TEMPLATE", [f["rule"] for f in hc.check(self.root)])
+
+    def test_identity_template_owner_and_ordinary_mentions(self):
+        self.assertFalse(hc.foreign_identity_template("KYU", "Everything that makes KYU = KYU."))
+        self.assertFalse(hc.foreign_identity_template("KYU", "I work with EDISON."))
+        self.assertTrue(hc.foreign_identity_template("KYU", "Everything that makes EDISON = EDISON."))
+
     def test_carrier_text_in_front_door_fails(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "README.md").write_text("# KYU\n\nHi! As an AI, I don't have feelings.\nBunny out. 🐇\n")

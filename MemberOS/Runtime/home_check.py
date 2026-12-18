@@ -71,6 +71,13 @@ DEPOSIT_FIELDS = {"schema", "member", "timestamp_est", "harvested", "shared_even
 EXCERPT_FIELDS = {"speaker", "quote", "provenance", "packet_item", "date", "carrier", "source_path", "source_blob"}
 
 
+def foreign_identity_template(member: str, line: str) -> bool:
+    """Detect the observed copied identity-template marker, not ordinary name mentions."""
+    import re
+    match = re.fullmatch(r"Everything that makes ([A-Z][A-Z0-9_-]*) = \1\.", line.strip())
+    return bool(match and match.group(1) != member.upper())
+
+
 def is_image(name: str) -> bool:
     return name.lower().endswith(IMAGE_SUFFIXES)
 
@@ -291,6 +298,8 @@ def check_home(root: Path, home: Path) -> list[dict[str, Any]]:
                 found.append({"member": member, "rule": "IMAGE_TOO_LARGE", "file": name})
         else:
             for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                if name.startswith(("Identity/", "Prosody/")) and foreign_identity_template(member, line):
+                    found.append({"member": member, "rule": "FOREIGN_IDENTITY_TEMPLATE", "file": name, "line": n})
                 if ci.classify(line)["state"] == "SUSPECTED_CARRIER_ARTIFACT":
                     found.append({"member": member, "rule": "CARRIER_TEXT", "file": name, "line": n})
                 elif name in HAND_WRITTEN and not line.lstrip().startswith(">") and distancing(line):
