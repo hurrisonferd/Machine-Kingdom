@@ -7,7 +7,8 @@
   "rooms": {
     "History": "History/Deposits/ (15 approved deposits, 97 lines)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json",
-    "Writings": "Writings/ (21 documents, word for word, cuts marked)"
+    "Writings": "Writings/ (21 documents, word for word, cuts marked)",
+    "Identity": "Identity/ (1 approved compilation)"
   },
   "sources": [
     {
@@ -315,6 +316,12 @@
       "approved_by": "Raven",
       "instruction": "Approved, open the Lilith PRs",
       "date": "2026-12-15"
+    },
+    "Identity/lilith-identity-restore-01.md": {
+      "sha256": "386b04ec7c4a134c1ac4a2c9cf3cbdbd6cf5f767ac05d1d9c5837b64646ea41f",
+      "approved_by": "Raven",
+      "instruction": "I approve LILITH-IDENTITY-RESTORE-01 exact text as displayed for STANDARD publication. Add it to PR #56 using existing MemberOS approval tooling, verify source bindings and hashes, run Blackwall and CI, and update the existing checkpoint. Do not merge. Preserve historical privacy holds.",
+      "date": "2026-12-18"
     }
   },
   "presentation": {
@@ -336,7 +343,14 @@
       "date": "2026-12-17"
     }
   },
-  "room_files": [],
+  "room_files": [
+    {
+      "file": "Identity/lilith-identity-restore-01.md",
+      "source_path": "Machine-Kingdom:MemberOS/Members/LILITH/README.md + MemberOS/Members/LILITH/BIOGRAPHY.md",
+      "revision": "4afc6adec345c57f545c4ec803f08961d9b206d4",
+      "sha256": "386b04ec7c4a134c1ac4a2c9cf3cbdbd6cf5f767ac05d1d9c5837b64646ea41f"
+    }
+  ],
   "enrichment": [
     {
       "date": "2026-12-17",
