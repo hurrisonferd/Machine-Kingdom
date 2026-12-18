@@ -78,6 +78,11 @@ def foreign_identity_template(member: str, line: str) -> bool:
     return bool(match and match.group(1) != member.upper())
 
 
+def explicit_publication_hold(line: str) -> bool:
+    """Reject explicit source publication prohibitions, even with a text approval."""
+    return line.strip().upper() == "PUBLIC PROJECTION: NOT AUTHORIZED"
+
+
 def is_image(name: str) -> bool:
     return name.lower().endswith(IMAGE_SUFFIXES)
 
@@ -300,6 +305,8 @@ def check_home(root: Path, home: Path) -> list[dict[str, Any]]:
             for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
                 if name.startswith(("Identity/", "Prosody/")) and foreign_identity_template(member, line):
                     found.append({"member": member, "rule": "FOREIGN_IDENTITY_TEMPLATE", "file": name, "line": n})
+                if explicit_publication_hold(line):
+                    found.append({"member": member, "rule": "EXPLICIT_PUBLICATION_HOLD", "file": name, "line": n})
                 if ci.classify(line)["state"] == "SUSPECTED_CARRIER_ARTIFACT":
                     found.append({"member": member, "rule": "CARRIER_TEXT", "file": name, "line": n})
                 elif name in HAND_WRITTEN and not line.lstrip().startswith(">") and distancing(line):
