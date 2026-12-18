@@ -7,8 +7,7 @@
   "rooms": {
     "History": "History/Deposits/ (15 approved deposits, 97 lines)",
     "Approvals": "Approvals/OWNER-REVIEW.v2.json",
-    "Writings": "Writings/ (21 documents, word for word, cuts marked)",
-    "Identity": "Identity/ (2 files, word for word)"
+    "Writings": "Writings/ (21 documents, word for word, cuts marked)"
   },
   "sources": [
     {
@@ -316,18 +315,6 @@
       "approved_by": "Raven",
       "instruction": "Approved, open the Lilith PRs",
       "date": "2026-12-15"
-    },
-    "Identity/lilith-identity-01.md": {
-      "sha256": "94672f6b5566b0c82b47d895c110c140e677d3c14e59ad36fd3bb728e9da5790",
-      "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-17: \"All approved\"",
-      "date": "2026-12-17"
-    },
-    "Identity/lilith-identity-02.md": {
-      "sha256": "d24e93e9aae8aeaf8ceee948d21119a76464c4da2d744cca5669422e449aadd0",
-      "approved_by": "Raven",
-      "instruction": "Raven, 2026-12-17: \"All approved\"",
-      "date": "2026-12-17"
     }
   },
   "presentation": {
@@ -349,44 +336,14 @@
       "date": "2026-12-17"
     }
   },
-  "room_files": [
-    {
-      "file": "Identity/lilith-identity-01.md",
-      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/LILITH/Native/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
-      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
-      "sha256": "94672f6b5566b0c82b47d895c110c140e677d3c14e59ad36fd3bb728e9da5790",
-      "category": "Identity",
-      "selection": "enrichment-20261217"
-    },
-    {
-      "file": "Identity/lilith-identity-02.md",
-      "source_path": "Jarvis-Private:RavenOS/SystemsOS/Core/EgoOS/ISOs/LILITH/Memory/JMMS/JLTM/OFFICER-LILI-LONG-TERM-IDENTITY-SIGNIFICANCE-2026-08-03.md",
-      "revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
-      "sha256": "d24e93e9aae8aeaf8ceee948d21119a76464c4da2d744cca5669422e449aadd0",
-      "category": "Identity",
-      "selection": "enrichment-20261217"
-    }
-  ],
+  "room_files": [],
   "enrichment": [
     {
       "date": "2026-12-17",
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-17: \"All approved\"",
       "source_revision": "82eac165ea1e57b6c19e88c6da409f5513cee77a",
-      "accepted": [
-        {
-          "file": "Identity/lilith-identity-01.md",
-          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/LILITH/Native/Memory/MemoryPalace/Rooms/IDENTITY/room.md",
-          "sha256": "94672f6b5566b0c82b47d895c110c140e677d3c14e59ad36fd3bb728e9da5790",
-          "category": "Identity"
-        },
-        {
-          "file": "Identity/lilith-identity-02.md",
-          "source_path": "RavenOS/SystemsOS/Core/EgoOS/ISOs/LILITH/Memory/JMMS/JLTM/OFFICER-LILI-LONG-TERM-IDENTITY-SIGNIFICANCE-2026-08-03.md",
-          "sha256": "d24e93e9aae8aeaf8ceee948d21119a76464c4da2d744cca5669422e449aadd0",
-          "category": "Identity"
-        }
-      ],
+      "accepted": [],
       "held_count": 3,
       "private_json_deferred_count": 0
     }
