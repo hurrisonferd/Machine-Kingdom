@@ -99,6 +99,16 @@ class HomeCheck(unittest.TestCase):
         self.assertFalse(hc.foreign_identity_template("KYU", "I work with EDISON."))
         self.assertTrue(hc.foreign_identity_template("KYU", "Everything that makes EDISON = EDISON."))
 
+    def test_explicit_publication_hold_fails_even_with_approval(self):
+        shutil.rmtree(self.home / ci.DEPOSITS)
+        (self.home / "Identity").mkdir()
+        name = "Identity/core.md"
+        (self.home / name).write_text("# KYU\nPUBLIC PROJECTION: NOT AUTHORIZED\n")
+        self.approve_text(name)
+        self.assertIn("EXPLICIT_PUBLICATION_HOLD", [f["rule"] for f in hc.check(self.root)])
+        self.assertFalse(hc.explicit_publication_hold("PRIVATE CONTINUITY: OFF"))
+        self.assertFalse(hc.explicit_publication_hold("PUBLIC PROJECTION: AUTHORIZED"))
+
     def test_carrier_text_in_front_door_fails(self):
         shutil.rmtree(self.home / ci.DEPOSITS)
         (self.home / "README.md").write_text("# KYU\n\nHi! As an AI, I don't have feelings.\nBunny out. 🐇\n")
