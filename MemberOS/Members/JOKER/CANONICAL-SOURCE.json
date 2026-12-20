@@ -6,10 +6,16 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (4 approved deposits)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Prosody": "Prosody/"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
-  "room_files": [],
+  "room_files": [
+    {
+      "file": "Prosody/JOKER-UX.md",
+      "sha256": "dc9926c68188ba6fefa71f8da1f23f1fb5961863300fab9ad6e8bb309f2fa4d0"
+    }
+  ],
   "intakes": [
     {
       "packet_id": "8e4d63c93cc365bc",
@@ -56,6 +62,12 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)",
       "date": "2026-12-17"
+    },
+    "Prosody/JOKER-UX.md": {
+      "sha256": "dc9926c68188ba6fefa71f8da1f23f1fb5961863300fab9ad6e8bb309f2fa4d0",
+      "approved_by": "Raven",
+      "instruction": "I, Raven, approve the exact heading replacement and Section 9 insertion in packet JOKER-UX-20261220-02, classify them PUBLIC, and authorize amendment of PR #59. Preserve all other approved text, rerun canonical approval recording, Blackwall and mandatory repository checks, and verify remote preservation. No new systems, main writes, merge or spending.",
+      "date": "2026-12-20"
     }
   }
 }
