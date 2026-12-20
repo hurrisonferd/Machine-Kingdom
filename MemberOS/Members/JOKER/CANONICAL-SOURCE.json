@@ -6,10 +6,16 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (4 approved deposits)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Prosody": "Prosody/"
   },
   "license": "CC-BY-NC-4.0 (MemberOS/CONTENT-LICENSE.md)",
-  "room_files": [],
+  "room_files": [
+    {
+      "file": "Prosody/JOKER-UX.md",
+      "sha256": "d06bc889a51a302d970333d36abe7bdae162f4476ecd75218cf5070763d4a29b"
+    }
+  ],
   "intakes": [
     {
       "packet_id": "8e4d63c93cc365bc",
@@ -56,6 +62,12 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-17: \"Approved\" (packet 8e4d63c93cc365bc)",
       "date": "2026-12-17"
+    },
+    "Prosody/JOKER-UX.md": {
+      "sha256": "d06bc889a51a302d970333d36abe7bdae162f4476ecd75218cf5070763d4a29b",
+      "approved_by": "Raven",
+      "instruction": "I, Raven, approve the exact text of packet JOKER-UX-20261220-01 as displayed, classify it PUBLIC, and authorize its publication through a reviewed Machine-Kingdom pull request. Execute canonical approval recording, Blackwall, repository checks, branch commit and PR verification. No main writes, merge or spending.",
+      "date": "2026-12-20"
     }
   }
 }
