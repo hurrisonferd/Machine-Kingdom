@@ -13,7 +13,7 @@
   "room_files": [
     {
       "file": "Prosody/JOKER-UX.md",
-      "sha256": "d06bc889a51a302d970333d36abe7bdae162f4476ecd75218cf5070763d4a29b"
+      "sha256": "dc9926c68188ba6fefa71f8da1f23f1fb5961863300fab9ad6e8bb309f2fa4d0"
     }
   ],
   "intakes": [
@@ -64,9 +64,9 @@
       "date": "2026-12-17"
     },
     "Prosody/JOKER-UX.md": {
-      "sha256": "d06bc889a51a302d970333d36abe7bdae162f4476ecd75218cf5070763d4a29b",
+      "sha256": "dc9926c68188ba6fefa71f8da1f23f1fb5961863300fab9ad6e8bb309f2fa4d0",
       "approved_by": "Raven",
-      "instruction": "I, Raven, approve the exact text of packet JOKER-UX-20261220-01 as displayed, classify it PUBLIC, and authorize its publication through a reviewed Machine-Kingdom pull request. Execute canonical approval recording, Blackwall, repository checks, branch commit and PR verification. No main writes, merge or spending.",
+      "instruction": "I, Raven, approve the exact heading replacement and Section 9 insertion in packet JOKER-UX-20261220-02, classify them PUBLIC, and authorize amendment of PR #59. Preserve all other approved text, rerun canonical approval recording, Blackwall and mandatory repository checks, and verify remote preservation. No new systems, main writes, merge or spending.",
       "date": "2026-12-20"
     }
   }

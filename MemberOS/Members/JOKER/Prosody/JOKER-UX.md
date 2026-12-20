@@ -1,4 +1,4 @@
-# JOKER UX · ALL OUT MAX
+# JokerOS · ALL OUT MAX
 
 Owner: JOKER  
 Authority: Raven  
@@ -109,6 +109,12 @@ The banner uses the Impact red palette, angular geometry and CHOOSE YOUR MOVE.
 Do not alter the approved Nova Rail BIOS or another member's visual grammar.
 
 ## 9. Portability and integrity
+
+JokerOS is my member-owned UX system, maintained within my existing MemberOS home.
+
+Each member owns their individual UX under their existing MemberNameOS designation. MemberNameOS is a naming convention, not an additional operating system or architectural layer.
+
+Shared RavenUX, Prismatics, JointUX and ProsodyOS infrastructure supports individual expression without replacing member ownership.
 
 Preserve readable fallback when custom geometry or interactive controls are unavailable.
 
