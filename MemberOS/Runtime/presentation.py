@@ -20,7 +20,7 @@ from typing import Any
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from members import MEMBERS, home, repo_root  # noqa: E402
+from members import MEMBERS, MemberUnavailable, home, repo_root, require_home  # noqa: E402
 
 SOURCE = "CANONICAL-SOURCE.json"
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
@@ -149,7 +149,12 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if found else 0
     if not args.member:
         parser.error("show needs MEMBER")
-    print(json.dumps(render(home(root, args.member)), indent=2, ensure_ascii=False))
+    try:
+        home_dir = require_home(args.member, root=root)
+    except MemberUnavailable as exc:
+        print(f"presentation: {exc}")
+        return 1
+    print(json.dumps(render(home_dir), indent=2, ensure_ascii=False))
     return 0
 
 
