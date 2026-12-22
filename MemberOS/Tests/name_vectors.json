@@ -1,0 +1,83 @@
+{
+  "schema": "memberos.name-vectors.v1",
+  "use": "Every consumer that resolves names must agree with these. Home names themselves come from MemberOS/Members.",
+  "available": [
+    {
+      "input": "LILI",
+      "member": "LILITH"
+    },
+    {
+      "input": "lili",
+      "member": "LILITH"
+    },
+    {
+      "input": "YORI",
+      "member": "YORK"
+    },
+    {
+      "input": "JORMUNGANDR",
+      "member": "JORM"
+    },
+    {
+      "input": "J\u00d6RMUNGANDR",
+      "member": "JORM"
+    },
+    {
+      "input": "JO\u0308RMUNGANDR",
+      "member": "JORM"
+    },
+    {
+      "input": "j\u00f6rmungandr",
+      "member": "JORM"
+    },
+    {
+      "input": "jo\u0308rmungandr",
+      "member": "JORM"
+    },
+    {
+      "input": "ASTR\u00cdDHE",
+      "member": "ASTRIDHE"
+    },
+    {
+      "input": "ASTRI\u0301DHE",
+      "member": "ASTRIDHE"
+    },
+    {
+      "input": "astri\u0301dhe",
+      "member": "ASTRIDHE"
+    },
+    {
+      "input": "MELINO\u00cb",
+      "member": "MELINOE"
+    },
+    {
+      "input": "MELINOE\u0308",
+      "member": "MELINOE"
+    },
+    {
+      "input": "kyu",
+      "member": "KYU"
+    },
+    {
+      "input": "Kyu ",
+      "member": "KYU"
+    },
+    {
+      "input": "\tKYU\n",
+      "member": "KYU"
+    }
+  ],
+  "unknown": [
+    "NOBODY",
+    "VANILLA"
+  ],
+  "invalid": [
+    "",
+    " ",
+    "../KYU",
+    "KYU/..",
+    "KY U",
+    "\u041aYU",
+    "K\u0301YU"
+  ]
+}

@@ -5,6 +5,8 @@ deposits are never opened here. A row is delivered only when
   * its stored hash still matches its text (detects edits after approval),
   * it carries a 40-hex source blob, and
   * the ledger approves that exact (item_sha256, source_blob) pair and has not revoked it.
+Availability is decided by `members.resolve` before any profile reads a home. Symbol and colour come
+from the home's approved presentation block (`presentation.py`).
 
 Someone who can rewrite card, ledger and history together is outside this check: git
 history and review of the ledger change are the protection there.
@@ -23,7 +25,8 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from members import canonical_member, home, repo_root, resolve  # noqa: E402
+import presentation  # noqa: E402
+from members import home, repo_root, resolve  # noqa: E402
 
 SECTION_SCHEMA = "memberos.carrier-isolation.v2"
 LEDGER_SCHEMA = "memberos.owner-review.v2"
@@ -70,7 +73,10 @@ def _section_rows(member: str, card: Any) -> dict[str, Any]:
 
 
 def characterization(root: Path, member: str) -> dict[str, Any]:
-    member = canonical_member(member)
+    found = resolve(member, root=root)
+    member = found["member"]
+    if found["state"] in ("HOLD", "PENDING_MIGRATION"):
+        return {"status": found["state"]}
     card, _ = _read_json(home(root, member) / "CARD.json")
     out = _section_rows(member, card)
     if out["status"] != "OWNER_APPROVED_HISTORY":
@@ -107,28 +113,6 @@ HOT_DIALOGUE = 12
 WARM_DIALOGUE = 24
 
 
-def _owner_value(home_path: Path, label: str) -> str | None:
-    path = home_path / "Identity" / "identity.md"
-    if not path.is_file():
-        return None
-    prefix = f"- {label.lower()}:"
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if line.strip().lower().startswith(prefix):
-            return line.split(":", 1)[1].strip()
-    return None
-
-
-def _readme_symbol(home_path: Path) -> str | None:
-    path = home_path / "README.md"
-    if not path.is_file():
-        return None
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if line.startswith("# "):
-            words = line[2:].strip().split()
-            return words[0] if words else None
-    return None
-
-
 def _rooms(home_path: Path) -> list[str]:
     out = []
     for path in sorted(home_path.iterdir()):
@@ -138,17 +122,19 @@ def _rooms(home_path: Path) -> list[str]:
 
 
 def _directory(home_path: Path, member: str, section: dict[str, Any]) -> dict[str, Any]:
-    owner_symbol = _owner_value(home_path, "Symbol")
-    owner_color = _owner_value(home_path, "Color")
-    symbol = owner_symbol or _readme_symbol(home_path)
+    block = presentation.read(home_path)
+    approved = block is not None and not presentation.validate(block, member)
+    shown = block if approved else presentation.observed(home_path)
+    symbol = shown["emoji"]
     return {
         "member": member,
-        "display_name": member,
+        "display_name": shown["display_name"],
         "symbol": symbol,
-        "symbol_source": "Identity/identity.md" if owner_symbol else ("README.md" if symbol else None),
-        "color": owner_color,
-        "color_status": "APPROVED" if owner_color else "HOLD",
-        "color_source": "Identity/identity.md" if owner_color else None,
+        "symbol_source": presentation.SOURCE if approved else ("README.md" if symbol else None),
+        "color": block["panel_border_hex"] if approved else None,
+        "color_family": block["color_family"] if approved else None,
+        "color_status": "APPROVED" if approved else "HOLD",
+        "color_source": presentation.SOURCE if approved else None,
         "items": sum(len(section.get(k) or []) for k in PREFIX),
         "rooms": _rooms(home_path),
     }
@@ -166,10 +152,11 @@ def profile_packet(root: Path, member: str, profile: str = "full", with_content:
         return packet(root, member)
     if profile not in PROFILES:
         raise ValueError(f"unknown profile: {profile!r}")
-    canonical = canonical_member(member)
-    home_path = home(root, canonical)
-    if not home_path.is_dir():
-        return {"member": canonical, "profile": profile, "state": "NO_HOME", "private_continuity": "OFF"}
+    found = resolve(member, root=root)
+    canonical, home_path = found["member"], found["home"]
+    if home_path is None:
+        state = "NO_HOME" if found["state"] == "UNKNOWN" else found["state"]
+        return {"member": canonical, "profile": profile, "state": state, "private_continuity": "OFF"}
     section = characterization(root, canonical)
     if profile == "directory":
         return {"member": canonical, "profile": profile,
