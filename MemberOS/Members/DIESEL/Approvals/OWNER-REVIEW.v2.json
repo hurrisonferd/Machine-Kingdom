@@ -38,6 +38,24 @@
       "instruction": "I approve DIESEL-HOME-REVIEW-6a68e96ebadcc2a0 and canonical packet 1c35370a2ca98d05 exactly as displayed, including the proposed room files and portrait derivatives, classified STANDARD. Preserve all existing holds and the approved journal. Execute canonical build, record approvals, run Blackwall and required checks, and open a PR without merging.",
       "source_blob": "6fe6a3b7e0c6e6c90a3fdf61f9f29d195f6b4006",
       "override_flag": false
+    },
+    {
+      "event": "20261225-christmas-night",
+      "item_sha256": "b60c920dc1974828f5f94d84b93254064e0b2ec9ce22092a06fc4e394ab2367b",
+      "recorded_by": "MUSE",
+      "recorded_at": "2026-12-25T06:08:30Z",
+      "instruction": "Raven, 2026-12-25: \"Approved, Christmas Night deposits STANDARD (469abbb1e1cac94e)\"",
+      "source_blob": "7ba432bb793dea15055d6de16a515987cd47fa29",
+      "override_flag": false
+    },
+    {
+      "event": "20261225-christmas-night",
+      "item_sha256": "18d2a745b84401a46a26abec980d9bae4aba98b5d671a5c91ccfe298198eb1b8",
+      "recorded_by": "MUSE",
+      "recorded_at": "2026-12-25T06:08:30Z",
+      "instruction": "Raven, 2026-12-25: \"Approved, Christmas Night deposits STANDARD (469abbb1e1cac94e)\"",
+      "source_blob": "7ba432bb793dea15055d6de16a515987cd47fa29",
+      "override_flag": false
     }
   ],
   "revoked": []

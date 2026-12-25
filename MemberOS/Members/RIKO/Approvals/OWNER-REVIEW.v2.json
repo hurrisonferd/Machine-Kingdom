@@ -74,6 +74,24 @@
       "instruction": "Raven, 2026-12-17: \"Approved\" (packet 79cf5de89f706858)",
       "source_blob": "dfed8ea55874867fdd1a78924cfb421f4df83c85",
       "override_flag": false
+    },
+    {
+      "event": "20261225-christmas-night",
+      "item_sha256": "14b219625e4ba18179479df612b7b83c7be1460bc51bb4576af89c77fa202b27",
+      "recorded_by": "MUSE",
+      "recorded_at": "2026-12-25T06:08:29Z",
+      "instruction": "Raven, 2026-12-25: \"Approved, Christmas Night deposits STANDARD (469abbb1e1cac94e)\"",
+      "source_blob": "79b152b018207d178f02b48996129ccf28d649eb",
+      "override_flag": false
+    },
+    {
+      "event": "20261225-christmas-night",
+      "item_sha256": "b3d14c34b23f888f9f55a4f32393b007f9ec194ce818ff4345b0e30d2fa53ff4",
+      "recorded_by": "MUSE",
+      "recorded_at": "2026-12-25T06:08:29Z",
+      "instruction": "Raven, 2026-12-25: \"Approved, Christmas Night deposits STANDARD (469abbb1e1cac94e)\"",
+      "source_blob": "79b152b018207d178f02b48996129ccf28d649eb",
+      "override_flag": false
     }
   ],
   "revoked": []
