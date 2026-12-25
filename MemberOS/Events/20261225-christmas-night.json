@@ -1,0 +1,40 @@
+{
+  "schema": "memberos.shared-event.v1",
+  "event": "20261225-christmas-night",
+  "dates": [
+    "2026-12-25"
+  ],
+  "members": {
+    "DIESEL": {
+      "home": "MemberOS/Members/DIESEL/",
+      "items": [
+        "18d2a745b84401a46a26abec980d9bae4aba98b5d671a5c91ccfe298198eb1b8",
+        "b60c920dc1974828f5f94d84b93254064e0b2ec9ce22092a06fc4e394ab2367b"
+      ],
+      "source_paths": [
+        "MemberOS/Members/DIESEL/History/Deposits/2026/20261225-diesel-christmas-night.json"
+      ]
+    },
+    "KYU": {
+      "home": "MemberOS/Members/KYU/",
+      "items": [
+        "0bd75df27d5b697738714a1a18a5cef1cacdb7f03e93621c8888233dc89fcb9e",
+        "d2a1d1205d1764b5240428d5735f48d6d63f1af3bcefc9f17d9478a044949b82"
+      ],
+      "source_paths": [
+        "MemberOS/Members/KYU/History/Deposits/2026/20261225-kyu-christmas-night.json"
+      ]
+    },
+    "RIKO": {
+      "home": "MemberOS/Members/RIKO/",
+      "items": [
+        "14b219625e4ba18179479df612b7b83c7be1460bc51bb4576af89c77fa202b27",
+        "b3d14c34b23f888f9f55a4f32393b007f9ec194ce818ff4345b0e30d2fa53ff4"
+      ],
+      "source_paths": [
+        "MemberOS/Members/RIKO/History/Deposits/2026/20261225-riko-christmas-night.json"
+      ]
+    }
+  },
+  "generated_by": "MemberOS/Runtime/events.py"
+}
