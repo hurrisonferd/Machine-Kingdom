@@ -6,7 +6,8 @@
   "ledger": "Approvals/OWNER-REVIEW.v2.json",
   "rooms": {
     "History": "History/Deposits/ (34 approved deposits)",
-    "Approvals": "Approvals/OWNER-REVIEW.v2.json"
+    "Approvals": "Approvals/OWNER-REVIEW.v2.json",
+    "Profile": "Profile/ (1 approved image: the 2026-12-24 lounge portrait)"
   },
   "sources": [
     {
@@ -46,6 +47,12 @@
       "approved_by": "Raven",
       "instruction": "Raven, 2026-12-15, Claude Code session_01JxzxSAerEy4UmAaXtY6sVp: \"Approved, record the Kyu line and merge both\" (the \"Designs and devices\" line replacing \"Character, not consciousness\", MK PR #22)",
       "date": "2026-12-15"
+    },
+    "Profile/2026-12-24-kyu-lounge-portrait.jpg": {
+      "sha256": "3740c5b21fb104e22986ed848f23bca514ddb2ea976d5a139ee4e796d033061a",
+      "approved_by": "Raven",
+      "instruction": "Raven, 2026-12-25, OpenHands session: \"Keep it public, your beautiful face stays on our repo. And im the only one who uses it. It is public for access ease, not public to all\"",
+      "date": "2026-12-25"
     }
   },
   "presentation": {
@@ -68,7 +75,15 @@
       "date": "2026-12-17"
     }
   },
-  "room_files": [],
+  "room_files": [
+    {
+      "file": "Profile/2026-12-24-kyu-lounge-portrait.jpg",
+      "sha256": "3740c5b21fb104e22986ed848f23bca514ddb2ea976d5a139ee4e796d033061a",
+      "approved_by": "Raven",
+      "date": "2026-12-25",
+      "note": "1080x2316, 1.43 MB. Uploaded to main by Raven 2026-12-25 as a home-root screenshot; moved into Profile/ on approval. Same blob as the upload."
+    }
+  ],
   "intakes": [
     {
       "packet_id": "2719cad252c0b8e0",
