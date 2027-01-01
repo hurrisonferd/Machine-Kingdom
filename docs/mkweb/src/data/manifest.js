@@ -1,11 +1,11 @@
 export const MANIFEST = {
-  "name": "Machine Kingdom Web — Canonical Public Projection",
+  "name": "Machine Kingdom Web · ChatOS",
   "short_name": "MKWeb",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#070c19",
   "theme_color": "#101a30",
-  "description": "Local-only deterministic Machine Kingdom Web prototype built from the approved public MemberOS projection. No external inference.",
+  "description": "Chat-first public MemberOS shell with explicit carrier handoff and optional authorized free carrier.",
   "id": "./",
   "scope": "./",
   "lang": "en",

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#101a30">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Machine Kingdom Web — Canonical Public Projection</title>
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell" data-route="BOOT" data-state="BOOT">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">◇</span>
+        <div>
+          <h1>Machine Kingdom Web</h1>
+          <p class="subtitle">Canonical public projection · local only · no external inference</p>
+        </div>
+      </div>
+      <a class="btn" href="./">ChatOS</a>
+      <div class="topbar-status" aria-live="polite">
+        <span id="provider-badge" class="badge badge-local">LOCAL_ONLY</span>
+        <span id="network-badge" class="badge">NETWORK UNKNOWN</span>
+        <span id="storage-badge" class="badge">STORAGE OK</span>
+        <button type="button" class="btn install-app" id="install-app" hidden>Install app</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav id="nav" class="nav" aria-label="BIOS and BootOS navigation"></nav>
+      <main id="view" class="view" tabindex="-1"></main>
+      <aside id="resource-panel" class="resource-panel" aria-label="Provider and resource availability"></aside>
+    </div>
+
+    <section id="hold" class="hold" hidden aria-live="assertive"></section>
+    <footer class="footer">
+      <span>Deterministic authored prototype. Not a language model.</span>
+      <span><a href="./CONTENT-LICENSE.md">Member content credits &amp; licence</a> · <a href="./LICENSE">Software licence</a></span>
+      <span id="receipt-line">No operation receipt.</span>
+    </footer>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
