@@ -9,4 +9,4 @@ The static runtime is published here as the Pages distribution, not a copy of pr
 
 Android Chrome: open the public MKWeb URL, then use Install app when offered or Chrome’s menu → Add to Home screen. Standalone display and launch icons are configured; offline availability depends on successful service worker caching. Local browser data is not synchronized.
 
-Release SHA-256: e7fb63ced41f6428ecbb9ae84d0d2b772551de70781f56e16fbc86b221734876
+Release SHA-256: 02e81e1be5537538588d922563218a63376614f7f9424af611cdad6544fe992b

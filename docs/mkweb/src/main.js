@@ -223,6 +223,7 @@ async function init() {
     const refreshWorkerControl = () => {
       state.serviceWorker = Boolean(navigator.serviceWorker.controller);
       if (ui) ui.render();
+      void inspectResources().catch(() => {});
     };
     // Registration is not evidence of an activated, controlling worker.
     state.serviceWorker = Boolean(navigator.serviceWorker.controller);
@@ -689,7 +690,8 @@ async function inspectResources() {
   }
   let cacheKeys = [];
   try {
-    cacheKeys = typeof caches !== "undefined" ? await caches.keys() : [];
+    const prefix = `mkweb:${encodeURIComponent(new URL("../", import.meta.url).href)}:`;
+    cacheKeys = typeof caches !== "undefined" ? (await caches.keys()).filter(key => key.startsWith(prefix)) : [];
   } catch {
     cacheKeys = [];
   }

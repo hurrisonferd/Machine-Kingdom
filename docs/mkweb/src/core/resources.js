@@ -4,7 +4,7 @@ export const CAPABILITIES = {
   corrections_and_history: "ENABLED",
   local_artifacts: "ENABLED",
   offline_cache: "ENABLED_AFTER_INITIAL_LOAD",
-  pwa_install: "ASSET_HOLD",
+  pwa_install: "CONFIGURED_BROWSER_DEPENDENT",
   privileged_federation: "HOLD",
   external_inference: "DISABLED",
   member_native_prosody_content: "HOLD_ROUTE_CONTENT_MISSING",
